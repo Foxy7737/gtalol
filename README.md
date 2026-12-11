@@ -13,3 +13,5 @@ Esta carpeta coincide con lo publicado en `leonida-hub-rust.vercel.app`: la v4 s
 Para probarla en local, usa cualquier servidor estático con raíz en esta carpeta y abre `http://localhost:PUERTO/#/inicio`. Con `file://` no funciona, porque los datos se cargan con fetch.
 
 `README.md` no se sube a Vercel (`.vercelignore`).
+
+Repositorio: https://github.com/Foxy7737/gtalol (rama `main`).
