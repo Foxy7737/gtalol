@@ -1,0 +1,6 @@
+# Leonida Hub — web de fans no oficial
+User-agent: *
+Allow: /
+
+# Si cambias de dominio, actualiza también esta línea
+Sitemap: https://leonida-hub-rust.vercel.app/sitemap.xml

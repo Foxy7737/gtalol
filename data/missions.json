@@ -1,0 +1,2320 @@
+[
+ {
+  "id": "c1-01-prologue",
+  "chapter": 1,
+  "chapterTitle": "Just Like Paradise",
+  "order": 1,
+  "name": "Prologue",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c1-02-gone-fishing",
+  "chapter": 1,
+  "chapterTitle": "Just Like Paradise",
+  "order": 2,
+  "name": "Gone Fishing",
+  "note": "Trofeo «Just Like Paradise».",
+  "flags": [
+   "trofeo"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c1-03-gear-up",
+  "chapter": 1,
+  "chapterTitle": "Just Like Paradise",
+  "order": 3,
+  "name": "Gear Up",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c1-04-just-a-scratch",
+  "chapter": 1,
+  "chapterTitle": "Just Like Paradise",
+  "order": 4,
+  "name": "Just a Scratch",
+  "note": "Desbloquea a Joey (te trae y repara el coche).",
+  "flags": [
+   "desbloqueo"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c1-05-lab-fees",
+  "chapter": 1,
+  "chapterTitle": "Just Like Paradise",
+  "order": 5,
+  "name": "Lab Fees",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c1-06-unwanted-attention",
+  "chapter": 1,
+  "chapterTitle": "Just Like Paradise",
+  "order": 6,
+  "name": "Unwanted Attention",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c1-07-pipework",
+  "chapter": 1,
+  "chapterTitle": "Just Like Paradise",
+  "order": 7,
+  "name": "Pipework",
+  "note": "Antes: recoge los puros (checklist del capítulo 1).",
+  "flags": [
+   "perdible"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c1-08-hey-arnold",
+  "chapter": 1,
+  "chapterTitle": "Just Like Paradise",
+  "order": 8,
+  "name": "Hey Arnold!",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c1-09-island-dreams",
+  "chapter": 1,
+  "chapterTitle": "Just Like Paradise",
+  "order": 9,
+  "name": "Island Dreams",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c1-10-feng-shui",
+  "chapter": 1,
+  "chapterTitle": "Just Like Paradise",
+  "order": 10,
+  "name": "Feng Shui",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c1-11-coming-home",
+  "chapter": 1,
+  "chapterTitle": "Just Like Paradise",
+  "order": 11,
+  "name": "Coming Home",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c1-12-buck-me",
+  "chapter": 1,
+  "chapterTitle": "Just Like Paradise",
+  "order": 12,
+  "name": "Buck Me",
+  "note": "Desbloquea el banco BuckMe.",
+  "flags": [
+   "desbloqueo"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c1-13-clean-up-after-donnie",
+  "chapter": 1,
+  "chapterTitle": "Just Like Paradise",
+  "order": 13,
+  "name": "Clean Up After Donnie",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c1-14-down-to-earth",
+  "chapter": 1,
+  "chapterTitle": "Just Like Paradise",
+  "order": 14,
+  "name": "Down to Earth",
+  "note": "Después: meditación del balcón.",
+  "flags": [
+   "perdible"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c1-15-clear-skies",
+  "chapter": 1,
+  "chapterTitle": "Just Like Paradise",
+  "order": 15,
+  "name": "Clear Skies",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c1-16-day-release",
+  "chapter": 1,
+  "chapterTitle": "Just Like Paradise",
+  "order": 16,
+  "name": "Day Release",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c1-17-swamped",
+  "chapter": 1,
+  "chapterTitle": "Just Like Paradise",
+  "order": 17,
+  "name": "Swamped",
+  "note": "Vende el producto a Donnie antes de terminarla.",
+  "flags": [
+   "perdible"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c1-18-nombre-oculto",
+  "chapter": 1,
+  "chapterTitle": "Just Like Paradise",
+  "order": 18,
+  "name": "(nombre oculto)",
+  "note": "La fuente oculta el nombre por spoilers.",
+  "flags": [
+   "oculto"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c1-19-recalibration",
+  "chapter": 1,
+  "chapterTitle": "Just Like Paradise",
+  "order": 19,
+  "name": "Recalibration",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c1-20-tourist-trap",
+  "chapter": 1,
+  "chapterTitle": "Just Like Paradise",
+  "order": 20,
+  "name": "Tourist Trap",
+  "note": "PUNTO SIN RETORNO: borra efectivo y cuenta corriente. Antes, mete unos 5.000 $ en Family Savings.",
+  "flags": [
+   "pnr"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c1-21-home-sweet-home",
+  "chapter": 1,
+  "chapterTitle": "Just Like Paradise",
+  "order": 21,
+  "name": "Home Sweet Home",
+  "note": "Chaqueta y foto (checklist del capítulo 1).",
+  "flags": [
+   "perdible"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c1-22-discharge-time",
+  "chapter": 1,
+  "chapterTitle": "Just Like Paradise",
+  "order": 22,
+  "name": "Discharge Time",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c2-01-what-s-in-the-bag",
+  "chapter": 2,
+  "chapterTitle": "Paradise Lost",
+  "order": 1,
+  "name": "What's In the Bag?",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c2-02-ambulance-chaser",
+  "chapter": 2,
+  "chapterTitle": "Paradise Lost",
+  "order": 2,
+  "name": "Ambulance Chaser",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c2-03-just-moved-in",
+  "chapter": 2,
+  "chapterTitle": "Paradise Lost",
+  "order": 3,
+  "name": "Just Moved In",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c2-04-girls-trip",
+  "chapter": 2,
+  "chapterTitle": "Paradise Lost",
+  "order": 4,
+  "name": "Girls' Trip",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c2-05-moses",
+  "chapter": 2,
+  "chapterTitle": "Paradise Lost",
+  "order": 5,
+  "name": "Moses",
+  "note": "Desbloquea el registro de coches sin localizador (primer registro gratis).",
+  "flags": [
+   "desbloqueo"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c2-06-daily-driver",
+  "chapter": 2,
+  "chapterTitle": "Paradise Lost",
+  "order": 6,
+  "name": "Daily Driver",
+  "note": "Abre la compra de garajes (Vice City Real Estate).",
+  "flags": [
+   "desbloqueo"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c2-07-slam-dunk",
+  "chapter": 2,
+  "chapterTitle": "Paradise Lost",
+  "order": 7,
+  "name": "Slam Dunk",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c2-08-breakfast-run",
+  "chapter": 2,
+  "chapterTitle": "Paradise Lost",
+  "order": 8,
+  "name": "Breakfast Run",
+  "note": "Trofeo «Trust».",
+  "flags": [
+   "trofeo"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c2-09-coffee-break",
+  "chapter": 2,
+  "chapterTitle": "Paradise Lost",
+  "order": 9,
+  "name": "Coffee Break",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c2-10-afternoon-delight",
+  "chapter": 2,
+  "chapterTitle": "Paradise Lost",
+  "order": 10,
+  "name": "Afternoon Delight",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c2-11-thrillbillies",
+  "chapter": 2,
+  "chapterTitle": "Paradise Lost",
+  "order": 11,
+  "name": "Thrillbillies",
+  "note": "Opcional.",
+  "flags": [
+   "opcional"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c2-12-twist-wrist",
+  "chapter": 2,
+  "chapterTitle": "Paradise Lost",
+  "order": 12,
+  "name": "Twist Wrist",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c2-13-smash-grab",
+  "chapter": 2,
+  "chapterTitle": "Paradise Lost",
+  "order": 13,
+  "name": "Smash, Grab",
+  "note": "Opcional.",
+  "flags": [
+   "opcional"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c2-14-checking-out",
+  "chapter": 2,
+  "chapterTitle": "Paradise Lost",
+  "order": 14,
+  "name": "Checking Out",
+  "note": "PUNTO SIN RETORNO: exige terminar las demás principales y tener 15.000 $. En el mapa aparece como «Mudarse a Vice City».",
+  "flags": [
+   "pnr"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c3-01-welcome-to-vice-city",
+  "chapter": 3,
+  "chapterTitle": "Tits, Ass, Drug Money",
+  "order": 1,
+  "name": "Welcome to Vice City",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c3-02-dealer-s-choice",
+  "chapter": 3,
+  "chapterTitle": "Tits, Ass, Drug Money",
+  "order": 2,
+  "name": "Dealer's Choice",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c3-03-meet-the-heders",
+  "chapter": 3,
+  "chapterTitle": "Tits, Ass, Drug Money",
+  "order": 3,
+  "name": "Meet the Heders",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c3-04-dubious-provenance",
+  "chapter": 3,
+  "chapterTitle": "Tits, Ass, Drug Money",
+  "order": 4,
+  "name": "Dubious Provenance",
+  "note": "Llamada perdible durante el encargo.",
+  "flags": [
+   "perdible"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c3-05-mami-knows-best",
+  "chapter": 3,
+  "chapterTitle": "Tits, Ass, Drug Money",
+  "order": 5,
+  "name": "Mami Knows Best",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c3-06-south-leonida-real-estate",
+  "chapter": 3,
+  "chapterTitle": "Tits, Ass, Drug Money",
+  "order": 6,
+  "name": "South Leonida Real Estate",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c3-07-tyrone",
+  "chapter": 3,
+  "chapterTitle": "Tits, Ass, Drug Money",
+  "order": 7,
+  "name": "Tyrone",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c3-08-here-kitty-kitty-kitty",
+  "chapter": 3,
+  "chapterTitle": "Tits, Ass, Drug Money",
+  "order": 8,
+  "name": "Here, Kitty Kitty Kitty",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c3-09-litter-labs",
+  "chapter": 3,
+  "chapterTitle": "Tits, Ass, Drug Money",
+  "order": 9,
+  "name": "Litter Labs",
+  "note": "Opcional.",
+  "flags": [
+   "opcional"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c3-10-car-service",
+  "chapter": 3,
+  "chapterTitle": "Tits, Ass, Drug Money",
+  "order": 10,
+  "name": "Car Service",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c3-11-top-billing",
+  "chapter": 3,
+  "chapterTitle": "Tits, Ass, Drug Money",
+  "order": 11,
+  "name": "Top Billing",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c3-12-boobie-time",
+  "chapter": 3,
+  "chapterTitle": "Tits, Ass, Drug Money",
+  "order": 12,
+  "name": "Boobie Time",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c3-13-first-impressions",
+  "chapter": 3,
+  "chapterTitle": "Tits, Ass, Drug Money",
+  "order": 13,
+  "name": "First Impressions",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c3-14-caught-slipping",
+  "chapter": 3,
+  "chapterTitle": "Tits, Ass, Drug Money",
+  "order": 14,
+  "name": "Caught Slipping",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c3-15-crosstown-traffic",
+  "chapter": 3,
+  "chapterTitle": "Tits, Ass, Drug Money",
+  "order": 15,
+  "name": "Crosstown Traffic",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c3-16-credit-check",
+  "chapter": 3,
+  "chapterTitle": "Tits, Ass, Drug Money",
+  "order": 16,
+  "name": "Credit Check",
+  "note": "Desbloquea el inhibidor de tinta y los 14 bancos pequeños.",
+  "flags": [
+   "desbloqueo"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c3-17-steal-the-zorrusso-for-randy",
+  "chapter": 3,
+  "chapterTitle": "Tits, Ass, Drug Money",
+  "order": 17,
+  "name": "Steal the Zorrusso For Randy",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c3-18-sinfrontera-national-bank",
+  "chapter": 3,
+  "chapterTitle": "Tits, Ass, Drug Money",
+  "order": 18,
+  "name": "Sinfrontera National Bank",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c3-19-security-expert",
+  "chapter": 3,
+  "chapterTitle": "Tits, Ass, Drug Money",
+  "order": 19,
+  "name": "Security Expert",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c3-20-ride-or-die",
+  "chapter": 3,
+  "chapterTitle": "Tits, Ass, Drug Money",
+  "order": 20,
+  "name": "Ride or Die",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c3-21-company-property",
+  "chapter": 3,
+  "chapterTitle": "Tits, Ass, Drug Money",
+  "order": 21,
+  "name": "Company Property",
+  "note": "Cuida las cajas de material: más explosivos = más tiempo en el golpe.",
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c3-22-the-missing-link",
+  "chapter": 3,
+  "chapterTitle": "Tits, Ass, Drug Money",
+  "order": 22,
+  "name": "The Missing Link",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c3-23-safe-word",
+  "chapter": 3,
+  "chapterTitle": "Tits, Ass, Drug Money",
+  "order": 23,
+  "name": "Safe Word",
+  "note": "Caja fuerte de práctica repetible.",
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c3-24-cooties",
+  "chapter": 3,
+  "chapterTitle": "Tits, Ass, Drug Money",
+  "order": 24,
+  "name": "Cooties",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c3-25-bricked-up",
+  "chapter": 3,
+  "chapterTitle": "Tits, Ass, Drug Money",
+  "order": 25,
+  "name": "Bricked Up",
+  "note": "Aparece en la checklist de perdibles del capítulo 3.",
+  "flags": [
+   "perdible"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c3-26-hidden-charges",
+  "chapter": 3,
+  "chapterTitle": "Tits, Ass, Drug Money",
+  "order": 26,
+  "name": "Hidden Charges",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c3-27-the-cartel-heist",
+  "chapter": 3,
+  "chapterTitle": "Tits, Ass, Drug Money",
+  "order": 27,
+  "name": "The Cartel Heist",
+  "note": "Golpe al banco y trofeo «Break the Bank». El piso y su garaje caducan antes: saca tus coches.",
+  "flags": [
+   "golpe",
+   "trofeo",
+   "pnr"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c4-01-ocean-beach",
+  "chapter": 4,
+  "chapterTitle": "Vice City, Baby",
+  "order": 1,
+  "name": "Ocean Beach",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c4-02-another-life",
+  "chapter": 4,
+  "chapterTitle": "Vice City, Baby",
+  "order": 2,
+  "name": "Another Life",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c4-03-company-cars",
+  "chapter": 4,
+  "chapterTitle": "Vice City, Baby",
+  "order": 3,
+  "name": "Company Cars",
+  "note": "Garaje gratis.",
+  "flags": [
+   "desbloqueo"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c4-04-lawyer-up",
+  "chapter": 4,
+  "chapterTitle": "Vice City, Baby",
+  "order": 4,
+  "name": "Lawyer Up",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c4-05-party-hard",
+  "chapter": 4,
+  "chapterTitle": "Vice City, Baby",
+  "order": 5,
+  "name": "Party Hard",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c4-06-heavy-lifting",
+  "chapter": 4,
+  "chapterTitle": "Vice City, Baby",
+  "order": 6,
+  "name": "Heavy Lifting",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c4-07-photo-shoot",
+  "chapter": 4,
+  "chapterTitle": "Vice City, Baby",
+  "order": 7,
+  "name": "Photo/Shoot",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c4-08-making-gainz",
+  "chapter": 4,
+  "chapterTitle": "Vice City, Baby",
+  "order": 8,
+  "name": "Making Gainz",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c4-09-watch-it",
+  "chapter": 4,
+  "chapterTitle": "Vice City, Baby",
+  "order": 9,
+  "name": "Watch It",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c4-10-cash-injections",
+  "chapter": 4,
+  "chapterTitle": "Vice City, Baby",
+  "order": 10,
+  "name": "Cash Injections",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c4-11-amateur-hour",
+  "chapter": 4,
+  "chapterTitle": "Vice City, Baby",
+  "order": 11,
+  "name": "Amateur Hour",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c4-12-dirty-work",
+  "chapter": 4,
+  "chapterTitle": "Vice City, Baby",
+  "order": 12,
+  "name": "Dirty Work",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c4-13-too-much-baggage",
+  "chapter": 4,
+  "chapterTitle": "Vice City, Baby",
+  "order": 13,
+  "name": "Too Much Baggage",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c4-14-adventures-in-babysitting",
+  "chapter": 4,
+  "chapterTitle": "Vice City, Baby",
+  "order": 14,
+  "name": "Adventures in Babysitting",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c4-15-fresh-evidence",
+  "chapter": 4,
+  "chapterTitle": "Vice City, Baby",
+  "order": 15,
+  "name": "Fresh Evidence",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c4-16-power-play",
+  "chapter": 4,
+  "chapterTitle": "Vice City, Baby",
+  "order": 16,
+  "name": "Power Play",
+  "note": "Cierra una misión secundaria: haz «Bad Driver!» antes.",
+  "flags": [
+   "perdible"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c4-17-child-s-play",
+  "chapter": 4,
+  "chapterTitle": "Vice City, Baby",
+  "order": 17,
+  "name": "Child's Play",
+  "note": "Trofeo «Family Matters».",
+  "flags": [
+   "trofeo"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c4-18-headliners",
+  "chapter": 4,
+  "chapterTitle": "Vice City, Baby",
+  "order": 18,
+  "name": "Headliners",
+  "note": "Trofeo «DWNFALL».",
+  "flags": [
+   "trofeo"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c4-19-close-surveillance",
+  "chapter": 4,
+  "chapterTitle": "Vice City, Baby",
+  "order": 19,
+  "name": "Close Surveillance",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c4-20-delivery-method",
+  "chapter": 4,
+  "chapterTitle": "Vice City, Baby",
+  "order": 20,
+  "name": "Delivery Method",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c4-21-team-building",
+  "chapter": 4,
+  "chapterTitle": "Vice City, Baby",
+  "order": 21,
+  "name": "Team Building",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c4-22-fully-catered",
+  "chapter": 4,
+  "chapterTitle": "Vice City, Baby",
+  "order": 22,
+  "name": "Fully Catered",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c4-23-vcia-takedown",
+  "chapter": 4,
+  "chapterTitle": "Vice City, Baby",
+  "order": 23,
+  "name": "VCIA Takedown",
+  "note": "Golpe al aeropuerto y trofeo «Hi-Jacked».",
+  "flags": [
+   "golpe",
+   "trofeo"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c4-24-sunset-y-otra-oculta",
+  "chapter": 4,
+  "chapterTitle": "Vice City, Baby",
+  "order": 24,
+  "name": "Sunset (y otra oculta)",
+  "note": "PUNTO SIN RETORNO: empieza al recoger una nota en la recepción del hotel.",
+  "flags": [
+   "pnr",
+   "oculto"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c5-01-bird-in-the-hand",
+  "chapter": 5,
+  "chapterTitle": "Top of the World, Ma!",
+  "order": 1,
+  "name": "Bird In The Hand",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c5-02-taking-liberties",
+  "chapter": 5,
+  "chapterTitle": "Top of the World, Ma!",
+  "order": 2,
+  "name": "Taking Liberties",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c5-03-vc-baby",
+  "chapter": 5,
+  "chapterTitle": "Top of the World, Ma!",
+  "order": 3,
+  "name": "VC Baby",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c5-04-doggie-bag",
+  "chapter": 5,
+  "chapterTitle": "Top of the World, Ma!",
+  "order": 4,
+  "name": "Doggie Bag",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c5-05-operation-savage-glory",
+  "chapter": 5,
+  "chapterTitle": "Top of the World, Ma!",
+  "order": 5,
+  "name": "Operation Savage Glory",
+  "note": "Trofeo «Snow Storm»; garajes gratis.",
+  "flags": [
+   "trofeo",
+   "desbloqueo"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c5-06-protective-custody",
+  "chapter": 5,
+  "chapterTitle": "Top of the World, Ma!",
+  "order": 6,
+  "name": "Protective Custody",
+  "note": null,
+  "flags": [],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c5-07-nombre-oculto",
+  "chapter": 5,
+  "chapterTitle": "Top of the World, Ma!",
+  "order": 7,
+  "name": "(nombre oculto)",
+  "note": "Misión final: guarda en una ranura aparte antes de empezarla.",
+  "flags": [
+   "pnr",
+   "oculto"
+  ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 2
+ }
+]

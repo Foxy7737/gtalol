@@ -1,0 +1,40 @@
+{
+  "intro": "Recorrido por los juegos principales y expansiones de Grand Theft Auto. Solo se incluyen datos históricos contrastados (fechas de lanzamiento originales, plataformas de estreno, ciudades y protagonistas).",
+  "eras": [
+    { "id": "2d", "name": "Era 2D", "years": "1997–2004", "engine": "Motores propios con vista cenital", "desc": "Vista desde arriba, mapas en 2D y ciudades inspiradas en Nueva York, Miami y la costa oeste." },
+    { "id": "3d", "name": "Era 3D", "years": "2001–2006", "engine": "RenderWare", "desc": "Salto a mundos abiertos en 3D, con radio, cinemáticas y protagonistas con voz." },
+    { "id": "hd", "name": "Era HD", "years": "2008–2013", "engine": "RAGE (Rockstar Advanced Game Engine)", "desc": "Nueva generación con el motor propio RAGE, física más realista y mundos mucho más detallados." },
+    { "id": "nextgen", "name": "Nueva generación", "years": "2026", "engine": "Pendiente de verificar", "desc": "GTA VI vuelve a Vice City, dentro del estado ficticio de Leonida." }
+  ],
+  "games": [
+    { "id": "gta", "year": 1997, "title": "Grand Theft Auto", "type": "principal", "era": "2d", "city": "Liberty City, San Andreas y Vice City", "protagonists": "Personajes seleccionables", "platforms": "PC (MS-DOS y Windows) y PlayStation", "note": "Desarrollado por DMA Design (que años después pasaría a llamarse Rockstar North).", "tags": ["OFICIAL"], "sources": ["rs-games", "wiki-gta"] },
+    { "id": "london-1969", "year": 1999, "title": "Grand Theft Auto: London 1969", "type": "expansion", "era": "2d", "city": "Londres", "protagonists": "Personajes seleccionables", "platforms": "PC y PlayStation", "note": "Primera expansión de la saga y la única ambientada fuera de Estados Unidos.", "tags": ["OFICIAL"], "sources": ["wiki-gta"] },
+    { "id": "gta2", "year": 1999, "title": "Grand Theft Auto 2", "type": "principal", "era": "2d", "city": "Anywhere City", "protagonists": "Claude Speed", "platforms": "PC y PlayStation", "note": "Introduce el respeto de las bandas como sistema.", "tags": ["OFICIAL"], "sources": ["rs-games", "wiki-gta"] },
+    { "id": "gta3", "year": 2001, "title": "Grand Theft Auto III", "type": "principal", "era": "3d", "city": "Liberty City", "protagonists": "Claude", "platforms": "PlayStation 2", "note": "Primer GTA en 3D: definió el género de mundo abierto moderno.", "tags": ["OFICIAL"], "sources": ["rs-games", "wiki-gta"] },
+    { "id": "vice-city", "year": 2002, "title": "Grand Theft Auto: Vice City", "type": "principal", "era": "3d", "city": "Vice City (años 80)", "protagonists": "Tommy Vercetti", "platforms": "PlayStation 2", "note": "Primera visita a Vice City, inspirada en el Miami de los años 80.", "tags": ["OFICIAL"], "sources": ["rs-games", "wiki-gta"] },
+    { "id": "san-andreas", "year": 2004, "title": "Grand Theft Auto: San Andreas", "type": "principal", "era": "3d", "city": "Los Santos, San Fierro y Las Venturas", "protagonists": "Carl «CJ» Johnson", "platforms": "PlayStation 2", "note": "Un estado entero con tres ciudades, campo y desierto; añade estadísticas del personaje.", "tags": ["OFICIAL"], "sources": ["rs-games", "wiki-gta"] },
+    { "id": "advance", "year": 2004, "title": "Grand Theft Auto Advance", "type": "portatil", "era": "2d", "city": "Liberty City", "protagonists": "Mike", "platforms": "Game Boy Advance", "note": "Vuelve a la vista cenital en portátil.", "tags": ["OFICIAL"], "sources": ["wiki-gta"] },
+    { "id": "lcs", "year": 2005, "title": "Grand Theft Auto: Liberty City Stories", "type": "portatil", "era": "3d", "city": "Liberty City", "protagonists": "Toni Cipriani", "platforms": "PSP", "note": "Precuela de GTA III para portátil.", "tags": ["OFICIAL"], "sources": ["rs-games", "wiki-gta"] },
+    { "id": "vcs", "year": 2006, "title": "Grand Theft Auto: Vice City Stories", "type": "portatil", "era": "3d", "city": "Vice City (1984)", "protagonists": "Victor Vance", "platforms": "PSP", "note": "Precuela de Vice City.", "tags": ["OFICIAL"], "sources": ["rs-games", "wiki-gta"] },
+    { "id": "gta4", "year": 2008, "title": "Grand Theft Auto IV", "type": "principal", "era": "hd", "city": "Liberty City (universo HD)", "protagonists": "Niko Bellic", "platforms": "PlayStation 3 y Xbox 360", "note": "Estreno del motor RAGE y de la física de animación Euphoria en la saga.", "tags": ["OFICIAL"], "sources": ["rs-games", "wiki-gta"] },
+    { "id": "tlad", "year": 2009, "title": "GTA IV: The Lost and Damned", "type": "expansion", "era": "hd", "city": "Liberty City", "protagonists": "Johnny Klebitz", "platforms": "Xbox 360 (después PS3 y PC)", "note": "Primer episodio de Liberty City, centrado en una banda de moteros.", "tags": ["OFICIAL"], "sources": ["wiki-gta"] },
+    { "id": "chinatown", "year": 2009, "title": "Grand Theft Auto: Chinatown Wars", "type": "portatil", "era": "hd", "city": "Liberty City", "protagonists": "Huang Lee", "platforms": "Nintendo DS", "note": "Vista aérea con estilo de cómic.", "tags": ["OFICIAL"], "sources": ["rs-games", "wiki-gta"] },
+    { "id": "tbogt", "year": 2009, "title": "GTA IV: The Ballad of Gay Tony", "type": "expansion", "era": "hd", "city": "Liberty City", "protagonists": "Luis Fernando Lopez", "platforms": "Xbox 360 (después PS3 y PC)", "note": "Segundo episodio de Liberty City, ambientado en la vida nocturna.", "tags": ["OFICIAL"], "sources": ["wiki-gta"] },
+    { "id": "gta5", "year": 2013, "title": "Grand Theft Auto V", "type": "principal", "era": "hd", "city": "Los Santos y Blaine County", "protagonists": "Michael De Santa, Franklin Clinton y Trevor Philips", "platforms": "PS3 y Xbox 360 (2013); después PS4, Xbox One, PC, PS5 y Xbox Series X|S", "note": "Primer GTA principal con tres protagonistas intercambiables.", "tags": ["OFICIAL"], "sources": ["rs-games", "wiki-gta"] },
+    { "id": "gta-online", "year": 2013, "title": "Grand Theft Auto Online", "type": "online", "era": "hd", "city": "Los Santos y Blaine County", "protagonists": "Personaje creado por el jugador", "platforms": "Las mismas que GTA V", "note": "Modo en línea de GTA V que ha seguido recibiendo actualizaciones durante años.", "tags": ["OFICIAL"], "sources": ["rs-games", "wiki-gta"] },
+    { "id": "gta6", "year": 2026, "title": "Grand Theft Auto VI", "type": "principal", "era": "nextgen", "city": "Vice City y el estado de Leonida", "protagonists": "Lucia Caminos y Jason Duval", "platforms": "PlayStation 5 y Xbox Series X|S", "note": "Lanzado el 19 de noviembre de 2026. Primera pareja protagonista de la saga principal.", "tags": ["OFICIAL"], "sources": ["1"] }
+  ],
+  "mechanics": [
+    { "t": "Del 2D al 3D", "d": "La saga pasó de la vista cenital (1997–1999) al mundo 3D con GTA III (2001).", "tag": "OFICIAL" },
+    { "t": "La radio", "d": "Las emisoras con música y locutores acompañan a la saga desde el primer juego.", "tag": "OFICIAL" },
+    { "t": "Estadísticas del personaje", "d": "San Andreas (2004) añadió resistencia, músculo y habilidades que mejoran con el uso.", "tag": "OFICIAL" },
+    { "t": "Física y animación", "d": "GTA IV (2008) introdujo el motor RAGE con la tecnología de animación Euphoria.", "tag": "OFICIAL" },
+    { "t": "Varios protagonistas", "d": "GTA V (2013) permite cambiar entre tres protagonistas; GTA VI (2026) apuesta por una pareja.", "tag": "OFICIAL" }
+  ],
+  "trivia": [
+    { "t": "El primer GTA se desarrolló con el nombre provisional «Race'n'Chase».", "tag": "COMUNIDAD" },
+    { "t": "DMA Design, creadora del primer GTA, pasó a llamarse Rockstar North en 2002.", "tag": "OFICIAL" },
+    { "t": "Vice City aparece en el primer GTA (1997), en Vice City (2002), en Vice City Stories (2006) y en GTA VI (2026).", "tag": "OFICIAL" },
+    { "t": "London 1969 es el único juego de la saga ambientado fuera de Estados Unidos.", "tag": "OFICIAL" }
+  ]
+}

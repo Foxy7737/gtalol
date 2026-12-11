@@ -1,0 +1,29 @@
+{
+  "name": "GTA VI — Leonida Hub (no oficial)",
+  "short_name": "Leonida Hub",
+  "description": "Enciclopedia interactiva no oficial de GTA VI en español: mapa, misiones, vehículos, armas, trofeos, guía del 100 % y tu progreso.",
+  "id": "./",
+  "start_url": "./#/inicio",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "orientation": "any",
+  "background_color": "#0b0614",
+  "theme_color": "#0b0614",
+  "lang": "es",
+  "dir": "ltr",
+  "categories": ["entertainment", "games", "reference"],
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Mi panel", "short_name": "Panel", "url": "./#/panel", "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Leonida Maps", "short_name": "Mapa", "url": "./#/mapa", "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Leonida AI", "short_name": "Asistente", "url": "./#/asistente", "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Planificar sesión", "short_name": "Sesión", "url": "./#/sesion", "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Misiones", "short_name": "Misiones", "url": "./#/misiones", "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

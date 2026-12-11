@@ -1,0 +1,488 @@
+{
+  "gameInfo": [
+    { "k": "Lanzamiento", "v": "19 de noviembre de 2026", "tag": "OFICIAL" },
+    { "k": "Plataformas", "v": "PlayStation 5 y Xbox Series X|S", "tag": "OFICIAL" },
+    { "k": "Xbox One", "v": "Solo por streaming con Xbox Cloud Gaming (comprando el juego; hasta 1080p a 30 fps)", "tag": "OFICIAL" },
+    { "k": "PC", "v": "Sin fecha ni anuncio a 8 de diciembre de 2026", "tag": "OFICIAL" },
+    { "k": "Edición Estándar", "v": "79,99 € / 79,99 US$", "tag": "OFICIAL" },
+    { "k": "Edición Ultimate", "v": "99,99 € / 99,99 US$; también como mejora de unos 20 €", "tag": "OFICIAL" },
+    { "k": "Edición física", "v": "La caja trae un código de descarga, no un disco", "tag": "OFICIAL" },
+    { "k": "Espacio", "v": "Hasta unos 212 GB según la consola", "tag": "RESEÑAS" },
+    { "k": "Rendimiento", "v": "Objetivo de 30 fps en todas las plataformas; sin modo de 60 fps", "tag": "OFICIAL" },
+    { "k": "Modo online", "v": "Aún no disponible; solo campaña individual", "tag": "OFICIAL" },
+    { "k": "Ventas", "v": "32,5 millones de unidades según Take-Two", "tag": "OFICIAL" },
+    { "k": "Nota Metacritic", "v": "99 (dato de diciembre de 2026)", "tag": "RESEÑAS" },
+    { "k": "Duración", "v": "60–80 h la historia; unas 200 h el platino", "tag": "COMUNIDAD" },
+    { "k": "Mapa", "v": "Aproximadamente el doble que el de GTA V", "tag": "OFICIAL" }
+  ],
+  "editions": {
+    "rows": [
+      ["Precio", "79,99 €", "99,99 € (o 19,99 € de mejora)"],
+      ["Juego completo", "Sí", "Sí"],
+      ["Vehículos extra", "No", "6 (coche clásico, moto, kayak, pick-up, barco y buggy) y un garaje"],
+      ["Armas extra", "No", "2 revólveres y variantes grabadas de otras dos armas"],
+      ["Estilo", "No", "Conjuntos, peinados y tatuajes Vice City Style"],
+      ["Negocios", "No", "5 negocios (taller, peluquería, tienda, tatuajes y otro local)"],
+      ["Actividades", "No", "2 actividades extra"]
+    ],
+    "note": "Las dos ediciones incluyeron el pack Vintage Vice City (coche, garaje y ropa) si se compraban antes del 20 de noviembre; ahora se vende aparte [OFICIAL]. La Estándar basta para la historia y la mejora se puede comprar después [RESEÑAS]."
+  },
+  "quickTips": [
+    { "t": "Guarda a mano", "d": "Usa varias ranuras. Las misiones terminadas no se pueden repetir." },
+    { "t": "Ingresa el efectivo", "d": "Lo que llevas encima se pierde si mueres o te arrestan." },
+    { "t": "Family Savings antes de cerrar el capítulo 1", "d": "Mete unos 5.000 $ y gasta el resto antes de «Tourist Trap»." },
+    { "t": "Escanea antes de robar", "d": "La app WAiNK te dice si un coche lleva localizador." },
+    { "t": "Ropa de repuesto en el maletero", "d": "Cambiarte borra pistas de la policía en segundos." },
+    { "t": "Nunca llegues a Irredimible", "d": "Ese perfil criminal es permanente." },
+    { "t": "Usa el Focus", "d": "Muestra alarmas, enemigos y objetos útiles." },
+    { "t": "Cuida a tu pareja", "d": "Contestar llamadas y hacer cosas juntos sube la relación." },
+    { "t": "Antes del final de cada capítulo", "d": "Repasa su checklist: hay cosas que se pierden." },
+    { "t": "No hay prisa", "d": "Explorar es la mitad del juego." }
+  ],
+  "tips30": [
+    "No busques vídeos al principio: los mejores momentos se destripan con facilidad.",
+    "No corras con la historia: explorar y las actividades secundarias son media gracia del juego.",
+    "Guarda a mano en varias ranuras al empezar y terminar cada capítulo.",
+    "Ingresa el efectivo: lo que llevas encima se pierde al morir o ser arrestado.",
+    "No acumules dinero en el capítulo 1: mete unos 5.000 $ en Family Savings y gasta el resto.",
+    "Escanea antes de robar: WAiNK te dice si el coche lleva localizador.",
+    "Usa el maletero: guarda armas, botín y hasta cinco conjuntos de ropa en tu coche personal.",
+    "Cambia de ropa para despistar: es una de las formas más rápidas de perder el Heat.",
+    "Cambia de coche y separaos si la policía busca a «la pareja».",
+    "Usa el Focus a menudo: detecta alarmas, enemigos y objetos útiles.",
+    "Marca enemigos con prismáticos: luego los verás a través de las paredes.",
+    "Busca entradas alternativas: muchos recintos tienen trampillas en el tejado.",
+    "Lleva golosinas para perros: distraen a los perros guardianes.",
+    "Silenciador = menos atención. Ideal para mantener un perfil Profesional.",
+    "Juega limpio si puedes: los derribos no letales y el sigilo protegen tu perfil criminal.",
+    "Ojo con el perfil Irredimible: es permanente. Guarda antes de hacer locuras.",
+    "Lleva chaleco y curas: el chaleco cuesta unos 250 $ en Ammu-Nation.",
+    "Come antes de salir: recupera salud, resistencia y Focus. En tu casa es gratis.",
+    "Acaricia animales y tira la basura: pequeños gestos que suben el Focus.",
+    "Vigila la gasolina: el juego avisa a medio depósito y marca la estación más cercana.",
+    "Repara en la gasolinera; Pay 'n' Spray además quita el Heat al repintar.",
+    "No robes tu coche soñado en el capítulo 1: no podrás registrarlo hasta el capítulo 2.",
+    "Usa el menú radial (abajo en la cruceta) para ver actividades y peristas cercanos.",
+    "Contesta a tu pareja: ignorar mensajes y llamadas baja la relación.",
+    "Compra ropa en pareja: regalarle ropa a tu pareja suma puntos.",
+    "Ve al gimnasio: las pesas suben la salud y el cardio la resistencia.",
+    "Busca armas doradas: los iconos dorados marcan armas únicas gratis.",
+    "Activa las notificaciones de progreso en los ajustes de interfaz.",
+    "Cuidado en el agua: hay caimanes en Leonida.",
+    "Disfruta del paisaje: no todo es delinquir."
+  ],
+  "firstHours": [
+    "Usa el escondite bajo el suelo del dormitorio de Jason para el efectivo y después pásalo a BuckMe.",
+    "Antes de «Tourist Trap», mete 5.000 $ en Family Savings y gasta el resto.",
+    "Vende el producto a Donnie antes de terminar «Swamped».",
+    "Recoge el revólver de Donnie del maletero de su coche y sus gafas de aviador de su caravana.",
+    "Lleva a Cal a casa para desbloquear la camiseta y la gorra del Rusty Anchor.",
+    "Encuentra las drogas perdidas: cuatro paquetes y dos bolsas de lona.",
+    "Medita en la casa de Jason; es fácil pasarlo por alto.",
+    "Completa los recados de Lucia antes de que llegue a casa.",
+    "En el capítulo 2, recupera el fondo para emergencias y las fotos en la antigua casa de Jason en Key Lento."
+  ],
+  "route": [
+    { "h": "0–2", "where": "Cayos (cap. 1)", "what": "Misiones iniciales. Activa notificaciones en ajustes. Guarda a mano. Come en casa y medita en el balcón.", "goal": "Aprender lo básico sin perder nada" },
+    { "h": "2–5", "where": "Cayos", "what": "Encargos de la vecina, buceo en pecios, robos a chabolas de pesca (arma única gratis), paquetes de droga perdidos, objetos de Donnie, llevar a Cal a casa.", "goal": "Primer colchón de dinero y coleccionables perdibles" },
+    { "h": "5–7", "where": "Cayos", "what": "Recados de Lucia. Antes de «Tourist Trap»: 5.000 $ a Family Savings, gasta el resto en chaleco y munición, guarda en ranura nueva.", "goal": "Cerrar el capítulo 1 sin perder dinero" },
+    { "h": "7–10", "where": "Port Gellhorn (cap. 2)", "what": "Instálate en el motel. Usa el registro gratis de Moses con un buen coche sin localizador. Compra el garaje más barato (unos 4.000 $).", "goal": "Tener coche propio y plaza de garaje" },
+    { "h": "10–13", "where": "Port Gellhorn", "what": "Cambio libre entre personajes, casas de empeño, venta de coches a Moses, gimnasio, citas de pareja y misiones de desconocidos del capítulo.", "goal": "Subir estadísticas y relación; juntar 15.000 $" },
+    { "h": "13–16", "where": "Vice City (cap. 3)", "what": "Explora la ciudad (la niebla del mapa se despeja volando). Consigue el clonador de llaves y la ganzúa. Empieza con las joyerías.", "goal": "Desbloquear herramientas clave" },
+    { "h": "16–20", "where": "Vice City", "what": "Tras el inhibidor de tinta, roba los bancos pequeños. Lista de deseos de Randy. Saca los coches del garaje del piso antes del golpe al banco.", "goal": "Dar el salto a 5 cifras por golpe" }
+  ],
+  "priorities": [
+    { "p": 1, "buy": "Chaleco y curas", "why": "Te mantienen vivo y conservas el efectivo" },
+    { "p": 2, "buy": "Primer garaje", "why": "Sin plaza no registras coches" },
+    { "p": 3, "buy": "Silenciador", "why": "Robos sin estrellas y perfil limpio" },
+    { "p": 4, "buy": "Family Savings", "why": "Intereses, descuentos y el mejor final" },
+    { "p": 5, "buy": "Ropa de repuesto en el maletero", "why": "Borrar el Heat en segundos" }
+  ],
+  "chapters": [
+    { "n": 1, "title": "Just Like Paradise", "area": "Los cayos de Leonida", "approx": 22, "spoiler": 1,
+      "highlights": ["Es el tutorial grande: aprendes a conducir, disparar, robar y vender botín.", "Se desbloquean el banco BuckMe, el taxi como viaje rápido, el buceo en busca de tesoros y la tienda de máscaras.", "Los primeros peristas para vender botín solo trabajan en este capítulo."],
+      "missables": ["Guardar en una ranura nueva", "5.000 $ en Family Savings; gastar el resto", "Encargos de Shirley", "Revólver único y gafas de Donnie", "Chaqueta y foto de «Home Sweet Home»", "Paquetes de droga perdidos (4 + 2 bolsas)", "Libros de casa de Jason", "Meditación del balcón", "Puros antes de «Pipework»", "Collar de Lucia y recados de su vuelta"],
+      "pnr": "«Tourist Trap»: al empezarla quedas encerrado en las tres últimas misiones. Se pierde el efectivo, el escondite de la casa y la cuenta corriente; solo se salva Family Savings." },
+    { "n": 2, "title": "Paradise Lost", "area": "Port Gellhorn", "approx": 14, "spoiler": 1,
+      "highlights": ["Tu base es un motel de carretera en Port Gellhorn.", "A mitad de capítulo llega el cambio libre entre Jason y Lucia.", "Abren el taller de Moses, el robo de casas de empeño, la app de inmobiliaria y las carreras del norte del condado de Kelly."],
+      "missables": ["Registro gratis de Moses con un buen coche", "Revistas y cartas del motel", "Ayudar a Wyman", "Visitar la granja McKittrick", "Primer garaje comprado", "15.000 $ para la última misión"],
+      "pnr": "«Checking Out» (en el mapa, «Mudarse a Vice City»): exige terminar las demás principales y tener 15.000 $." },
+    { "n": 3, "title": "Tits, Ass, Drug Money", "area": "Vice City", "approx": 27, "spoiler": 1,
+      "highlights": ["Llegas a la gran ciudad, con sus carreras callejeras.", "Robos a joyerías (a mitad de capítulo), 14 bancos pequeños, nuevos peristas y un comprador de coches de gama alta.", "Recibes un piso con un garaje gratuito."],
+      "missables": ["Sacar coches del garaje del piso", "Puzle del portátil (coche y garaje gratis)", "Carrera contra Yago", "Llamada de «Dubious Provenance»", "«Bricked Up»", "Coches del Y Hotel", "Revistas del piso", "Clonador, ganzúa e inhibidor conseguidos"],
+      "pnr": "No hay bloqueo duro, pero lo ligado al piso se pierde antes de «The Cartel Heist»." },
+    { "n": 4, "title": "Vice City, Baby", "area": "Vice City", "approx": 24, "spoiler": 1,
+      "highlights": ["Nueva casa segura.", "Cerca del final, una misión opcional abre las cámaras acorazadas de 8 grandes bancos: los golpes más rentables del juego."],
+      "missables": ["«Bad Driver!» antes de «Power Play»", "Llamada para Lucia (Shayna)", "Barco de la edición Ultimate", "Suite del hotel", "Misión opcional de las cámaras acorazadas"],
+      "pnr": "«Sunset»: empieza al recoger una nota en la recepción del hotel y te lleva al capítulo 5." },
+    { "n": 5, "title": "Top of the World, Ma!", "area": "Vice City", "approx": 7, "spoiler": 2,
+      "highlights": ["Es el tramo final y el más corto.", "No hay casas seguras ni desbloqueos nuevos.", "Al terminar la historia se desbloquean los trucos."],
+      "missables": ["Guardar en una ranura aparte", "Pasar la cuenta corriente a Family Savings", "Comprobar el ahorro para el mejor final"],
+      "pnr": "El inicio de la misión final: el dinero de la cuenta corriente se pierde. El mejor final pide ahorros muy altos en Family Savings (las guías hablan de 2 millones)." }
+  ],
+  "unlocks": [
+    { "from": "Buck Me", "to": "Banco BuckMe" },
+    { "from": "Just a Scratch", "to": "Joey (te trae y repara el coche)" },
+    { "from": "Moses", "to": "Registrar coches sin localizador" },
+    { "from": "Daily Driver", "to": "Compra de garajes" },
+    { "from": "Credit Check", "to": "Inhibidor de tinta y bancos pequeños" },
+    { "from": "Misión opcional del cap. 4", "to": "Cámaras acorazadas de 8 bancos" },
+    { "from": "Fin de la historia", "to": "Lista del 100 % y trucos" }
+  ],
+  "heists": [
+    { "name": "Golpe al banco", "when": "Final del capítulo 3", "prep": "Unas 8 misiones: vigilancia, fichar a un experto, conseguir explosivos y practicar con una caja fuerte.", "reward": "120.000–150.000 $", "min": 120000, "max": 150000 },
+    { "name": "Golpe al aeropuerto", "when": "Capítulo 4", "prep": "3 misiones previas; el final tiene tres fases con mucho tiroteo.", "reward": "Hasta unos 250.000 $", "min": null, "max": 250000 },
+    { "name": "Gran final", "when": "Capítulo 5", "prep": "Sin datos sin spoilers.", "reward": "—", "min": null, "max": null }
+  ],
+  "robberies": [
+    { "type": "Tiendas", "n": "Muchas", "opens": "Inicio", "loot": "Poco", "need": "Nada especial", "min": null, "max": null },
+    { "type": "Casas de empeño", "n": "15", "opens": "Capítulo 2", "loot": "1–12 mil $", "need": "—", "min": 1000, "max": 12000 },
+    { "type": "Joyerías", "n": "20", "opens": "Capítulo 3", "loot": "1–25 mil $", "need": "Ganzúa eléctrica (ayuda)", "min": 1000, "max": 25000 },
+    { "type": "Bancos pequeños", "n": "14", "opens": "Capítulo 3", "loot": "5–45 mil $", "need": "Inhibidor de tinta", "min": 5000, "max": 45000 },
+    { "type": "Cámaras acorazadas", "n": "8", "opens": "Final cap. 4", "loot": "65–205 mil $", "need": "Inhibidor y furgón blindado", "min": 65000, "max": 205000 },
+    { "type": "Escondites de bandas", "n": "39", "opens": "Con soplos", "loot": "Dinero, drogas, armas", "need": "Puntería", "min": null, "max": null }
+  ],
+  "cleanRobbery": [
+    "Estudia el plano: el mapa muestra puertas traseras y laterales.",
+    "Desactiva la alarma en el panel blanco de la trastienda. La ganzúa sola no basta.",
+    "Borra las cámaras para que la policía no tenga tu descripción.",
+    "Las combinaciones de las cajas cambian en cada robo y están escritas dentro del banco.",
+    "Cámaras acorazadas: se abren cuando el furgón blindado entrega el dinero. Sigue al furgón y entra con la puerta abierta.",
+    "Billetes marcados: sin el inhibidor de tinta, el tinte los destruye. Véndelos a un perista.",
+    "Huida: moto rápida para salir y cambio a otro coche lejos del banco.",
+    "No lleves más de 20.000 $ encima: ingrésalo en un cajero tras cada golpe."
+  ],
+  "escapeRoute": ["Sal por la puerta trasera.", "Rompe la línea de visión: callejones, túneles o agua.", "Separa a la pareja si os buscan juntos.", "Cambia de vehículo lejos del banco.", "Cámbiate de ropa (maletero) y guarda el arma larga.", "Vende los billetes marcados a un perista y deposita el efectivo."],
+  "economy": {
+    "rules": [
+      { "t": "El botín hay que venderlo a un perista; si no, se pierde.", "tag": "RESEÑAS" },
+      { "t": "El efectivo se pierde si mueres o te arrestan. Ingrésalo con la app BuckMe.", "tag": "COMUNIDAD" },
+      { "t": "Family Savings es una cuenta de un solo sentido: no se puede retirar, pero sus hitos dan intereses y descuentos.", "tag": "COMUNIDAD" },
+      { "t": "Las guías afirman que el mejor final exige 2.000.000 $ en Family Savings.", "tag": "SIN CONFIRMAR" },
+      { "t": "No todos los peristas pagan igual. Solo puedes cargar dos bolsas de lona.", "tag": "COMUNIDAD" },
+      { "t": "Desde el capítulo 2 puedes vender coches sin localizador a Moses.", "tag": "COMUNIDAD" },
+      { "t": "Bucear en busca de pecios da dinero fácil al principio.", "tag": "COMUNIDAD" },
+      { "t": "Guarda siempre unos 500 $ para munición, chaleco y transporte.", "tag": "COMUNIDAD" },
+      { "t": "No se ha encontrado bolsa de valores ni propiedades que generen ingresos; el rendimiento de los 5 negocios de la Ultimate no está confirmado.", "tag": "SIN CONFIRMAR" }
+    ],
+    "stages": [
+      { "stage": "Capítulo 1", "methods": "Buceo en pecios, robos a chabolas de pesca, vender producto", "gain": "Hasta unos 2.000 $ por golpe", "min": null, "max": 2000 },
+      { "stage": "Capítulo 2", "methods": "Vender coches sin localizador a Moses, casas de empeño", "gain": "1.000–12.000 $", "min": 1000, "max": 12000 },
+      { "stage": "Capítulo 3", "methods": "Joyerías, 14 bancos pequeños, lista de deseos de Randy", "gain": "5.000–45.000 $", "min": 5000, "max": 45000 },
+      { "stage": "Capítulo 4", "methods": "Cámaras acorazadas de los 8 grandes bancos", "gain": "65.000–205.000 $", "min": 65000, "max": 205000 },
+      { "stage": "Siempre", "methods": "Operaciones ilegales (39 escondites de bandas)", "gain": "Dinero, drogas, armas y coches", "min": null, "max": null }
+    ],
+    "profitability": [
+      { "method": "Buceo en pecios", "from": "Cap. 1", "loot": "Bajo", "risk": "Bajo", "min": null, "max": null },
+      { "method": "Robo de tiendas", "from": "Inicio", "loot": "Bajo", "risk": "Medio", "min": null, "max": null },
+      { "method": "Venta de coches a Moses", "from": "Cap. 2", "loot": "Medio", "risk": "Bajo", "min": null, "max": null },
+      { "method": "Casas de empeño", "from": "Cap. 2", "loot": "1–12 mil $", "risk": "Medio", "min": 1000, "max": 12000 },
+      { "method": "Joyerías", "from": "Cap. 3", "loot": "1–25 mil $", "risk": "Medio", "min": 1000, "max": 25000 },
+      { "method": "Bancos pequeños", "from": "Cap. 3", "loot": "5–45 mil $", "risk": "Alto", "min": 5000, "max": 45000 },
+      { "method": "Lista de Randy", "from": "Cap. 3", "loot": "Variable (resta por daños)", "risk": "Medio", "min": null, "max": null },
+      { "method": "Cámaras acorazadas", "from": "Final cap. 4", "loot": "65–205 mil $", "risk": "Muy alto", "min": 65000, "max": 205000 },
+      { "method": "Operaciones de bandas", "from": "Con soplos", "loot": "Dinero, droga, armas", "risk": "Alto", "min": null, "max": null }
+    ],
+    "riskNote": "El riesgo es una valoración de la guía base, no un dato del juego. Botines de guías de comunidad [COMUNIDAD].",
+    "bestBuys": [
+      { "ch": 1, "buy": "Chaleco, munición y ropa de repuesto; nada caro (el efectivo se pierde)" },
+      { "ch": 2, "buy": "Primer garaje barato (unos 4.000 $) y silenciador" },
+      { "ch": 3, "buy": "Herramientas de robo (se consiguen con misiones) y gimnasio" },
+      { "ch": 4, "buy": "Resto de garajes y armas pesadas" },
+      { "ch": 5, "buy": "Todo lo sobrante a Family Savings antes del final" }
+    ],
+    "fixedPrices": [
+      { "name": "Chaleco antibalas (Ammu-Nation)", "price": 250, "tag": "COMUNIDAD" },
+      { "name": "Viaje con RydeMe (saltar trayecto)", "price": 100, "tag": "COMUNIDAD" },
+      { "name": "Meter prisa al conductor de RydeMe", "price": 10, "tag": "COMUNIDAD" },
+      { "name": "Peaje", "price": 5, "tag": "COMUNIDAD" },
+      { "name": "Entrada a campo de tiro", "price": 5, "tag": "COMUNIDAD" },
+      { "name": "Dinero para «Checking Out» (cap. 2)", "price": 15000, "tag": "COMUNIDAD" },
+      { "name": "Family Savings antes de «Tourist Trap»", "price": 5000, "tag": "COMUNIDAD" },
+      { "name": "Family Savings para el mejor final", "price": 2000000, "tag": "SIN CONFIRMAR" }
+    ]
+  },
+  "properties": [
+    "No compras casas: la historia te asigna hogares (casa de Jason en los cayos, motel en Port Gellhorn y pisos en Vice City). Cada cambio cierra la anterior: saca lo que te importe.",
+    "En casa la comida es gratis.",
+    "Los garajes se compran con la app Vice City Real Estate desde el capítulo 2. Los 8 en venta suman unos 160.000–170.000 $.",
+    "Además hay garajes gratis de la historia (2–3 plazas), uno de la edición Ultimate y otro del pack de reserva.",
+    "La edición Ultimate incluye 5 negocios: Rideout Customs, Sara's Unisex Salon, Stock 305, Electric Fang Tattoo y One-Eyed Willie's. Rendimiento sin confirmar."
+  ],
+  "phoneApps": [
+    { "app": "BuckMe", "use": "Banco, cuenta Family Savings y cajero más cercano." },
+    { "app": "RydeMe", "use": "Único «viaje rápido»: 100 $ para saltarte el trayecto, 10 $ para meter prisa al conductor." },
+    { "app": "WAiNK", "use": "Escanea coches antes de robarlos (localizadores, cerraduras) y coleccionables. Icono rojo = localizador avanzado." },
+    { "app": "Joey", "use": "Te trae y repara tu coche (se desbloquea con la historia)." },
+    { "app": "Scooter Bros", "use": "Entrega tus coches registrados guardados, previo pago." },
+    { "app": "Vice City Real Estate", "use": "Compra de garajes desde unos 4.000 $ (capítulo 2)." },
+    { "app": "Snapmatic", "use": "Red social: se puede leer, no publicar. Algunas publicaciones revelan lugares y pistas de robos." }
+  ],
+  "trackers": [
+    { "type": "Ninguno", "where": "Taller de Moses, en Port Gellhorn. El primer registro es gratis.", "when": "Capítulo 2" },
+    { "type": "Estándar", "where": "Cualquier Pay 'n' Spray.", "when": "Inicio del capítulo 3" },
+    { "type": "Avanzado (icono rojo)", "where": "Pay 'n' Spray, tras un encargo concreto de Randy. Avisa a la policía muy rápido.", "when": "Capítulo 3" }
+  ],
+  "vehicleFacts": [
+    "Modelos base que se pueden escanear: 277 (200 para el 100 %).",
+    "Vehículos «destacados» (variantes especiales): 280, no necesarios para el 100 %.",
+    "Descubrir 100 vehículos da el trofeo «Whip It Good».",
+    "Maletero: furgonetas 10 huecos, SUV y pick-ups 6, berlinas 4 y cupés entre 2 y 4.",
+    "Reparación parcial en la gasolinera, completa en el taller de tuning, y repintado en Pay 'n' Spray (que borra el Heat del coche).",
+    "En coches robados o prestados no pagas peajes.",
+    "Randy paga menos por cada abolladura: repara antes de entregar. Los coches entregados desaparecen.",
+    "No hay estadísticas publicadas fiables de aceleración, frenada, plazas, barcos, aviones ni helicópteros [SIN CONFIRMAR]."
+  ],
+  "weaponFacts": {
+    "basics": [
+      "Llevas como máximo dos armas cortas y dos largas. Las largas son visibles y suman Heat [RESEÑAS].",
+      "Lo demás va al maletero de tu coche personal [COMUNIDAD].",
+      "Las armas compradas en Ammu-Nation (24 tiendas) se pueden modificar: silenciador, accesorios y colores [COMUNIDAD].",
+      "Las armas que recoges del suelo y no compras se pierden si mueres o te arrestan [COMUNIDAD].",
+      "Hay unas 127 variantes únicas (dos más en la Ultimate). Icono dorado, gratis y no se pierden nunca. Algunas traen silenciador de serie, pero no admiten otros accesorios [COMUNIDAD].",
+      "Una guía cuenta 118 armas base; el 100 % pide 50 de las 66 armas «estándar» [COMUNIDAD].",
+      "No hay cifras contrastadas de daño, precisión, alcance, cadencia ni capacidad [SIN CONFIRMAR]."
+    ],
+    "categoryCounts": [
+      { "cat": "Pistola", "n": 21 }, { "cat": "Revólver", "n": 10 }, { "cat": "Subfusil", "n": 19 }, { "cat": "Fusil de asalto", "n": 12 },
+      { "cat": "Fusil táctico", "n": 8 }, { "cat": "Francotirador", "n": 10 }, { "cat": "Escopeta", "n": 22 }, { "cat": "Rifle de caza menor", "n": 2 },
+      { "cat": "Ametralladora", "n": 1 }, { "cat": "Lanzador", "n": 1 }, { "cat": "Cuerpo a cuerpo", "n": 10 }, { "cat": "Explosivo", "n": 2 }
+    ],
+    "techniques": [
+      "Focus en combate: al apuntar muestra puntos débiles.",
+      "Marca con prismáticos antes de entrar a un recinto: verás a los enemigos a través de las paredes.",
+      "Silencia todo lo que puedas: despejar un recinto sin ruido evita el nivel de búsqueda.",
+      "Sigilo y derribos no letales mantienen tu perfil Profesional.",
+      "Lleva curas: chaleco (unos 250 $), píldoras Zombix y jeringas de adrenalina.",
+      "Cuerpo a cuerpo, agarres y lanzamientos con Cuadrado/X y R2/RT."
+    ]
+  },
+  "systems": [
+    { "t": "Cambio de personaje", "d": "Puedes alternar entre Jason y Lucia, incluso durante los trabajos que hacen juntos, y pedirle a tu pareja que conduzca mientras disparas.", "tag": "RESEÑAS" },
+    { "t": "Focus", "d": "Ralentiza el tiempo y resalta objetos y puntos débiles. Se activa pulsando los dos sticks a la vez. Las puertas con alarma brillan en rojo.", "tag": "RESEÑAS" },
+    { "t": "Combate", "d": "Dos armas cortas y dos largas. Marcadores de impacto: blanco (impacto), amarillo (incapacitado), rojo (abatido). El chaleco es una segunda barra de vida; Zombix cura y la adrenalina reduce el daño.", "tag": "COMUNIDAD" },
+    { "t": "Conducción", "d": "Coches más realistas, calles estrechas, combustible y estado del vehículo, muchas modificaciones. Peajes de 5 $.", "tag": "RESEÑAS" },
+    { "t": "Estadísticas", "d": "Salud, resistencia y Focus tienen cuatro niveles. Pesas = salud, cardio = resistencia; pescar, billar, golf, tiro o acariciar animales entrenan el Focus.", "tag": "COMUNIDAD" }
+  ],
+  "heat": [
+    { "clue": "Tu aspecto", "fix": "Máscara, peinado o cambio de personaje" },
+    { "clue": "Tu ropa", "fix": "Cambiarte (lleva conjuntos en el maletero)" },
+    { "clue": "Tu vehículo", "fix": "Cambiar de coche o repintarlo en Pay 'n' Spray" },
+    { "clue": "Arma larga visible", "fix": "Guardarla en el maletero" },
+    { "clue": "Ir en pareja", "fix": "Separaros" },
+    { "clue": "Cámaras de vigilancia", "fix": "Borrar la grabación" }
+  ],
+  "heatNotes": ["El nivel de búsqueda llega hasta seis estrellas [RESEÑAS].", "Zona de búsqueda azul: no saben que fuiste tú. Roja: sí lo saben [COMUNIDAD].", "Con una estrella puedes enfundar e intentar calmar al agente [COMUNIDAD].", "Quítale el móvil de un golpe a un testigo para que no llame [COMUNIDAD].", "Robar un banco grande da cuatro estrellas al instante [COMUNIDAD]."],
+  "profiles": [
+    { "lvl": "Profesional", "d": "Sigilo, poca violencia, trabajo limpio." },
+    { "lvl": "Endurecido", "d": "Algo de violencia cuando hace falta." },
+    { "lvl": "Violento", "d": "Resuelves las cosas a tiros con frecuencia." },
+    { "lvl": "Psicópata", "d": "Caos habitual y víctimas inocentes." },
+    { "lvl": "Irredimible", "d": "Permanente: ya no se puede bajar." }
+  ],
+  "relationship": {
+    "levels": "Cuatro niveles, de «Running on Empty» (en las últimas) a «Hot Together» (muy unidos). Se consulta con la flecha derecha de la cruceta.",
+    "up": ["Pasar tiempo juntos, gestos de cariño", "Regalos y ropa comprada para tu pareja", "Golpes y actividades en equipo", "Ciertas decisiones en misiones"],
+    "down": ["Ignorar llamadas y mensajes", "Dejar de lado a tu pareja mucho tiempo", "Tratarla con crueldad", "Otras decisiones en misiones"]
+  },
+  "endings": {
+    "spoiler": 2,
+    "intro": "Las guías no coinciden: unas hablan de 6 desenlaces y otras de 14 variantes [SIN CONFIRMAR]. Coinciden en que el final depende de varios factores acumulados y de decisiones en la última misión [COMUNIDAD]. Rockstar no ha publicado nada sobre los finales.",
+    "factors": [
+      { "f": "Decisiones finales", "how": "Varias elecciones en la última misión, incluida una opción oculta si esperas antes de actuar.", "todo": "Guarda en una ranura aparte para probarlas todas." },
+      { "f": "Relación", "how": "Los niveles 3 y 4 abren los mejores desenlaces.", "todo": "Pasa tiempo con tu pareja y contesta sus llamadas." },
+      { "f": "Perfil criminal", "how": "Un perfil Psicópata o Irredimible empeora algunos desenlaces; Profesional ayuda.", "todo": "Juega limpio y con pocas víctimas." },
+      { "f": "Family Savings", "how": "El «final verdadero» pide 2.000.000 $; una tabla de la misma fuente habla de 3 millones.", "todo": "Ahorra al máximo antes del final." }
+    ],
+    "best": "Para el mejor final, según la fuente: relación de nivel 4, perfil Profesional y 2 millones en Family Savings [COMUNIDAD]."
+  },
+  "controls": {
+    "note": "Esquema «Predeterminado». El esquema «Clásico» (al estilo GTA V) mueve correr a X/A y saltar a Cuadrado/X; los vehículos siguen en los gatillos. Comprueba la vista previa en los ajustes: la fuente marca algunos controles de Xbox como no confirmados [COMUNIDAD].",
+    "zones": [
+      { "n": 1, "zone": "Stick izquierdo", "fn": "Moverse; pulsar para correr" },
+      { "n": 2, "zone": "Stick derecho", "fn": "Cámara; pulsar para mirar atrás" },
+      { "n": 3, "zone": "Gatillo y botón superior izquierdos", "fn": "Apuntar / enfundar y rueda de armas" },
+      { "n": 4, "zone": "Gatillo y botón superior derechos", "fn": "Disparar / cubrirse" },
+      { "n": 5, "zone": "Cruceta", "fn": "Móvil (arriba), pareja (derecha), radio (izquierda), mapa radial (abajo)" },
+      { "n": 6, "zone": "Botones frontales", "fn": "Saltar, agacharse, interactuar, cuerpo a cuerpo" }
+    ],
+    "groups": [
+      { "id": "movimiento", "name": "A pie", "rows": [
+        ["Moverse / mirar", "Stick izq. / der.", "Stick izq. / der."], ["Correr (otra vez: esprintar)", "L3", "Pulsar stick izq."], ["Saltar / trepar", "X", "A"], ["Agacharse", "Círculo", "B"],
+        ["Interactuar / subir a vehículo", "Triángulo", "Y"], ["Hablar con alguien", "Mantener L2", "Mantener LT"], ["Mirar atrás", "R3", "Pulsar stick der."], ["Focus", "L3 + R3", "Ambos sticks"],
+        ["Mapa", "Panel táctil", "Vista"], ["Móvil", "Cruceta arriba", "Cruceta arriba"], ["Menú de pareja", "Mantener cruceta der.", "Mantener cruceta der."] ] },
+      { "id": "combate", "name": "Combate", "rows": [
+        ["Apuntar / disparar", "L2 / R2", "LT / RT"], ["Cobertura", "R1", "RB"], ["Enfundar / desenfundar", "L1", "LB"], ["Rueda de armas", "Mantener L1", "Mantener LB"],
+        ["Cuerpo a cuerpo", "Cuadrado", "X"], ["Curarse (Zombix)", "Mantener L1 + Cuadrado", "Mantener LB + X"], ["Detonar explosivos", "Cruceta der.", "Cruceta der."] ] },
+      { "id": "conduccion", "name": "Conducción", "rows": [
+        ["Acelerar / frenar", "R2 / L2", "RT / LT"], ["Bajar", "Triángulo", "Y"], ["Bajar con motor en marcha", "Doble Triángulo", "Doble Y"], ["Intermitentes", "Cruceta izq. / der.", "Cruceta izq. / der."],
+        ["Radio y menú del vehículo", "Mantener cruceta izq.", "Mantener cruceta izq."], ["Luces", "Círculo", "B"] ] },
+      { "id": "vuelo", "name": "Barcos y aviones", "rows": [
+        ["Timón / guiñada", "Mantener Cuadrado / Círculo", "Mantener X / B"], ["Acelerar", "R2", "RT"], ["Despegar", "Mantener R2 y tirar del stick izq.", "Mantener RT y tirar del stick izq."],
+        ["Frenar / aterrizar", "Mantener L2", "Mantener LT"], ["Tren de aterrizaje [SIN CONFIRMAR]", "L3", "Pulsar stick izq."] ] },
+      { "id": "natacion", "name": "Nadar, móvil y mapa", "rows": [
+        ["Nadar más rápido", "L3", "Pulsar stick izq."], ["Nadar de lado o hacia atrás", "Mantener L2", "Mantener LT"], ["Abrir app", "X", "A"], ["Zoom del mapa", "R2 / L2", "RT / LT"], ["Pestañas de ajustes", "L1 / R1", "LB / RB"] ] }
+    ],
+    "unconfirmed": "No confirmados por la fuente: recargar, silbar, freno de mano y disparar desde el coche [SIN CONFIRMAR]."
+  },
+  "accessibility": [
+    "El juego no tiene niveles de dificultad; ofrece opciones de accesibilidad.",
+    "Combate accesible y daño reducido a vehículos si quieres una experiencia más suave.",
+    "Esquema de control: Predeterminado o Clásico (al estilo GTA V).",
+    "Apuntado: parcial, fijado o libre.",
+    "Activa la asistencia de disparo, la asistencia en disparos desde vehículos y el «desenfundado rápido».",
+    "Desactiva «levantarse al esprintar» para no romper el sigilo.",
+    "Ajusta la zona muerta de los sticks, el desenfoque de movimiento y el balanceo del arma a tu gusto.",
+    "Activa las notificaciones de progreso en los ajustes de interfaz para no perder coleccionables."
+  ],
+  "performance": [
+    { "console": "PS5 Pro", "res": "1440p reescalado a 4K (PSSR2)", "notes": "La más estable; única con sombras con trazado de rayos" },
+    { "console": "PS5", "res": "1440p a 4K", "notes": "30 fps con bajadas puntuales" },
+    { "console": "Xbox Series X", "res": "1440p a 4K", "notes": "Estable con bajones al conducir o en tiroteos" },
+    { "console": "Xbox Series S", "res": "720p a 1080p", "notes": "La menos estable" },
+    { "console": "Xbox One (nube)", "res": "Hasta 1080p", "notes": "Depende de tu conexión" }
+  ],
+  "troubleshooting": [
+    { "problem": "El juego se cuelga o la pantalla se queda en negro", "fix": "Comprueba que tienes la versión 1.003 y reinicia", "status": "Muchos corregidos en 1.003", "tag": "RESEÑAS" },
+    { "problem": "Una misión no aparece o se duplica", "fix": "Actualiza a 1.003; si sigue, reinicia el juego por completo", "status": "Rockstar recomienda reiniciar en el caso del camión de catering", "tag": "RESEÑAS" },
+    { "problem": "Se pierden guardados temporales", "fix": "Guarda a mano antes de apagar", "status": "Corregido por parche", "tag": "COMUNIDAD" },
+    { "problem": "Imagen HDR deslavada", "fix": "Ajusta el HDR de la consola y del juego", "status": "Sin corregir", "tag": "RESEÑAS" },
+    { "problem": "Caídas de fps en Series S", "fix": "Ninguna solución oficial", "status": "Sin corregir", "tag": "RESEÑAS" },
+    { "problem": "No te deja cambiar de personaje en el capítulo 3", "fix": "Actualiza a 1.003", "status": "Corregido", "tag": "RESEÑAS" },
+    { "problem": "Faltan objetos de la Ultimate", "fix": "Actualiza a 1.003", "status": "Corregido", "tag": "RESEÑAS" },
+    { "problem": "Falta espacio", "fix": "Hasta 212 GB; la 1.003 ocupa unos 1,2 GB en PS5 y 2,3 GB en Xbox", "status": "—", "tag": "RESEÑAS" }
+  ],
+  "errors": [
+    { "e": "Llevar todo el dinero encima", "fix": "Ingrésalo en BuckMe o déjalo en el escondite de casa" },
+    { "e": "Acumular dinero al final del capítulo 1", "fix": "Mete unos 5.000 $ en Family Savings y gasta el resto" },
+    { "e": "Fiarse solo del autoguardado", "fix": "Guarda a mano en varias ranuras" },
+    { "e": "Hacer locuras sin guardar", "fix": "El perfil Irredimible es permanente" },
+    { "e": "Dejar armas y botín por ahí", "fix": "Guárdalos en el maletero de tu coche" },
+    { "e": "Olvidarte del Focus", "fix": "Úsalo a menudo para ver alarmas y enemigos" },
+    { "e": "Huir con el mismo coche y la misma ropa", "fix": "Cambia de coche y de ropa, o separaos" },
+    { "e": "Ignorar a tu pareja", "fix": "Responde llamadas y mensajes" },
+    { "e": "Robar tu coche soñado en el capítulo 1", "fix": "No podrás registrarlo hasta el capítulo 2" },
+    { "e": "Entrar a lo loco en un recinto", "fix": "Explora antes y busca entradas silenciosas" }
+  ],
+  "myths": [
+    { "m": "«No se pueden robar coches»", "r": "Se puede robar la mayoría; los de lujo sin llave necesitan el clonador del capítulo 3", "tag": "COMUNIDAD" },
+    { "m": "«El autoguardado no funciona»", "r": "Hubo un fallo con los guardados temporales al apagar la consola; un parche lo corrigió", "tag": "COMUNIDAD" },
+    { "m": "«Hay un club donde no se puede disparar»", "r": "Falso: era un vídeo sacado de contexto", "tag": "COMUNIDAD" },
+    { "m": "«Al principio solo haces tareas de casa»", "r": "El arranque es lento, pero enseguida llegan persecuciones y golpes", "tag": "COMUNIDAD" },
+    { "m": "«Hay un modo de 60 fps escondido en Xbox»", "r": "Es un fallo, no un modo oficial, y altera la velocidad del juego", "tag": "RESEÑAS" },
+    { "m": "«GTA Online sale en 2027»", "r": "Ni confirmado ni desmentido por Rockstar", "tag": "SIN CONFIRMAR" },
+    { "m": "«Hay versión de PS4 o Xbox One»", "r": "No; en Xbox One solo se puede jugar por la nube", "tag": "OFICIAL" }
+  ],
+  "faq": [
+    { "q": "¿Necesito haber jugado a otros GTA?", "a": "No. La historia es nueva y no depende de entregas anteriores." },
+    { "q": "¿Tiene niveles de dificultad?", "a": "No. Hay opciones de accesibilidad como combate accesible y menos daño a vehículos [COMUNIDAD]." },
+    { "q": "¿Puedo repetir misiones?", "a": "No desde un menú. Guarda a mano antes de las importantes [RESEÑAS]." },
+    { "q": "¿Cuándo puedo cambiar de personaje?", "a": "Libremente desde mitad del capítulo 2 [COMUNIDAD]." },
+    { "q": "¿Hay viaje rápido?", "a": "Solo pagando un RydeMe (100 $) o un taxi [COMUNIDAD]." },
+    { "q": "¿Pierdo dinero si muero?", "a": "El efectivo que llevas encima, sí. Ingrésalo en BuckMe [COMUNIDAD]." },
+    { "q": "¿Se pierde algún trofeo?", "a": "Según las guías, ninguno [COMUNIDAD]." },
+    { "q": "¿Los trucos bloquean trofeos?", "a": "Sí, en la sesión en que los usas [COMUNIDAD]." },
+    { "q": "¿Puedo seguir tras los créditos?", "a": "Sí. Ahí se abre la lista del 100 % [COMUNIDAD]." },
+    { "q": "¿Qué es lo más difícil del platino?", "a": "El 100 %: acrobacias, desafíos, oros de tiro y drones [COMUNIDAD]." },
+    { "q": "¿Cuánto cuesta comprar todos los garajes?", "a": "Entre 160.000 y 170.000 $ según la guía [COMUNIDAD]." },
+    { "q": "¿Hay 60 fps?", "a": "No. Todas las consolas van a 30 fps [OFICIAL]." },
+    { "q": "¿Se puede jugar en Xbox One?", "a": "Solo por Xbox Cloud Gaming, comprando el juego [OFICIAL]." },
+    { "q": "¿Saldrá en PC?", "a": "No hay anuncio a 8/12/2026 [OFICIAL]." }
+  ],
+  "unknowns": [
+    { "q": "¿Saldrá en PC?", "s": "Probable a medio plazo, pero sin anuncio", "tag": "SIN CONFIRMAR" },
+    { "q": "¿Cuándo llega el online?", "s": "Se habla de 2027; Rockstar no lo ha confirmado", "tag": "SIN CONFIRMAR" },
+    { "q": "¿Saldrá en PS4 o Switch 2?", "s": "No hay ninguna versión anunciada", "tag": "OFICIAL" },
+    { "q": "¿Habrá contenido descargable de historia?", "s": "Sin anuncios", "tag": "SIN CONFIRMAR" },
+    { "q": "¿Edición física con disco?", "s": "Hay rumores de una nueva edición con disco; la actual trae solo un código", "tag": "SIN CONFIRMAR" },
+    { "q": "¿Llegará a 60 fps?", "s": "El objetivo anunciado es de 30 fps; no hay noticias sobre un modo de 60", "tag": "SIN CONFIRMAR" }
+  ],
+  "cheats": {
+    "rules": ["La lista de trucos aparece al terminar la historia.", "Cada truco se desbloquea con un reto (medallas de tiro, saltos, carreras, coleccionables...). La lista está en el menú de Progreso.", "Se introducen con el móvil: ábrelo, entra en el modo trucos con los gatillos y marca la secuencia de la cruceta.", "Al activar un truco se desactivan el guardado y los trofeos de esa sesión. Para volver a la normalidad, sal y carga una partida limpia."],
+    "list": [
+      { "cheat": "Munición infinita", "how": "25 medallas de plata o mejor en campos de tiro" },
+      { "cheat": "Sin recargar", "how": "25 medallas de oro en campos de tiro" },
+      { "cheat": "Chaleco antibalas", "how": "100 sesiones de ejercicio" },
+      { "cheat": "Reparar vehículo", "how": "Ganar 10 carreras en tres circuitos" },
+      { "cheat": "Nitro ilimitado", "how": "50 saltos acrobáticos" },
+      { "cheat": "Tanque", "how": "Todos los desafíos de supervivencia" },
+      { "cheat": "Avión de combate", "how": "Todos los desafíos" },
+      { "cheat": "Pasar el tiempo / pausar la hora", "how": "10 y 20 relojes de lujo" }
+    ]
+  },
+  "activities": [
+    { "a": "Carreras", "what": "40 carreras, 13 desafíos y 42 pruebas de dron", "gives": "Dinero y trucos de vehículos" },
+    { "a": "Acrobacias", "what": "130 saltos, 202 puentes, 40 vuelos entre edificios y 25 saltos BASE", "gives": "Trucos (nitro ilimitado)" },
+    { "a": "Campos de tiro", "what": "42 medallas de oro; entrada de 5 $", "gives": "Trucos de munición" },
+    { "a": "Golf", "what": "3 minigolfs y 2 campos", "gives": "Focus" },
+    { "a": "Billar y canastas", "what": "7 rivales de billar y 100 canastas", "gives": "Focus y diversión" },
+    { "a": "Pesca y caza", "what": "Retos de pesca; 15 encargos de caza (solo Jason)", "gives": "Focus y dinero" },
+    { "a": "Gimnasio", "what": "Pesas y cardio", "gives": "Salud y resistencia" },
+    { "a": "Videojuegos", "what": "3 de consola y 1 recreativa", "gives": "Diversión" },
+    { "a": "Meditación", "what": "10 lugares según este capítulo (18 según el 100 % y el trofeo)", "gives": "Focus y un trofeo" }
+  ],
+  "animals": {
+    "intro": "Rockstar habló de más de 170 especies [OFICIAL]. El registro del juego tiene 255 entradas porque cuenta por separado razas de perros y gatos y especies de peces [RESEÑAS].",
+    "registry": [ { "c": "Caza", "n": 61 }, { "c": "Aves", "n": 60 }, { "c": "Pesca", "n": 35 }, { "c": "Perros y gatos", "n": 34 }, { "c": "Otros", "n": 23 }, { "c": "Mamíferos", "n": 18 }, { "c": "Acuáticos", "n": 18 }, { "c": "Reptiles y anfibios", "n": 6 } ],
+    "examples": [
+      { "t": "Terrestres", "s": "Oso negro, zorro, coyote, lince rojo, pantera, ciervo de cola blanca, jabalí, mapache, armadillo" },
+      { "t": "Marinos", "s": "Delfín mular, manatí, tiburón toro, gran tiburón martillo, mantarraya, medusa luna, tortugas marinas, mero gigante" },
+      { "t": "Aves", "s": "Pigargo americano, pelícano pardo, grulla trompetera, gaviota argéntea, barnacla canadiense, pavo salvaje, patos" },
+      { "t": "Reptiles y anfibios", "s": "Caimán americano, cocodrilo americano, caimán de anteojos, iguanas, serpientes, tortugas, sapo de caña" }
+    ],
+    "tips": ["Estudiar: apunta al animal y estúdialo (en PS5, mantén L2 y pulsa R1). No hace falta matar a nadie [COMUNIDAD].", "Peces: se registran al pescarlos [RESEÑAS].", "100 %: basta con 100 de las 255 entradas [COMUNIDAD].", "Caza: se desbloquea en el capítulo 2. Bret Vogel ofrece 15 encargos; los disparos limpios a cabeza o corazón dan mejores pieles [RESEÑAS].", "Animales legendarios: 11 en total, 9 con pistas de Bret y 2 secretos [SIN CONFIRMAR].", "Peligrosos: caimanes y cocodrilos, jabalíes, panteras, tiburones, perros guardianes y carabelas portuguesas [RESEÑAS]."]
+  },
+  "world": ["Más de 170 especies animales y clima localizado: puede llover en una zona y lucir el sol en la de al lado [OFICIAL].", "Sistema meteorológico rehecho a partir del de Red Dead Redemption 2: calor, lluvia, huracanes, nubes reales, viento visible, charcos y arcoíris [RESEÑAS].", "Casi no hay pantallas de carga, ni siquiera al cambiar de personaje [RESEÑAS].", "Algunos secretos y eventos solo aparecen de noche o al volver a un sitio [RESEÑAS].", "Hay misiones secundarias solo nocturnas [COMUNIDAD].", "No hay fuente fiable sobre la duración del ciclo día-noche ni sobre el tráfico [SIN CONFIRMAR]."],
+  "services": [
+    { "s": "Ammu-Nation", "n": 24, "for": "Armas, munición, chaleco y accesorios" },
+    { "s": "Talleres de tuning", "n": 14, "for": "Modificar y reparar del todo" },
+    { "s": "Pay 'n' Spray", "n": 19, "for": "Repintar (borra Heat) y registrar coches con localizador" },
+    { "s": "Tiendas de ropa", "n": 67, "for": "Conjuntos para despistar a la policía" },
+    { "s": "Zapaterías", "n": 17, "for": "Calzado" },
+    { "s": "Peluquerías y belleza", "n": 18, "for": "Peinados y maquillaje" },
+    { "s": "Estudios de tatuaje", "n": 11, "for": "Tatuajes" },
+    { "s": "Tiendas de electrónica", "n": 15, "for": "Sin datos de uso verificados" },
+    { "s": "Gimnasios", "n": null, "for": "Salud y resistencia (con cuota)" }
+  ],
+  "radio": [
+    ["AfroBank FM", "Música africana: amapiano y 3-step"], ["Back Country Radio", "Country"], ["Circoloco Records Radio", "Dance"], ["Cocoteo FM", "Latino actual: reguetón, bachata, dembow"],
+    ["Dirty South Classics", "Rap del sur de EE. UU."], ["Emotion 98.3", "Soft rock"], ["Flash FM", "Pop"], ["Gloriana Blues", "Blues"], ["Honey FM", "R&B y soul de los 90"],
+    ["Kaleidoscope FM", "Ecléctica e internacional"], ["Leonida Jazz Radio", "Jazz fusión"], ["Radio La Ola", "Clásicos latinos y caribeños"], ["Radio On-U", "Reggae y dub"],
+    ["Stockyard FM", "Indie dance y electroclash"], ["Symphony FM", "Clásica"], ["The Chamber 106.6", "Metal"], ["V-Rock", "Rock clásico y duro"], ["Vice City FM", "Pop de los 80"],
+    ["Vice City Rap Radio", "Rap actual"], ["Worldwide FM", "Jazz, soul y músicas del mundo"], ["The Wipe / WKTT", "Tertulia y sátira"], ["The Vault Radio (secreta)", "Electrónica y rave"], ["The Sniper of La Perle (secreta)", "Kompa haitiano y club"]
+  ],
+  "comparison": [
+    ["Escenario", "Los Santos y Blaine County (California ficticia)", "Vice City y Leonida (Florida ficticia) [OFICIAL]"],
+    ["Protagonistas", "Tres: Michael, Franklin y Trevor", "Dos: Lucia y Jason [OFICIAL]"],
+    ["Tamaño del mapa", "Referencia", "Aproximadamente el doble [OFICIAL]"],
+    ["Plataformas de estreno", "PS3 y Xbox 360", "PS5 y Xbox Series X|S [OFICIAL]"],
+    ["Primer día", "Unos 800 millones $", "Unos 3.790 millones $ y 32,5 millones de unidades [OFICIAL]"],
+    ["Modo online", "Llegó pocas semanas después", "Sin fecha [OFICIAL]"],
+    ["Policía", "Estrellas y conos de visión", "Seis estrellas más sistema de Heat por pistas [RESEÑAS]"],
+    ["Reputación", "No existía", "Perfil criminal de Profesional a Irredimible [RESEÑAS]"],
+    ["Habilidad especial", "Una distinta por personaje", "Focus para ambos [RESEÑAS]"],
+    ["Viaje rápido", "Taxi", "Taxi y app RydeMe [COMUNIDAD]"],
+    ["Dinero", "Se acumula sin mucha gestión", "Banco, Family Savings, peristas y botín perecedero [COMUNIDAD]"],
+    ["Tono", "Caótico y paródico", "Más realista, aunque sigue siendo satírico [RESEÑAS]"]
+  ],
+  "gtaHistory": [ ["GTA Vice City", "2002", "Vice City, años 80"], ["GTA Vice City Stories", "2006", "Vice City, 1984"], ["GTA IV", "2008", "Liberty City (universo HD)"], ["GTA V", "2013", "Los Santos y Blaine County"], ["GTA VI", "2026", "Vice City y Leonida, época actual"] ],
+  "glossary": [
+    ["Leonida", "Estado ficticio inspirado en Florida donde ocurre el juego."], ["Focus", "Habilidad que ralentiza el tiempo y resalta objetos y enemigos."], ["Heat", "Pistas que tiene la policía para reconocerte (ropa, coche, cámaras…)."],
+    ["Perfil criminal", "Reputación según tu manera de delinquir; de Profesional a Irredimible."], ["Perista (fence)", "Comprador de botín robado."], ["Family Savings", "Cuenta de ahorro sin retirada en la app BuckMe."],
+    ["Localizador", "Rastreador que llevan los coches; decide dónde puedes registrarlos."], ["Inhibidor de tinta", "Aparato que evita que el tinte destruya los billetes robados."], ["Clonador de llaves", "Herramienta para abrir coches sin llave sin activar la alarma."],
+    ["Punto sin retorno", "Misión que cierra un capítulo y hace perder lo pendiente."], ["RydeMe", "App de transporte; el único viaje rápido."], ["Desconocidos", "Personajes con misiones secundarias propias."], ["Coleccionable", "Objeto escondido que se cuenta en tus estadísticas."]
+  ],
+  "brands": {
+    "Fabricantes de vehículos": ["Grotti (Carbonizzare, Furia, Cheetah)", "Pegassi (Vitello)", "Progen (Emerus)", "Vapid (Dominator, Stanier, Riata)", "Bravado (Gauntlet)", "Benefactor", "Dinka (Enduro)", "Annis (Elegy)", "Pfister (Comet)", "Nagasaki (SFB 1000)", "Principe (Alvino)", "Lustrous (Toros)", "Ascot (Paragon)", "Shitzu (Squalo)", "Crest (kayak)", "Ganado", "Coil (Raiden, eléctrico)", "BF (Injection)", "Western (Cliffhanger)"],
+    "Tiendas y servicios": ["Ammu-Nation (armas)", "Pay 'n' Spray (pintura)", "Iron & Oak (armería)", "Chuck's Tackle & Shot (pesca y caza)", "Sunrise Premium Autos (concesionario)", "Game Horde (videojuegos)", "Eris (ropa y zapatillas)", "Kingpin Bowling", "Rusty Anchor"],
+    "Apps y redes": ["BuckMe (banco)", "RydeMe (transporte)", "WAiNK (escáner)", "Snapmatic (red social)", "Scooter Bros (entrega de coches)", "Vice City Real Estate (garajes)"],
+    "Empresas y negocios": ["Megamundo", "Only Raw Records", "Paradise Taxi", "Lombank y Fleeca (bancos)", "Sinfrontera National Bank", "Payday Loans (prestamistas)", "JoySystem (consolas parodia)"],
+    "Edición Ultimate": ["Rideout Customs", "Sara's Unisex Salon", "Stock 305", "Electric Fang Tattoo", "One-Eyed Willie's"]
+  },
+  "completionNotToDo": ["La mayoría de misiones de desconocidos (aunque algunas tareas opcionales cuentan).", "Los 280 vehículos «destacados», cazar o despellejar animales (salvo los encargos de Bret) y recoger la droga de los flamencos (basta con romperlos).", "Terminar los videojuegos (basta con jugarlos), los dos campos de golf grandes y las medallas de bronce y plata.", "Las misiones con tiempo límite."],
+  "completionOrder": ["Durante la historia: escanea con WAiNK, estudia animales y rompe flamencos mientras viajas.", "Al llegar a cada región: medita, bucea y despeja la niebla del mapa.", "Capítulos 3 y 4: haz los robos (bancos, joyerías, bandas) y vende a peristas; sumas dinero y progreso a la vez.", "Tras los créditos: abre la lista del 100 % y ve tachando por bloques, de lo más largo (acrobacias, desafíos) a lo más corto.", "Deja para el final las pruebas de dron y los campos de tiro: exigen práctica."],
+  "platinumRoute": ["Historia (60–80 h). Disfrútala. Ve escaneando vehículos y estudiando animales por el camino.", "Robos y economía. Con las cámaras acorazadas desbloqueadas, consigue «Maximum Withdrawal», «Dime on the Dollar», «Little Boxes» y «Treat Yo Self» casi a la vez.", "Desconocidos. Termina las cadenas abiertas tras los créditos.", "Limpieza del 100 %. Sigue la «Guía del 100 %».", "Lo más duro al final: oros en tiro, pruebas de dron y acrobacias."],
+  "trophyFacts": [ ["Trofeos", "55 (incluido el platino)"], ["Dificultad estimada", "5 de 10"], ["Tiempo al platino", "Unas 200 horas"], ["Perdibles", "Ninguno según las guías"], ["Online", "No hay trofeos online"], ["Trucos", "Desactivan los trofeos en esa sesión"] ],
+  "timedMissions": "Con límite de tiempo: los encargos de Shirley (capítulo 1), la carrera contra Yago (capítulo 3, icono de reloj de arena) y una llamada para Lucia (capítulo 4). No hacen falta para el 100 % ni para trofeos [COMUNIDAD].",
+  "pending": ["Estadísticas de daño, precisión, alcance y cadencia de las armas.", "Aceleración, frenada y plazas de los vehículos; datos de barcos, aviones y helicópteros.", "Plazas de la mayoría de garajes.", "Personaje, objetivos y recompensas de cada misión.", "Número y ubicación de hospitales, comisarías, gasolineras y restaurantes.", "Ubicación numerada de cada coleccionable.", "Ingresos de los negocios de la edición Ultimate.", "Número exacto de finales (6 o 14 según la fuente).", "Requisitos de «Challenging Tank», «Personal Best» y «Actions Speak Louder».", "Duración del ciclo día-noche.", "Territorio de cinco bandas.", "Rareza de los trofeos y equivalencia exacta con los logros de Xbox."]
+}

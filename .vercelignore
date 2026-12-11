@@ -1,0 +1,10 @@
+*.zip
+.claude
+README.md
+.env*
+.gitignore
+.vercel
+
+scripts
+docs
+CHANGELOG.md

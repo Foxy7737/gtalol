@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>GTA VI — Leonida Hub · Enciclopedia interactiva no oficial</title>
+  <meta name="description" content="Enciclopedia interactiva no oficial de Grand Theft Auto VI en español: mapa de Leonida, vehículos, armas, misiones, trofeos, guía del 100 %, economía, secretos y seguimiento de progreso.">
+  <meta name="keywords" content="GTA VI, GTA 6, Leonida, Vice City, guía, trofeos, 100%, misiones, vehículos, armas, mapa">
+  <meta name="author" content="Leonida Hub (fan site no oficial)">
+  <meta name="theme-color" content="#0b0614">
+  <meta name="color-scheme" content="dark light">
+  <link rel="canonical" href="https://leonida-hub-rust.vercel.app/">
+
+  <!-- Open Graph / redes sociales -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="GTA VI — Leonida Hub">
+  <meta property="og:title" content="GTA VI — Leonida Hub · Enciclopedia interactiva no oficial">
+  <meta property="og:description" content="Mapa, vehículos, armas, misiones, trofeos, guía del 100 % y progreso personal. Web de fans no oficial.">
+  <meta property="og:image" content="https://leonida-hub-rust.vercel.app/assets/images/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GTA VI — Leonida Hub">
+  <meta name="twitter:description" content="Enciclopedia interactiva no oficial de GTA VI en español.">
+  <meta name="twitter:image" content="https://leonida-hub-rust.vercel.app/assets/images/og-image.png">
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/icon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Leonida Hub">
+
+  <!-- Bibliotecas externas: se precargan sin bloquear -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/v2.css">
+  <link rel="stylesheet" href="css/v3.css">
+  <link rel="stylesheet" href="css/v4.css">
+
+  <!-- Aplica el tema guardado antes de pintar para evitar parpadeos -->
+  <script src="js/boot-theme.js"></script>
+
+  <!-- Datos estructurados -->
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebSite","name":"GTA VI — Leonida Hub","alternateName":"Leonida Hub","url":"https://leonida-hub-rust.vercel.app/","inLanguage":"es","description":"Enciclopedia interactiva no oficial de Grand Theft Auto VI en español.","isAccessibleForFree":true}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <!-- Fondo cinematográfico fijo (ilustración original) -->
+  <div class="bg-scene" aria-hidden="true">
+    <div class="bg-glow"></div>
+    <img class="bg-skyline" src="assets/images/skyline.svg" alt="" width="1600" height="400" decoding="async">
+  </div>
+
+  <!-- Pantalla de entrada -->
+  <div id="splash" class="splash" aria-hidden="true">
+    <div class="splash-sun"></div>
+    <div class="splash-title"><span>GTA VI</span><strong>LEONIDA HUB</strong></div>
+  </div>
+
+  <div class="app">
+    <!-- Menú lateral (PC) / cajón (móvil) -->
+    <aside id="sidebar" class="sidebar" aria-label="Navegación principal">
+      <div class="sidebar-head">
+        <a href="#/inicio" class="brand" aria-label="GTA VI Leonida Hub, ir al inicio">
+          <img src="assets/icons/icon.svg" alt="" width="36" height="36">
+          <span class="brand-text"><small>GTA VI</small>Leonida Hub</span>
+        </a>
+        <button class="icon-btn sidebar-close" type="button" data-action="close-sidebar" aria-label="Cerrar menú">✕</button>
+      </div>
+      <nav id="nav" class="nav"></nav>
+      <div class="sidebar-foot">
+        <span class="badge badge-unofficial">Web de fans no oficial</span>
+        <p class="tiny muted">Sin relación con Rockstar Games ni Take-Two.</p>
+      </div>
+    </aside>
+    <div class="sidebar-backdrop" data-action="close-sidebar"></div>
+
+    <div class="main-col">
+      <!-- Barra superior -->
+      <header class="topbar">
+        <button class="icon-btn menu-btn" type="button" data-action="toggle-sidebar" aria-label="Abrir menú" aria-controls="sidebar">☰</button>
+        <button class="search-trigger" type="button" data-action="open-search" aria-label="Buscar vehículos, misiones, trofeos… en toda la web (Ctrl + K)">
+          <span aria-hidden="true">⌕</span><span class="search-trigger-text">Buscar vehículos, misiones, trofeos…</span><kbd>Ctrl K</kbd>
+        </button>
+        <div class="topbar-actions">
+          <label class="spoiler-quick" title="Nivel de spoilers">
+            <span class="sr-only">Nivel de spoilers</span>
+            <select id="spoilerQuick" aria-label="Nivel de spoilers">
+              <option value="0">Sin spoilers</option>
+            </select>
+          </label>
+          <a class="icon-btn bell-btn" href="#/avisos" id="bellBtn" title="Centro de avisos"><span aria-hidden="true">🔔</span><span class="sr-only">Avisos</span> <span class="bell-count" id="bellCount" hidden>0</span><span class="sr-only" id="bellSr"></span></a>
+          <button class="icon-btn" type="button" data-action="open-immersive" aria-label="Modo inmersivo" title="Modo inmersivo">⛶</button>
+          <button class="icon-btn" type="button" data-action="toggle-theme" aria-label="Cambiar entre modo claro y oscuro" title="Modo claro/oscuro">◐</button>
+          <a class="profile-chip" href="#/logros" id="profileChip" title="Tu perfil">
+            <span class="p-avatar" id="profileAvatar" aria-hidden="true">🌴</span>
+            <span class="profile-meta"><strong id="profileName">Perfil</strong><small id="profileLevel">Nivel 1</small></span>
+          </a>
+        </div>
+      </header>
+
+      <main id="main" class="view" tabindex="-1" aria-live="polite"></main>
+
+      <footer class="site-footer">
+        <p><strong>GTA VI — Leonida Hub</strong> es una publicación de fans <strong>no oficial</strong>. No está patrocinada ni aprobada por Rockstar Games ni por Take-Two Interactive. GTA, Grand Theft Auto, Rockstar Games y los nombres del juego son marcas de sus dueños. Todas las ilustraciones son originales y orientativas.</p>
+        <p class="tiny muted">Datos recopilados hasta el <span id="footerDate">8/12/2026</span> · <a href="#/fuentes">Fuentes y metodología</a> · <a href="#/ajustes">Ajustes</a></p>
+      </footer>
+    </div>
+
+    <!-- Navegación inferior en móvil -->
+    <nav class="bottom-nav" aria-label="Accesos rápidos">
+      <a href="#/inicio" data-route="inicio"><span aria-hidden="true">⌂</span>Inicio</a>
+      <a href="#/mapa" data-route="mapa"><span aria-hidden="true">◎</span>Mapa</a>
+      <a href="#/panel" data-route="panel"><span aria-hidden="true">▦</span>Panel</a>
+      <a href="#/misiones" data-route="misiones"><span aria-hidden="true">✦</span>Misiones</a>
+      <button type="button" data-action="more-menu"><span aria-hidden="true">☰</span>Más</button>
+    </nav>
+  </div>
+
+  <!-- Buscador global -->
+  <div id="searchModal" class="modal search-modal" role="dialog" aria-modal="true" aria-labelledby="searchTitle" hidden>
+    <div class="modal-card search-card">
+      <h2 id="searchTitle" class="sr-only">Buscador global</h2>
+      <div class="search-input-wrap">
+        <span aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" autocomplete="off" spellcheck="false" placeholder="Busca en toda Leonida… (tolera pequeñas erratas)" aria-controls="searchResults" aria-autocomplete="list">
+        <button class="icon-btn" type="button" data-action="close-modal" aria-label="Cerrar buscador">✕</button>
+      </div>
+      <div id="searchFilters" class="chips" role="group" aria-label="Filtrar por categoría"></div>
+      <ul id="searchResults" class="search-results" role="listbox" aria-label="Resultados"></ul>
+      <p class="tiny muted search-hint"><kbd>↑</kbd><kbd>↓</kbd> moverse · <kbd>Enter</kbd> abrir · <kbd>Esc</kbd> cerrar</p>
+    </div>
+  </div>
+
+  <!-- Modal genérico -->
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="modalTitle"></h2>
+        <button class="icon-btn" type="button" data-action="close-modal" aria-label="Cerrar">✕</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toasts" class="toasts" aria-live="assertive" aria-atomic="false"></div>
+
+  <!-- Teléfono virtual y modo inmersivo (se rellenan al abrirlos) -->
+  <button class="phone-fab" type="button" data-action="open-phone" aria-label="Abrir el teléfono de Leonida Hub" title="Teléfono">📱</button>
+  <div id="phoneOverlay" class="phone-overlay" hidden></div>
+  <div id="immersive" class="immersive" role="dialog" aria-modal="true" aria-label="Modo inmersivo" hidden></div>
+  <div id="offlineBand" class="offline-band" role="status" hidden>Sin conexión · modo offline</div>
+
+  <noscript><div class="noscript">
+    <h1>GTA VI — Leonida Hub</h1>
+    <p>Enciclopedia interactiva no oficial de Grand Theft Auto VI en español. La versión interactiva necesita JavaScript.</p>
+    <p>Consulta las fichas en HTML: <a href="enciclopedia/index.html">enciclopedia en versión estática</a>.</p>
+  </div></noscript>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

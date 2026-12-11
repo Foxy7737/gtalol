@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <!-- ESQUEMA ILUSTRATIVO ORIGINAL. Agrupa los seis condados citados por la guía base.
+       No es el mapa del juego, no está a escala y no indica posiciones reales. -->
+  <defs>
+    <pattern id="waves" width="40" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0 10 Q10 4 20 10 T40 10" fill="none" stroke="#1f3a6b" stroke-width="1.5" opacity=".6"/>
+    </pattern>
+    <pattern id="swamp" width="18" height="18" patternUnits="userSpaceOnUse">
+      <path d="M3 14 l3 -6 l3 6 M10 9 l3 -6 l3 6" fill="none" stroke="#3ddc84" stroke-width="1.2" opacity=".5"/>
+    </pattern>
+    <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M50 0 L0 0 0 50" fill="none" stroke="#ffffff" stroke-width=".4" opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="1000" fill="#0c1430"/>
+  <rect width="1000" height="1000" fill="url(#waves)"/>
+  <rect width="1000" height="1000" fill="url(#grid)"/>
+
+  <!-- Masa continental esquemática -->
+  <path d="M240 60 H890 Q910 60 910 80 V330 H930 V740 Q930 760 910 760 H700 V720 H490 V620 H160 V330 H240 Z" fill="#1b1238" stroke="#3b2a6b" stroke-width="3"/>
+
+  <!-- Condados (cajas redondeadas) -->
+  <g stroke-width="2.5" fill-opacity=".22">
+    <rect x="250" y="70" width="320" height="250" rx="22" fill="#19e6d4" stroke="#19e6d4"/>
+    <rect x="590" y="70" width="290" height="250" rx="22" fill="#8b3dff" stroke="#8b3dff"/>
+    <rect x="170" y="340" width="300" height="270" rx="22" fill="#ff8a3d" stroke="#ff8a3d"/>
+    <rect x="490" y="340" width="210" height="370" rx="22" fill="#3ddc84" stroke="#3ddc84"/>
+    <rect x="720" y="340" width="200" height="390" rx="22" fill="#ff2e88" stroke="#ff2e88"/>
+  </g>
+  <rect x="490" y="340" width="210" height="370" rx="22" fill="url(#swamp)"/>
+  <!-- Lago esquemático en Leonard -->
+  <ellipse cx="790" cy="230" rx="60" ry="38" fill="#0c1430" stroke="#19e6d4" stroke-width="2" opacity=".85"/>
+  <!-- Cayos esquemáticos (Mariana) -->
+  <g fill="#ffd23f" fill-opacity=".22" stroke="#ffd23f" stroke-width="2.5">
+    <rect x="260" y="760" width="560" height="170" rx="26" fill-opacity=".06" stroke-dasharray="10 8"/>
+    <ellipse cx="760" cy="800" rx="42" ry="18"/>
+    <ellipse cx="670" cy="830" rx="50" ry="18"/>
+    <ellipse cx="570" cy="855" rx="55" ry="18"/>
+    <ellipse cx="460" cy="875" rx="55" ry="17"/>
+    <ellipse cx="350" cy="890" rx="60" ry="18"/>
+  </g>
+  <text x="500" y="985" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#ffd23f" opacity=".85">ESQUEMA ILUSTRATIVO · NO A ESCALA · NO ES EL MAPA DEL JUEGO</text></svg>

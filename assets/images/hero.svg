@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" preserveAspectRatio="xMidYMid slice">
+  <!-- Escena original de atardecer tropical (ilustración propia y orientativa) -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a0733"/>
+      <stop offset=".45" stop-color="#5b1470"/>
+      <stop offset=".72" stop-color="#ff2e88"/>
+      <stop offset="1" stop-color="#ff8a3d"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd23f"/>
+      <stop offset="1" stop-color="#ff2e88"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a0d4f"/>
+      <stop offset="1" stop-color="#0b0614"/>
+    </linearGradient>
+    <clipPath id="sunclip"><rect x="0" y="0" width="1600" height="470"/></clipPath>
+  </defs>
+  <rect width="1600" height="700" fill="url(#sky)"/>
+  <g fill="#fff" opacity=".7">
+    <circle cx="120" cy="60" r="1.6"/><circle cx="340" cy="120" r="1.2"/><circle cx="520" cy="40" r="1.4"/><circle cx="760" cy="90" r="1"/>
+    <circle cx="1020" cy="50" r="1.5"/><circle cx="1240" cy="110" r="1.2"/><circle cx="1450" cy="70" r="1.6"/><circle cx="900" cy="150" r="1"/>
+  </g>
+  <g clip-path="url(#sunclip)" class="hero-sun">
+    <circle cx="1080" cy="400" r="210" fill="url(#sun)"/>
+    <g fill="#5b1470" opacity=".85">
+      <rect x="860" y="330" width="440" height="8"/><rect x="860" y="360" width="440" height="11"/>
+      <rect x="860" y="392" width="440" height="14"/><rect x="860" y="426" width="440" height="18"/>
+    </g>
+  </g>
+  <rect y="470" width="1600" height="230" fill="url(#sea)"/>
+  <g stroke="#ff8a3d" stroke-width="3" opacity=".55">
+    <line x1="900" y1="495" x2="1260" y2="495"/><line x1="940" y1="525" x2="1220" y2="525"/><line x1="990" y1="560" x2="1170" y2="560"/>
+  </g>
+  <!-- Skyline -->
+  <g fill="#14072a">
+    <rect x="80" y="300" width="70" height="170"/><rect x="160" y="250" width="50" height="220"/><path d="M160 250 L185 210 L210 250Z"/>
+    <rect x="220" y="330" width="90" height="140"/><rect x="320" y="280" width="60" height="190"/><rect x="390" y="350" width="80" height="120"/>
+    <rect x="480" y="230" width="44" height="240"/><rect x="530" y="310" width="70" height="160"/>
+  </g>
+  <g fill="#ff2e88" opacity=".6">
+    <rect x="92" y="320" width="6" height="8"/><rect x="110" y="340" width="6" height="8"/><rect x="128" y="360" width="6" height="8"/>
+    <rect x="172" y="280" width="6" height="8"/><rect x="190" y="300" width="6" height="8"/><rect x="490" y="260" width="6" height="8"/>
+    <rect x="506" y="300" width="6" height="8"/><rect x="332" y="300" width="6" height="8"/><rect x="350" y="330" width="6" height="8"/>
+  </g>
+  <g fill="#19e6d4" opacity=".55">
+    <rect x="236" y="350" width="8" height="6"/><rect x="262" y="370" width="8" height="6"/><rect x="404" y="370" width="8" height="6"/><rect x="548" y="330" width="8" height="6"/>
+  </g>
+  <!-- Palmeras en primer plano -->
+  <g fill="#0b0614">
+    <g transform="translate(1440 700) scale(1.6)">
+      <path d="M0 0 C 6 -90 14 -170 30 -250 L36 -250 C 24 -170 16 -90 14 0 Z"/>
+      <path d="M33 -252 C -10 -270 -50 -250 -70 -225 C -30 -240 0 -240 33 -245 Z"/>
+      <path d="M33 -252 C 70 -280 120 -265 140 -235 C 100 -250 70 -248 33 -245 Z"/>
+      <path d="M33 -252 C 10 -300 -20 -310 -45 -300 C -10 -295 15 -280 33 -248 Z"/>
+      <path d="M33 -252 C 60 -300 95 -310 115 -295 C 85 -292 60 -280 35 -248 Z"/>
+      <path d="M33 -250 C 0 -230 -25 -195 -30 -170 C -10 -200 10 -222 35 -246 Z"/>
+      <path d="M33 -250 C 70 -230 95 -195 98 -168 C 80 -200 60 -222 33 -246 Z"/>
+    </g>
+    <g transform="translate(700 700) scale(1.2)">
+      <path d="M0 0 C 6 -90 14 -170 30 -250 L36 -250 C 24 -170 16 -90 14 0 Z"/>
+      <path d="M33 -252 C -10 -270 -50 -250 -70 -225 C -30 -240 0 -240 33 -245 Z"/>
+      <path d="M33 -252 C 70 -280 120 -265 140 -235 C 100 -250 70 -248 33 -245 Z"/>
+      <path d="M33 -252 C 10 -300 -20 -310 -45 -300 C -10 -295 15 -280 33 -248 Z"/>
+      <path d="M33 -252 C 60 -300 95 -310 115 -295 C 85 -292 60 -280 35 -248 Z"/>
+    </g>
+  </g>
+</svg>

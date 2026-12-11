@@ -1,0 +1,71 @@
+/* =========================================================
+   Leonida Hub — Ultimate Experience (4.0)
+   Estilos de la intro y de los módulos nuevos. Se carga después de v3.css.
+   Colores de la guía 4.0: #080810 #160D2B #FF3CAC #00E5FF #FF8A45 #FFD166 #F5F5F7
+   ========================================================= */
+
+/* ---------- Intro de bienvenida ---------- */
+.intro { position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center; overflow: hidden; cursor: pointer; background: #080810; transition: opacity .35s ease; }
+.intro.out { opacity: 0; pointer-events: none; }
+.intro-sky { position: absolute; inset: 0; background: linear-gradient(180deg, #160D2B 0%, #5a1d5e 38%, #FF3CAC 62%, #FF8A45 80%, #FFD166 100%); }
+/* Solo se animan opacity y transform (los compone la GPU, sin repintar ni bloquear el hilo principal) */
+.intro-sky::after { content: ''; position: absolute; inset: 0; background: #080810; animation: intro-dawn 2.2s ease-out both; }
+.intro-sun { position: absolute; left: 50%; bottom: 18%; width: min(46vw, 360px); aspect-ratio: 1; transform: translateX(-50%); border-radius: 50%;
+  background: repeating-linear-gradient(180deg, #FFD166 0 14px, transparent 14px 20px), radial-gradient(circle, #FFD166, #FF8A45);
+  -webkit-mask: linear-gradient(#000 55%, transparent 56%, #000 60%, transparent 61%, #000 66%, transparent 67%, #000 73%, transparent 74%);
+          mask: linear-gradient(#000 55%, transparent 56%, #000 60%, transparent 61%, #000 66%, transparent 67%, #000 73%, transparent 74%);
+  will-change: transform, opacity; animation: intro-sun 2.6s cubic-bezier(.2, .8, .2, 1) both; }
+.intro-city { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 42%; animation: intro-city 1.4s .2s ease-out both; }
+.intro-title { position: relative; z-index: 2; text-align: center; color: #F5F5F7; margin-top: -18vh; padding: 0 16px; }
+.intro-title span { display: block; font-size: .78rem; letter-spacing: .4em; text-transform: uppercase; color: #FFD166; animation: intro-fade .6s .3s both; }
+.intro-title strong { display: block; font-family: var(--font-display); font-size: clamp(2.4rem, 9vw, 5rem); letter-spacing: .04em; text-shadow: 0 0 28px rgba(255, 60, 172, .75), 0 4px 0 rgba(8, 8, 16, .5); animation: intro-title .9s .45s cubic-bezier(.2, .8, .2, 1) both; }
+.intro-title em { display: block; font-style: normal; color: #00E5FF; letter-spacing: .1em; margin-top: 6px; animation: intro-fade .6s 1s both; }
+.intro-skip { position: absolute; right: 18px; bottom: calc(18px + env(safe-area-inset-bottom)); z-index: 3; background: rgba(8, 8, 16, .65); color: #F5F5F7; border-color: rgba(245, 245, 247, .35); }
+@keyframes intro-dawn { from { opacity: .65; } to { opacity: 0; } }
+@keyframes intro-sun { from { transform: translate(-50%, 45%); opacity: 0; } to { transform: translate(-50%, 0); opacity: 1; } }
+@keyframes intro-city { from { transform: translateY(30%); } to { transform: none; } }
+@keyframes intro-title { from { opacity: 0; transform: translateY(18px) scale(.96); } to { opacity: 1; transform: none; } }
+@keyframes intro-fade { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .intro, .intro * { animation: none !important; } }
+
+/* ---------- Menú: favoritos y navegación por teclado ---------- */
+.nav-group.fav-group { color: var(--gold, #FFD166); }
+#nav a:focus-visible { outline: 2px solid var(--teal); outline-offset: -2px; }
+
+/* ---------- Atlas de fauna ---------- */
+.fauna-grid { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.fauna-card { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 10px 12px; border-radius: var(--radius-sm); border: 1px solid var(--border); background: var(--surface); }
+.fauna-card.seen { border-color: rgba(61, 220, 132, .45); box-shadow: inset 3px 0 0 var(--green); }
+.fauna-ic { font-size: 1.6rem; line-height: 1; }
+.fauna-card .icon-btn[aria-pressed="true"] { color: var(--gold, #FFD166); }
+
+/* ---------- Visit Leonida ---------- */
+.passport { background: linear-gradient(135deg, rgba(0, 229, 255, .08), rgba(255, 60, 172, .08)), var(--surface); }
+.pp-stamps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 10px; }
+.pp-stamp { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; text-align: center; min-height: 96px; padding: 8px; border-radius: 50%; aspect-ratio: 1; border: 2px dashed var(--border-strong); color: var(--muted); font-size: .72rem; }
+.pp-stamp span { font-size: 1.5rem; filter: grayscale(1); opacity: .5; }
+.pp-stamp.on { border: 3px double var(--pink); color: var(--text); transform: rotate(-6deg); background: rgba(255, 60, 172, .08); }
+.pp-stamp.on span { filter: none; opacity: 1; }
+.visit-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.itinerary { padding: 10px 12px; border-radius: var(--radius-sm); border: 1px solid var(--border); background: var(--surface); }
+.itinerary ol { margin: 6px 0 0; padding-left: 20px; }
+
+/* ---------- Radio ---------- */
+.radio-grid { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.radio-card .icon-btn[aria-pressed="true"] { color: var(--gold, #FFD166); }
+
+/* ---------- Decisiones ---------- */
+.decision-tree { list-style: none; padding: 0 0 0 18px; margin: 0; display: grid; gap: 12px; border-left: 2px solid var(--border-strong); }
+.decision-node { position: relative; }
+.decision-node::before { content: ''; position: absolute; left: -26px; top: 22px; width: 14px; height: 14px; border-radius: 50%; background: var(--bg); border: 2px solid var(--border-strong); }
+.decision-node.ok::before { background: var(--green); border-color: var(--green); }
+.decision-node.bad::before { background: var(--pink); border-color: var(--pink); }
+
+/* ---------- Snapmatic ---------- */
+.snap-grid { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.snap { position: relative; border-radius: var(--radius-sm); overflow: hidden; border: 1px solid var(--border); background: var(--surface); }
+.snap-img { display: block; width: 100%; padding: 0; border: 0; background: #000; cursor: zoom-in; }
+.snap-img img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.snap-meta { padding: 8px 10px; }
+.snap-fav { position: absolute; top: 6px; right: 6px; background: rgba(8, 8, 16, .6); color: #F5F5F7; }
+.snap-fav[aria-pressed="true"] { color: #FFD166; }

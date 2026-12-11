@@ -1,0 +1,160 @@
+/* =========================================================
+   Leonida Hub — Next Generation (3.0)
+   Estilos de los módulos nuevos. Se carga después de v2.css.
+   ========================================================= */
+
+/* ---------- Utilidades ---------- */
+.grid-2-1 { display: grid; gap: 18px; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+@media (max-width: 900px) { .grid-2-1 { grid-template-columns: 1fr; } }
+.list-plain { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+.gold-text { background: var(--grad-gold, linear-gradient(135deg, #ffe7a0, #ffcf5a, #c8932b)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.kbd-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.est-badge { display: inline-block; font-size: .72rem; padding: 2px 8px; border-radius: 999px; border: 1px dashed var(--border-strong); color: var(--muted); }
+.official-badge { display: inline-block; font-size: .72rem; padding: 2px 8px; border-radius: 999px; background: rgba(61, 220, 132, .16); color: var(--green); border: 1px solid rgba(61, 220, 132, .4); }
+
+/* ---------- Accesibilidad (auditoría Lighthouse) ---------- */
+p.tiny a, .site-footer a, .callout a, .muted a { text-decoration: underline; text-underline-offset: 2px; }
+
+/* ---------- Campana de avisos ---------- */
+.bell-btn { position: relative; text-decoration: none; }
+.bell-count { position: absolute; top: -4px; right: -4px; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 999px; background: var(--pink); color: #fff; font-size: .68rem; font-weight: 800; line-height: 18px; text-align: center; box-shadow: 0 0 0 2px var(--bg); }
+.notif-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.notif { display: flex; gap: 12px; align-items: flex-start; padding: 10px 12px; border-radius: var(--radius-sm); border: 1px solid var(--border); background: var(--surface); }
+.notif.unread { border-color: var(--pink); box-shadow: inset 3px 0 0 var(--pink); }
+.notif-ic { font-size: 1.3rem; line-height: 1; }
+
+/* ---------- Perfil: vitrina y prestigio ---------- */
+.showcase { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 12px; }
+.showcase-item { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; padding: 14px 8px; border-radius: var(--radius-sm); background: linear-gradient(160deg, rgba(255, 207, 90, .14), transparent 70%); border: 1px solid rgba(255, 207, 90, .35); }
+.prestige-stars { color: var(--gold, #ffcf5a); letter-spacing: 1px; text-shadow: 0 0 8px rgba(255, 207, 90, .6); }
+.ach-card .icon-btn[aria-pressed="true"] { color: var(--gold, #ffcf5a); }
+
+/* ---------- Inicio ---------- */
+.resume-link { display: inline-flex; flex-wrap: wrap; gap: 6px; align-items: baseline; padding: 8px 14px; border-radius: 999px; background: rgba(0, 0, 0, .35); border: 1px solid var(--border-strong); color: #fff; text-decoration: none; backdrop-filter: var(--blur); }
+.resume-link:hover { border-color: var(--teal); }
+.select-sm { min-height: 32px; padding: 0 10px; border-radius: 10px; background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
+
+/* ---------- Retos ---------- */
+.ch-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.ch-row { display: flex; gap: 10px; align-items: center; }
+.ch-row.done strong, .ch-row.done span:not(.tiny) { opacity: .7; }
+.ch-bar { height: 6px; border-radius: 999px; background: var(--surface-2); overflow: hidden; margin: 6px 0 2px; }
+.ch-bar > span { display: block; height: 100%; background: var(--grad-sunset); border-radius: inherit; }
+
+/* ---------- Modo compañero ---------- */
+.companion { max-width: 640px; margin: 0 auto; }
+.comp-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 12px; }
+.comp-btn { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-height: 96px; border-radius: var(--radius); border: 1px solid var(--border-strong); background: var(--surface-2); color: var(--text); font-weight: 800; font-size: 1.05rem; text-decoration: none; cursor: pointer; font-family: inherit; }
+.comp-btn span { font-size: 1.9rem; }
+.comp-btn:hover, .comp-btn:focus-visible { border-color: var(--pink); }
+.btn-lg { min-height: 56px; padding: 0 22px; font-size: 1.05rem; }
+.comp-clock { font-family: var(--font-display); font-size: clamp(2.2rem, 9vw, 3.4rem); margin: 4px 0 10px; font-variant-numeric: tabular-nums; }
+.h3 { font-size: 1.1rem; }
+.companion textarea { width: 100%; }
+.companion.hand-left .row { flex-direction: row-reverse; justify-content: flex-end; }
+
+/* ---------- Cartas ---------- */
+.tcard-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 16px; }
+.tcard { position: relative; aspect-ratio: 5 / 7; perspective: 900px; --rc: #9aa3b5; }
+.tcard.r-poco { --rc: #3ddc84; } .tcard.r-rara { --rc: #19a8ff; } .tcard.r-epica { --rc: #b05cff; }
+.tcard.r-legendaria { --rc: #ff8a3d; } .tcard.r-coleccionista { --rc: #ffcf5a; }
+.tcard-inner { all: unset; box-sizing: border-box; position: absolute; inset: 0; cursor: pointer; transform-style: preserve-3d; transition: transform .5s ease; border-radius: 16px; }
+.tcard-inner:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; }
+.tcard.flipped .tcard-inner { transform: rotateY(180deg); }
+.tcard-face { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 12px; text-align: center; border-radius: 16px; border: 2px solid var(--rc); background: linear-gradient(165deg, color-mix(in srgb, var(--rc) 22%, var(--surface-solid)), var(--surface-solid) 70%); backface-visibility: hidden; overflow: hidden; color: var(--text); }
+.tcard-face.back { transform: rotateY(180deg); justify-content: flex-start; text-align: left; align-items: stretch; }
+.tcard-rar { position: absolute; top: 8px; left: 10px; font-size: .66rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--rc); }
+.tcard-art { width: 100%; display: grid; place-items: center; min-height: 80px; }
+.tcard-art svg { width: 100%; height: auto; }
+.tcard-art .char-avatar { width: 72px; height: 72px; font-size: 1.6rem; }
+.card-emoji { font-size: 2.6rem; line-height: 1; }
+.tcard-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 8px; }
+.tcard.locked .tcard-face { filter: grayscale(.85); opacity: .65; border-style: dashed; }
+.tcard-fav { position: absolute; top: 4px; right: 4px; z-index: 2; color: var(--pink); }
+.tcard.r-legendaria .tcard-face.front, .tcard.r-coleccionista .tcard-face.front { box-shadow: 0 0 22px color-mix(in srgb, var(--rc) 45%, transparent); }
+.reduce-motion .tcard-inner { transition: none; }
+@media (prefers-reduced-motion: reduce) { .tcard-inner { transition: none; } }
+
+/* ---------- Tablero de investigación ---------- */
+.board-legend { display: flex; flex-wrap: wrap; gap: 8px; }
+.bl { font-size: .78rem; padding: 3px 10px; border-radius: 999px; border: 1px solid; }
+.bl-documentado, .bk-documentado { --bk: #3ddc84; } .bl-comunidad, .bk-comunidad { --bk: #ffd23f; } .bl-personal, .bk-personal { --bk: #6bb8ff; }
+.bl { border-color: var(--bk); color: var(--bk); }
+.board-wrap { overflow: auto; max-height: 70vh; border-radius: var(--radius); border: 1px solid var(--border); background: #3b2a1c; background-image: radial-gradient(rgba(0,0,0,.18) 1px, transparent 1px); background-size: 6px 6px; }
+.board-area { position: relative; }
+.board-links { position: absolute; inset: 0; pointer-events: none; }
+.bthread { fill: none; stroke: #ff4d5e; stroke-width: 2.5; filter: drop-shadow(0 1px 1px rgba(0,0,0,.5)); }
+.blabel { fill: #fff; font-size: 12px; text-anchor: middle; paint-order: stroke; stroke: #3b2a1c; stroke-width: 4px; }
+.bnode { position: absolute; padding: 8px 10px 10px; border-radius: 6px; background: #fffaf0; color: #222; box-shadow: 0 6px 14px rgba(0,0,0,.45); border-top: 6px solid var(--bk); display: flex; flex-direction: column; gap: 4px; }
+.bnode:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+.bnode.sel { outline: 3px dashed var(--pink); outline-offset: 3px; }
+.bnode.dragging { opacity: .85; z-index: 5; box-shadow: 0 14px 30px rgba(0,0,0,.6); }
+.bnode-head { display: flex; justify-content: space-between; cursor: grab; touch-action: none; user-select: none; color: #555; }
+.bnode-actions { display: flex; gap: 10px; margin-top: 2px; }
+.bnode-actions a, .bnode .link-btn { color: #7a1fbf; }
+.link-btn { background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; font: inherit; }
+.board-empty { position: absolute; top: 40px; left: 40px; color: #f3e6d6; }
+
+/* ---------- Leonida Times ---------- */
+.times { max-width: 1100px; margin: 0 auto; background: #f6f1e7; color: #1d1a16; padding: clamp(16px, 3vw, 36px); border-radius: 10px; font-family: Georgia, "Times New Roman", serif; }
+.times a { color: #7a1f3d; }
+.times .muted, .times .tiny.muted { color: #5c554b; }
+.times-mast { text-align: center; border-bottom: 4px double #1d1a16; padding-bottom: 10px; margin-bottom: 18px; }
+.times-mast h1 { font-family: "Old English Text MT", Georgia, serif; font-size: clamp(2.4rem, 7vw, 4.4rem); margin: 4px 0; color: #1d1a16; background: none; -webkit-text-fill-color: currentColor; }
+.times-lead h2 { font-size: clamp(1.5rem, 4vw, 2.3rem); margin: 4px 0; color: #1d1a16; }
+.times-lead { border-bottom: 1px solid #1d1a16; padding-bottom: 16px; margin-bottom: 16px; }
+.times-date { font-style: italic; color: #5c554b; }
+.times-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.times-cols > section + section { border-left: 1px solid #c9bfae; padding-left: 20px; }
+@media (max-width: 900px) { .times-cols { grid-template-columns: 1fr; } .times-cols > section + section { border-left: 0; padding-left: 0; border-top: 1px solid #c9bfae; padding-top: 16px; } }
+.times-sec { text-transform: uppercase; letter-spacing: .08em; font-size: .85rem; border-bottom: 2px solid #1d1a16; padding-bottom: 4px; color: #1d1a16; }
+.times-item { margin-bottom: 14px; } .times-item h4 { margin: 2px 0; font-size: 1.05rem; color: #1d1a16; }
+.times-fiction { background: #fff3c4; border-radius: 6px; padding: 12px; }
+.fiction-flag { font-family: var(--font); font-size: .8rem; font-weight: 700; background: #1d1a16; color: #fff3c4; padding: 6px 10px; border-radius: 4px; }
+.fiction-tag { display: inline-block; font-family: var(--font); font-size: .66rem; font-weight: 800; text-transform: uppercase; background: #b3261e; color: #fff; padding: 1px 6px; border-radius: 3px; }
+.times .tag { font-family: var(--font); }
+
+/* ---------- Comparador ---------- */
+a.tab { text-decoration: none; display: inline-block; }
+.tab[aria-current="page"] { color: var(--text); border-bottom-color: var(--pink); }
+.cmp-table { width: 100%; border-collapse: collapse; }
+.cmp-table th, .cmp-table td { padding: 10px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+.cmp-table thead th { position: sticky; top: 0; background: var(--surface-solid); }
+.cmp-table thead .icon-btn { margin-left: 6px; width: 28px; height: 28px; min-height: 28px; }
+.cmp-best { color: var(--green); font-weight: 800; }
+
+/* ---------- Minijuegos ---------- */
+.mem-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; max-width: 420px; }
+.mem-card { aspect-ratio: 1; font-size: clamp(1.4rem, 6vw, 2.2rem); border-radius: 12px; border: 1px solid var(--border-strong); background: var(--grad-neon); color: #fff; cursor: pointer; font-weight: 800; }
+.mem-card.open { background: var(--surface-2); color: var(--text); }
+.mem-card:disabled { opacity: .75; cursor: default; box-shadow: inset 0 0 0 2px var(--green); }
+.mg-choice { display: flex; flex-direction: column; gap: 6px; align-items: center; justify-content: center; min-height: 110px; font: inherit; color: var(--text); cursor: pointer; }
+.tl-list { list-style: none; padding: 0; display: grid; gap: 8px; }
+.tl-list li { display: flex; align-items: center; gap: 8px; padding: 10px 12px; border-radius: var(--radius-sm); border: 1px solid var(--border); background: var(--surface); }
+.tl-list li.ok { border-color: var(--green); } .tl-list li.bad { border-color: var(--red); }
+
+/* ---------- Imprimibles ---------- */
+.print-sheet { background: #fff; color: #111; padding: 28px; border-radius: 8px; max-width: 900px; margin: 0 auto; font-family: Georgia, "Times New Roman", serif; }
+.print-sheet h1 { color: #111; background: none; -webkit-text-fill-color: currentColor; font-size: 1.8rem; margin: 10px 0; }
+.print-sheet h2 { color: #111; font-size: 1.15rem; margin: 18px 0 6px; border-bottom: 1px solid #999; }
+.print-head { display: flex; justify-content: space-between; border-bottom: 2px solid #111; padding-bottom: 6px; }
+.print-foot { margin-top: 24px; border-top: 1px solid #999; padding-top: 6px; color: #444; }
+.ptable { width: 100%; border-collapse: collapse; font-size: .9rem; }
+.ptable th, .ptable td { border: 1px solid #bbb; padding: 4px 8px; text-align: left; color: #111; }
+.plist { list-style: none; padding: 0; margin: 0; font-size: .92rem; }
+.plist li { padding: 3px 0; border-bottom: 1px dotted #ccc; break-inside: avoid; }
+.plist.cols { columns: 2; column-gap: 28px; }
+.pbox { display: inline-block; width: 14px; height: 14px; border: 1.5px solid #111; vertical-align: -2px; margin-right: 6px; font-size: 11px; line-height: 12px; text-align: center; }
+.print-sheet .tiny { color: #444; }
+@media print {
+  @page { margin: 14mm; }
+  .no-print, .phone-fab, .to-top, .offline-band, #splash, .bell-btn { display: none !important; }
+  .view, .main-col, main { padding: 0 !important; margin: 0 !important; }
+  .print-sheet { padding: 0; max-width: none; border-radius: 0; }
+  .print-sheet h2 { break-after: avoid; }
+  .ptable tr { break-inside: avoid; }
+}
+
+/* ---------- Estabilidad del diseño (CLS): el pie no salta al pintar cada página ---------- */
+#main.view { min-height: calc(100vh - var(--topbar-h, 64px)); min-height: calc(100dvh - var(--topbar-h, 64px)); }
+

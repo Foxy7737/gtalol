@@ -1,0 +1,268 @@
+[
+  {
+    "id": "thrax", "name": "Thrax", "manufacturer": null, "category": "Superdeportivo",
+    "price": 70000, "priceLabel": "Coste de registro", "speed": 9.2, "handling": null, "handlingSurface": null,
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": "Ninguno",
+    "location": null, "unlock": "Registro caro (70.000 $). Necesitas plaza libre en un garaje.",
+    "customization": "Talleres de tuning (14 en Leonida). Lista de piezas y precios sin confirmar.",
+    "notes": "El más rápido del registro de vehículos del juego (velocidad 9,2/10).",
+    "tags": ["COMUNIDAD"], "sources": ["13", "gta6motors"], "spoiler": 0
+  },
+  {
+    "id": "emerus", "name": "Emerus", "manufacturer": "Progen", "category": "Superdeportivo",
+    "price": 29900, "priceLabel": "Coste de registro", "speed": 8.3, "handling": null, "handlingSurface": null,
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": "Ninguno (ciertas unidades)",
+    "location": "Hay una unidad sin localizador en un contenedor y una variante «Royal Ruby» (checklist de vehículos especiales).",
+    "unlock": "Registro: 29.900 $.",
+    "customization": "Talleres de tuning. Lista de piezas sin confirmar.",
+    "notes": "La mejor relación calidad-precio entre los superdeportivos, según las guías.",
+    "tags": ["COMUNIDAD"], "sources": ["13", "gta6motors"], "spoiler": 0
+  },
+  {
+    "id": "vitello", "name": "Vitello", "manufacturer": "Pegassi", "category": "Superdeportivo",
+    "price": null, "priceLabel": "Coste de registro", "speed": 8.2, "handling": null, "handlingSurface": null,
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": "Avanzado",
+    "location": null, "unlock": "Localizador avanzado: se registra en Pay 'n' Spray tras un encargo concreto de Randy (cap. 3).",
+    "customization": "Talleres de tuning. Lista de piezas sin confirmar.",
+    "notes": "Velocidad 8,2/10 en el registro del juego.",
+    "tags": ["COMUNIDAD"], "sources": ["13", "gta6motors"], "spoiler": 0
+  },
+  {
+    "id": "zorrusso", "name": "Zorrusso", "manufacturer": null, "category": "Deportivo",
+    "price": null, "priceLabel": "Coste de registro", "speed": null, "handling": 810, "handlingSurface": "asfalto",
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": null,
+    "location": null, "unlock": "Aparece en la misión principal «Steal the Zorrusso For Randy» (cap. 3).",
+    "customization": "Talleres de tuning. Lista de piezas sin confirmar.",
+    "notes": "Mejor nota de manejo en asfalto del ranking (810).",
+    "tags": ["COMUNIDAD"], "sources": ["13", "gta6motors"], "spoiler": 1
+  },
+  {
+    "id": "comet-s2", "name": "Comet S2", "manufacturer": "Pfister", "category": "Deportivo",
+    "price": null, "priceLabel": "Coste de registro", "speed": null, "handling": null, "handlingSurface": null,
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": null,
+    "location": null, "unlock": null, "customization": "Talleres de tuning.",
+    "notes": "Recomendado como deportivo equilibrado en velocidad y manejo.",
+    "tags": ["COMUNIDAD"], "sources": ["13"], "spoiler": 0
+  },
+  {
+    "id": "gauntlet-devils-rope", "name": "Gauntlet (Devil's Rope)", "manufacturer": "Bravado", "category": "Muscle",
+    "price": 8500, "priceLabel": "Coste de registro", "speed": null, "handling": null, "handlingSurface": null,
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": "Ninguno",
+    "location": "Hay un Gauntlet sin localizador en Ambrosia (checklist de vehículos especiales).",
+    "unlock": "Registro: 8.500 $. Sin localizador: se registra en el taller de Moses (cap. 2).",
+    "customization": "Talleres de tuning.",
+    "notes": "Barato, potente y con versiones sin localizador.",
+    "tags": ["COMUNIDAD"], "sources": ["13"], "spoiler": 0
+  },
+  {
+    "id": "gauntlet-hellfire", "name": "Gauntlet Hellfire", "manufacturer": "Bravado", "category": "Muscle",
+    "price": null, "priceLabel": "Coste de registro", "speed": null, "handling": 705, "handlingSurface": "asfalto",
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": null,
+    "location": null, "unlock": null, "customization": "Talleres de tuning.",
+    "notes": "Manejo en asfalto 705 en el registro del juego.",
+    "tags": ["COMUNIDAD"], "sources": ["gta6motors"], "spoiler": 0
+  },
+  {
+    "id": "kamacho-black-moth", "name": "Kamacho (Black Moth)", "manufacturer": null, "category": "Todoterreno",
+    "price": 6700, "priceLabel": "Coste de registro", "speed": null, "handling": null, "handlingSurface": null,
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": "Ninguno",
+    "location": null, "unlock": "Registro: 6.700 $.", "customization": "Talleres de tuning.",
+    "notes": "Ideal para el norte de Leonida y los pantanos.",
+    "tags": ["COMUNIDAD"], "sources": ["13"], "spoiler": 0
+  },
+  {
+    "id": "caracara-truth-justice", "name": "Caracara (Truth & Justice)", "manufacturer": null, "category": "Todoterreno",
+    "price": 5550, "priceLabel": "Coste de registro", "speed": null, "handling": null, "handlingSurface": null,
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": "Ninguno",
+    "location": null, "unlock": "Registro: 5.550 $.", "customization": "Talleres de tuning.",
+    "notes": "Todoterreno recomendado para pantanos y caminos.",
+    "tags": ["COMUNIDAD"], "sources": ["13"], "spoiler": 0
+  },
+  {
+    "id": "toros-charred", "name": "Toros (Charred)", "manufacturer": "Lustrous", "category": "SUV",
+    "price": 8950, "priceLabel": "Coste de registro", "speed": null, "handling": 604, "handlingSurface": "asfalto",
+    "acceleration": null, "braking": null, "seats": null, "trunk": 6, "tracker": "Ninguno",
+    "location": null, "unlock": "Registro: 8.950 $.", "customization": "Talleres de tuning.",
+    "notes": "SUV de diario: seis huecos de maletero y buen manejo.",
+    "tags": ["COMUNIDAD"], "sources": ["13", "gta6motors"], "spoiler": 0
+  },
+  {
+    "id": "bf-injection", "name": "BF Injection", "manufacturer": "BF", "category": "Todoterreno",
+    "price": null, "priceLabel": "Coste de registro", "speed": null, "handling": 676, "handlingSurface": "tierra",
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": null,
+    "location": null, "unlock": null, "customization": "Talleres de tuning.",
+    "notes": "Manejo en tierra 676.",
+    "tags": ["COMUNIDAD"], "sources": ["gta6motors"], "spoiler": 0
+  },
+  {
+    "id": "sfb-1000", "name": "SFB 1000", "manufacturer": "Nagasaki", "category": "Moto",
+    "price": null, "priceLabel": "Coste de registro", "speed": 7.1, "handling": null, "handlingSurface": null,
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": null,
+    "location": null, "unlock": null, "customization": "Talleres de tuning.",
+    "notes": "La moto más completa según las guías. Velocidad 7,1/10.",
+    "tags": ["COMUNIDAD"], "sources": ["13", "gta6motors"], "spoiler": 0
+  },
+  {
+    "id": "alvino", "name": "Alvino", "manufacturer": "Principe", "category": "Moto",
+    "price": null, "priceLabel": "Coste de registro", "speed": null, "handling": null, "handlingSurface": null,
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": null,
+    "location": null, "unlock": null, "customization": "Talleres de tuning.",
+    "notes": "La moto más rápida según las guías (sin nota publicada).",
+    "tags": ["COMUNIDAD"], "sources": ["13"], "spoiler": 0
+  },
+  {
+    "id": "cliffhanger-72", "name": "Cliffhanger '72", "manufacturer": "Western", "category": "Moto de campo",
+    "price": null, "priceLabel": "Coste de registro", "speed": null, "handling": 726, "handlingSurface": "tierra",
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": null,
+    "location": null, "unlock": null, "customization": "Talleres de tuning.",
+    "notes": "Mejor manejo en tierra del ranking (726).",
+    "tags": ["COMUNIDAD"], "sources": ["gta6motors"], "spoiler": 0
+  },
+  {
+    "id": "riata", "name": "Riata", "manufacturer": "Vapid", "category": null,
+    "price": null, "priceLabel": "Coste de registro", "speed": null, "handling": 631, "handlingSurface": "tierra",
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": null,
+    "location": null, "unlock": null, "customization": "Talleres de tuning.",
+    "notes": "Manejo en tierra 631.",
+    "tags": ["COMUNIDAD"], "sources": ["gta6motors"], "spoiler": 0
+  },
+  {
+    "id": "infernus-96", "name": "Infernus '96", "manufacturer": null, "category": null,
+    "price": null, "priceLabel": "Coste de registro", "speed": null, "handling": null, "handlingSurface": null,
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": null,
+    "location": "Depósito policial de Vice City.",
+    "unlock": "Está en la lista de deseos de Randy.", "customization": null,
+    "notes": "Modelo clásico de la saga que regresa.",
+    "tags": ["COMUNIDAD"], "sources": [], "spoiler": 0
+  },
+  {
+    "id": "banshee", "name": "Banshee", "manufacturer": null, "category": null,
+    "price": null, "priceLabel": "Coste de registro", "speed": null, "handling": null, "handlingSurface": null,
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": null,
+    "location": "Concesionario de lujo.",
+    "unlock": "Robarlo y salir rompiendo el escaparate da el trofeo «Capital Offense» (requiere el clonador de llaves).",
+    "customization": null, "notes": "Modelo clásico de la saga que regresa.",
+    "tags": ["COMUNIDAD"], "sources": ["9"], "spoiler": 0
+  },
+  {
+    "id": "growler-rosa", "name": "Growler rosa", "manufacturer": null, "category": null,
+    "price": null, "priceLabel": "Coste de registro", "speed": null, "handling": null, "handlingSurface": null,
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": null,
+    "location": "Piso de Vice City del capítulo 3.",
+    "unlock": "Puzle de la contraseña del portátil del piso (perdible: el piso caduca antes del final del cap. 3).",
+    "customization": null, "notes": "Viene con garaje gratis según la checklist del capítulo 3.",
+    "tags": ["COMUNIDAD"], "sources": [], "spoiler": 1
+  },
+  {
+    "id": "cheetah-95", "name": "Grotti Cheetah '95", "manufacturer": "Grotti", "category": "Coche clásico",
+    "price": null, "priceLabel": "Coste de registro", "speed": null, "handling": null, "handlingSurface": null,
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": null,
+    "location": null, "unlock": "Edición Ultimate.", "customization": null,
+    "notes": "Uno de los 6 vehículos extra de la edición Ultimate.",
+    "tags": ["OFICIAL"], "sources": ["18"], "spoiler": 0
+  },
+  {
+    "id": "enduro", "name": "Dinka Enduro", "manufacturer": "Dinka", "category": "Moto",
+    "price": null, "priceLabel": "Coste de registro", "speed": null, "handling": null, "handlingSurface": null,
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": null,
+    "location": null, "unlock": "Edición Ultimate.", "customization": null,
+    "notes": "Uno de los 6 vehículos extra de la edición Ultimate.",
+    "tags": ["OFICIAL"], "sources": ["18"], "spoiler": 0
+  },
+  {
+    "id": "crest-kayak", "name": "Kayak Crest", "manufacturer": "Crest", "category": "Kayak",
+    "price": null, "priceLabel": "Coste de registro", "speed": null, "handling": null, "handlingSurface": null,
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": null,
+    "location": null, "unlock": "Edición Ultimate.", "customization": null,
+    "notes": "Uno de los 6 vehículos extra de la edición Ultimate.",
+    "tags": ["OFICIAL"], "sources": ["18"], "spoiler": 0
+  },
+  {
+    "id": "ganado-retro", "name": "Ganado Retro", "manufacturer": "Ganado", "category": "Pick-up",
+    "price": null, "priceLabel": "Coste de registro", "speed": null, "handling": null, "handlingSurface": null,
+    "acceleration": null, "braking": null, "seats": null, "trunk": 6, "tracker": null,
+    "location": null, "unlock": "Edición Ultimate.", "customization": null,
+    "notes": "Uno de los 6 vehículos extra de la edición Ultimate. Las pick-ups tienen 6 huecos de maletero.",
+    "tags": ["OFICIAL", "COMUNIDAD"], "sources": ["18"], "spoiler": 0
+  },
+  {
+    "id": "shitzu-squalo", "name": "Shitzu Squalo", "manufacturer": "Shitzu", "category": "Barco",
+    "price": null, "priceLabel": "Coste de registro", "speed": null, "handling": null, "handlingSurface": null,
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": null,
+    "location": null, "unlock": "Edición Ultimate (el barco de la Ultimate es perdible en el capítulo 4).", "customization": null,
+    "notes": "Uno de los 6 vehículos extra de la edición Ultimate.",
+    "tags": ["OFICIAL", "COMUNIDAD"], "sources": ["18"], "spoiler": 0
+  },
+  {
+    "id": "dominator-67", "name": "Vapid Dominator '67 (buggy)", "manufacturer": "Vapid", "category": "Buggy",
+    "price": null, "priceLabel": "Coste de registro", "speed": null, "handling": null, "handlingSurface": null,
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": null,
+    "location": null, "unlock": "Edición Ultimate.", "customization": null,
+    "notes": "Uno de los 6 vehículos extra de la edición Ultimate.",
+    "tags": ["OFICIAL"], "sources": ["18"], "spoiler": 0
+  },
+  {
+    "id": "stanier-55", "name": "Vapid Stanier '55", "manufacturer": "Vapid", "category": "Coche clásico",
+    "price": null, "priceLabel": "Coste de registro", "speed": null, "handling": null, "handlingSurface": null,
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": null,
+    "location": null, "unlock": "Pack Vintage Vice City (incluido con la reserva hasta el 20/11/2026; ahora se vende aparte). Incluye garaje.",
+    "customization": null, "notes": "Coche del pack de reserva.",
+    "tags": ["OFICIAL"], "sources": ["18", "28"], "spoiler": 0
+  },
+  {
+    "id": "coil-raiden", "name": "Coil Raiden", "manufacturer": "Coil", "category": "Eléctrico",
+    "price": null, "priceLabel": "Coste de registro", "speed": null, "handling": null, "handlingSurface": null,
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": null,
+    "location": null, "unlock": null, "customization": null,
+    "notes": "Los eléctricos se cargan en estaciones de carga, más escasas que las gasolineras.",
+    "tags": ["COMUNIDAD"], "sources": ["20"], "spoiler": 0
+  },
+  {
+    "id": "annis-elegy", "name": "Annis Elegy", "manufacturer": "Annis", "category": null,
+    "price": null, "priceLabel": "Coste de registro", "speed": null, "handling": null, "handlingSurface": null,
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": null,
+    "location": null, "unlock": null, "customization": null,
+    "notes": "Citado en la lista de marcas ficticias; sin ficha contrastada.",
+    "tags": ["COMUNIDAD"], "sources": ["20"], "spoiler": 0
+  },
+  {
+    "id": "ascot-paragon", "name": "Ascot Paragon", "manufacturer": "Ascot", "category": null,
+    "price": null, "priceLabel": "Coste de registro", "speed": null, "handling": null, "handlingSurface": null,
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": null,
+    "location": null, "unlock": null, "customization": null,
+    "notes": "Citado en la lista de marcas ficticias; sin ficha contrastada.",
+    "tags": ["COMUNIDAD"], "sources": ["20"], "spoiler": 0
+  },
+  {
+    "id": "grotti-carbonizzare", "name": "Grotti Carbonizzare", "manufacturer": "Grotti", "category": null,
+    "price": null, "priceLabel": "Coste de registro", "speed": null, "handling": null, "handlingSurface": null,
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": null,
+    "location": null, "unlock": null, "customization": null,
+    "notes": "Citado en la lista de marcas ficticias; sin ficha contrastada.",
+    "tags": ["COMUNIDAD"], "sources": ["20"], "spoiler": 0
+  },
+  {
+    "id": "grotti-furia", "name": "Grotti Furia", "manufacturer": "Grotti", "category": null,
+    "price": null, "priceLabel": "Coste de registro", "speed": null, "handling": null, "handlingSurface": null,
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": null,
+    "location": null, "unlock": null, "customization": null,
+    "notes": "Citado en la lista de marcas ficticias; sin ficha contrastada.",
+    "tags": ["COMUNIDAD"], "sources": ["20"], "spoiler": 0
+  },
+  {
+    "id": "tanque", "name": "Tanque", "manufacturer": null, "category": "Militar",
+    "price": null, "priceLabel": "Coste de registro", "speed": null, "handling": null, "handlingSurface": null,
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": null,
+    "location": null, "unlock": "Truco tras la historia: completar todos los desafíos de supervivencia.",
+    "customization": null, "notes": "Los trucos desactivan el guardado y los trofeos en esa sesión.",
+    "tags": ["COMUNIDAD"], "sources": ["38"], "spoiler": 0
+  },
+  {
+    "id": "avion-combate", "name": "Avión de combate", "manufacturer": null, "category": "Militar",
+    "price": null, "priceLabel": "Coste de registro", "speed": null, "handling": null, "handlingSurface": null,
+    "acceleration": null, "braking": null, "seats": null, "trunk": null, "tracker": null,
+    "location": null, "unlock": "Truco tras la historia: completar todos los desafíos.",
+    "customization": null, "notes": "Los trucos desactivan el guardado y los trofeos en esa sesión.",
+    "tags": ["COMUNIDAD"], "sources": ["38"], "spoiler": 0
+  }
+]
