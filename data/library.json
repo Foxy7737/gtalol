@@ -3,12 +3,12 @@
     "title":  "GTA VI — The Living Encyclopedia",
     "edition":  "12.0",
     "notice":  "Proyecto de fans independiente y no oficial. Sin relación con Rockstar Games ni Take-Two Interactive.",
-    "built":  "2026-12-16",
+    "built":  "2026-12-17",
     "pdf":  {
                 "url":  "descargas/gta6-living-encyclopedia-12.pdf",
-                "bytes":  9601230,
+                "bytes":  9622908,
                 "pages":  444,
-                "sha256":  "FEEC04AF19C7C6572168F15F47CD32C3F0E189331A539A8EA9EB9021D293C071"
+                "sha256":  "3DFA0C6B5F2C7D3E10410524E6058E25DB04BA6B935309D72B769AB1AA5A0669"
             },
     "html":  {
                  "url":  "biblioteca/libro.html"

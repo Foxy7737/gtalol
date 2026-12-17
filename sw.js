@@ -11,7 +11,7 @@
  * - Al publicar una versión nueva, cambia VERSION: la web mostrará un aviso
  *   «Actualizar ahora» y borrará las cachés antiguas.
  */
-const VERSION = '12.0.3';
+const VERSION = '12.0.4';
 const CACHE = `leonida-hub-v${VERSION}`;
 const RUNTIME = `leonida-hub-runtime-v${VERSION}`;
 

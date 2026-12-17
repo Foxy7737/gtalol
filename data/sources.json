@@ -45,5 +45,8 @@
   { "id": "SRC-028", "name": "GTA Boss: base de datos de vehículos (registro del juego: velocidad, aceleración, manejo; coste de registro)", "url": "https://www.gtaboss.gg/gta-6/vehicles", "type": "CO", "date": "2026-12-08" },
   { "id": "SRC-025", "name": "Shacknews: reparto de voces de GTA 6 (créditos de Rockstar)", "url": "https://www.shacknews.com/article/151450/gta6-voice-cast", "type": "ME", "date": "2026-11-20" },
   { "id": "SRC-098", "name": "NPR: The Game Awards 2026, ganadores y nominados", "url": "https://www.npr.org/2026/12/10/g-s1-158848/game-awards-2026-winners-nominees", "type": "ME", "date": "2026-12-10" },
-  { "id": "SRC-099", "name": "Push Square: notas de todas las actualizaciones de GTA 6", "url": "https://www.pushsquare.com/guides/gta-6-patch-notes", "type": "ME", "date": "2026-12-01" }
+  { "id": "SRC-099", "name": "Push Square: notas de todas las actualizaciones de GTA 6", "url": "https://www.pushsquare.com/guides/gta-6-patch-notes", "type": "ME", "date": "2026-12-01" },
+  { "id": "SRC-100", "name": "BAFTA: preselección de los BAFTA Games Awards 2027 (comunicado en Games Press)", "url": "https://www.gamespress.com/en-US/BAFTA-announces-2027-BAFTA-Games-Awards-Longlist", "type": "OF", "date": "2026-12-08" },
+  { "id": "SRC-101", "name": "Collider: el álbum «Vice City Dreamin'» de GTA 6, en marzo de 2027", "url": "https://collider.com/grand-theft-auto-6-new-album-release-march-2027/", "type": "ME", "date": "2026-12-13" },
+  { "id": "SRC-102", "name": "The FINANCIAL: el álbum «Vice City Dreamin'» (CircoLoco Records)", "url": "https://finchannel.com/gta-6-march-2027-search-surge-centers-on-vice-city-dreamin-album/145413/american-business-trends/2026/12", "type": "ME", "date": "2026-12-16" }
 ]

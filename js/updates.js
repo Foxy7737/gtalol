@@ -8,6 +8,8 @@ import { esc, fmtDate, tags, richText } from './ui.js';
 import { saveSettings } from './storage.js';
 
 export const WEB_VERSIONS = [
+  { v: '12.0.4', name: 'December 27 Edition', date: '2026-12-17',
+    added: ['Noticias: GTA VI en la preselección de los BAFTA Games Awards 2027 y el álbum «Vice City Dreamin\'» de marzo de 2027, cada una con su fuente', 'Biblioteca: la enciclopedia 12.0 recoge las mismas dos novedades'] },
   { v: '12.0.3', name: 'December 27 Edition', date: '2026-12-17',
     fixed: ['Seguridad: el mapa, los gráficos y la sincronización en la nube cargan sus bibliotecas externas (Leaflet, Chart.js y Supabase) con comprobación de integridad; si el archivo del CDN cambiara, el navegador no lo ejecutaría'] },
   { v: '12.0.2', name: 'December 27 Edition', date: '2026-12-17',
