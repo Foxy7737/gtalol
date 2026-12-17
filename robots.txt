@@ -3,4 +3,4 @@ User-agent: *
 Allow: /
 
 # Si cambias de dominio, actualiza también esta línea
-Sitemap: https://leonida-hub-rust.vercel.app/sitemap.xml
+Sitemap: https://leonida-web-gta6.vercel.app/sitemap.xml

@@ -1,0 +1,823 @@
+{
+    "schema":  "leonida-library/1",
+    "title":  "GTA VI — The Living Encyclopedia",
+    "edition":  "12.0",
+    "notice":  "Proyecto de fans independiente y no oficial. Sin relación con Rockstar Games ni Take-Two Interactive.",
+    "built":  "2026-12-16",
+    "pdf":  {
+                "url":  "descargas/gta6-living-encyclopedia-12.pdf",
+                "bytes":  9601230,
+                "pages":  444,
+                "sha256":  "FEEC04AF19C7C6572168F15F47CD32C3F0E189331A539A8EA9EB9021D293C071"
+            },
+    "html":  {
+                 "url":  "biblioteca/libro.html"
+             },
+    "chapters":  [
+                     {
+                         "id":  "CH-000",
+                         "title":  "Bienvenido a Leonida",
+                         "part":  "Preliminares",
+                         "spoilers":  "sin",
+                         "page":  7
+                     },
+                     {
+                         "id":  "CH-001",
+                         "title":  "Referencia rápida para jugar",
+                         "part":  "Parte I · Bienvenido a Leonida",
+                         "spoilers":  "leves",
+                         "page":  12
+                     },
+                     {
+                         "id":  "n12-novedades",
+                         "title":  "Novedades de la 12.0",
+                         "part":  "Parte I · Bienvenido a Leonida",
+                         "spoilers":  "sin",
+                         "page":  15
+                     },
+                     {
+                         "id":  "CH-002",
+                         "title":  "Novedades de la 11.0",
+                         "part":  "Parte I · Bienvenido a Leonida",
+                         "spoilers":  "sin",
+                         "page":  16
+                     },
+                     {
+                         "id":  "CH-003",
+                         "title":  "Novedades de la 10.0",
+                         "part":  "Parte I · Bienvenido a Leonida",
+                         "spoilers":  "sin",
+                         "page":  17
+                     },
+                     {
+                         "id":  "CH-004",
+                         "title":  "Cómo usar esta enciclopedia",
+                         "part":  "Parte I · Bienvenido a Leonida",
+                         "spoilers":  "sin",
+                         "page":  18
+                     },
+                     {
+                         "id":  "CH-005",
+                         "title":  "Ficha del juego",
+                         "part":  "Parte I · Bienvenido a Leonida",
+                         "spoilers":  "sin",
+                         "page":  20
+                     },
+                     {
+                         "id":  "CH-006",
+                         "title":  "La historia",
+                         "part":  "Parte I · Bienvenido a Leonida",
+                         "spoilers":  "sin",
+                         "page":  23
+                     },
+                     {
+                         "id":  "CH-007",
+                         "title":  "Controles completos",
+                         "part":  "Parte II · Primeros pasos y sistemas",
+                         "spoilers":  "sin",
+                         "page":  25
+                     },
+                     {
+                         "id":  "CH-008",
+                         "title":  "30 consejos para empezar",
+                         "part":  "Parte II · Primeros pasos y sistemas",
+                         "spoilers":  "sin",
+                         "page":  30
+                     },
+                     {
+                         "id":  "CH-009",
+                         "title":  "Lista de las primeras horas",
+                         "part":  "Parte II · Primeros pasos y sistemas",
+                         "spoilers":  "leves",
+                         "page":  34
+                     },
+                     {
+                         "id":  "CH-010",
+                         "title":  "Ruta recomendada: primeras 15–20 horas",
+                         "part":  "Parte II · Primeros pasos y sistemas",
+                         "spoilers":  "leves",
+                         "page":  35
+                     },
+                     {
+                         "id":  "CH-011",
+                         "title":  "Partidas alternativas",
+                         "part":  "Parte II · Primeros pasos y sistemas",
+                         "spoilers":  "sin",
+                         "page":  37
+                     },
+                     {
+                         "id":  "CH-012",
+                         "title":  "Sistemas de juego",
+                         "part":  "Parte II · Primeros pasos y sistemas",
+                         "spoilers":  "sin",
+                         "page":  38
+                     },
+                     {
+                         "id":  "CH-013",
+                         "title":  "Heat, perfil criminal y relación, a fondo",
+                         "part":  "Parte II · Primeros pasos y sistemas",
+                         "spoilers":  "sin",
+                         "page":  40
+                     },
+                     {
+                         "id":  "CH-014",
+                         "title":  "El teléfono y sus apps",
+                         "part":  "Parte II · Primeros pasos y sistemas",
+                         "spoilers":  "sin",
+                         "page":  43
+                     },
+                     {
+                         "id":  "CH-015",
+                         "title":  "Clima y mundo dinámico",
+                         "part":  "Parte II · Primeros pasos y sistemas",
+                         "spoilers":  "sin",
+                         "page":  44
+                     },
+                     {
+                         "id":  "CH-016",
+                         "title":  "Enciclopedia del mapa",
+                         "part":  "Parte III · Gran atlas",
+                         "spoilers":  "sin",
+                         "page":  46
+                     },
+                     {
+                         "id":  "CH-017",
+                         "title":  "Atlas por regiones",
+                         "part":  "Parte III · Gran atlas",
+                         "spoilers":  "sin",
+                         "page":  49
+                     },
+                     {
+                         "id":  "CH-018",
+                         "title":  "Atlas submarino",
+                         "part":  "Parte III · Gran atlas",
+                         "spoilers":  "sin",
+                         "page":  55
+                     },
+                     {
+                         "id":  "CH-019",
+                         "title":  "Exploración por regiones",
+                         "part":  "Parte III · Gran atlas",
+                         "spoilers":  "sin",
+                         "page":  58
+                     },
+                     {
+                         "id":  "CH-020",
+                         "title":  "Guía turística de Leonida",
+                         "part":  "Parte III · Gran atlas",
+                         "spoilers":  "sin",
+                         "page":  59
+                     },
+                     {
+                         "id":  "CH-021",
+                         "title":  "Leonida frente a Florida",
+                         "part":  "Parte III · Gran atlas",
+                         "spoilers":  "sin",
+                         "page":  60
+                     },
+                     {
+                         "id":  "CH-022",
+                         "title":  "Fotografía y paisajes",
+                         "part":  "Parte III · Gran atlas",
+                         "spoilers":  "sin",
+                         "page":  61
+                     },
+                     {
+                         "id":  "CH-023",
+                         "title":  "Guía de fotografía",
+                         "part":  "Parte III · Gran atlas",
+                         "spoilers":  "sin",
+                         "page":  62
+                     },
+                     {
+                         "id":  "CH-024",
+                         "title":  "Personajes",
+                         "part":  "Parte IV · Personajes y organizaciones",
+                         "spoilers":  "sin",
+                         "page":  65
+                     },
+                     {
+                         "id":  "CH-025",
+                         "title":  "Retratos tipográficos y relaciones",
+                         "part":  "Parte IV · Personajes y organizaciones",
+                         "spoilers":  "sin",
+                         "page":  75
+                     },
+                     {
+                         "id":  "CH-026",
+                         "title":  "Bandas y organizaciones",
+                         "part":  "Parte IV · Personajes y organizaciones",
+                         "spoilers":  "sin",
+                         "page":  77
+                     },
+                     {
+                         "id":  "CH-027",
+                         "title":  "Vehículos",
+                         "part":  "Parte V · Motor y vehículos",
+                         "spoilers":  "sin",
+                         "page":  80
+                     },
+                     {
+                         "id":  "CH-028",
+                         "title":  "Concesionario virtual",
+                         "part":  "Parte V · Motor y vehículos",
+                         "spoilers":  "sin",
+                         "page":  84
+                     },
+                     {
+                         "id":  "CH-029",
+                         "title":  "Concesionario 3.0: auditoría y fichas destacadas",
+                         "part":  "Parte V · Motor y vehículos",
+                         "spoilers":  "sin",
+                         "page":  112
+                     },
+                     {
+                         "id":  "CH-030",
+                         "title":  "Armas y combate avanzado",
+                         "part":  "Parte VI · Equipamiento, propiedades y economía",
+                         "spoilers":  "sin",
+                         "page":  119
+                     },
+                     {
+                         "id":  "CH-031",
+                         "title":  "Propiedades y negocios",
+                         "part":  "Parte VI · Equipamiento, propiedades y economía",
+                         "spoilers":  "sin",
+                         "page":  130
+                     },
+                     {
+                         "id":  "CH-032",
+                         "title":  "Catálogo de establecimientos",
+                         "part":  "Parte VI · Equipamiento, propiedades y economía",
+                         "spoilers":  "sin",
+                         "page":  132
+                     },
+                     {
+                         "id":  "CH-033",
+                         "title":  "Enciclopedia de interiores",
+                         "part":  "Parte VI · Equipamiento, propiedades y economía",
+                         "spoilers":  "sin",
+                         "page":  133
+                     },
+                     {
+                         "id":  "CH-034",
+                         "title":  "Propiedades e interiores: fichas",
+                         "part":  "Parte VI · Equipamiento, propiedades y economía",
+                         "spoilers":  "sin",
+                         "page":  135
+                     },
+                     {
+                         "id":  "CH-035",
+                         "title":  "Dinero y economía",
+                         "part":  "Parte VI · Equipamiento, propiedades y economía",
+                         "spoilers":  "sin",
+                         "page":  140
+                     },
+                     {
+                         "id":  "CH-036",
+                         "title":  "Planificador económico",
+                         "part":  "Parte VI · Equipamiento, propiedades y economía",
+                         "spoilers":  "sin",
+                         "page":  143
+                     },
+                     {
+                         "id":  "CH-037",
+                         "title":  "Personalización",
+                         "part":  "Parte VI · Equipamiento, propiedades y economía",
+                         "spoilers":  "sin",
+                         "page":  144
+                     },
+                     {
+                         "id":  "CH-038",
+                         "title":  "Enciclopedia de moda",
+                         "part":  "Parte VI · Equipamiento, propiedades y economía",
+                         "spoilers":  "sin",
+                         "page":  146
+                     },
+                     {
+                         "id":  "CH-039",
+                         "title":  "Marcas y empresas ficticias",
+                         "part":  "Parte VI · Equipamiento, propiedades y economía",
+                         "spoilers":  "sin",
+                         "page":  149
+                     },
+                     {
+                         "id":  "CH-040",
+                         "title":  "Objetos únicos y contenido exclusivo",
+                         "part":  "Parte VI · Equipamiento, propiedades y economía",
+                         "spoilers":  "sin",
+                         "page":  151
+                     },
+                     {
+                         "id":  "CH-041",
+                         "title":  "Animales y naturaleza",
+                         "part":  "Parte VII · Fauna, naturaleza y exploración",
+                         "spoilers":  "sin",
+                         "page":  153
+                     },
+                     {
+                         "id":  "CH-042",
+                         "title":  "Enciclopedia de fauna",
+                         "part":  "Parte VII · Fauna, naturaleza y exploración",
+                         "spoilers":  "sin",
+                         "page":  155
+                     },
+                     {
+                         "id":  "CH-043",
+                         "title":  "Capítulo a capítulo",
+                         "part":  "Parte VIII · Campaña y misiones",
+                         "spoilers":  "leves",
+                         "page":  166
+                     },
+                     {
+                         "id":  "CH-044",
+                         "title":  "Misiones principales",
+                         "part":  "Parte VIII · Campaña y misiones",
+                         "spoilers":  "leves",
+                         "page":  169
+                     },
+                     {
+                         "id":  "CH-045",
+                         "title":  "Misiones 5.0: por qué no hay una sola cifra",
+                         "part":  "Parte VIII · Campaña y misiones",
+                         "spoilers":  "leves",
+                         "page":  175
+                     },
+                     {
+                         "id":  "CH-046",
+                         "title":  "Guía de misiones",
+                         "part":  "Parte VIII · Campaña y misiones",
+                         "spoilers":  "leves",
+                         "page":  177
+                     },
+                     {
+                         "id":  "CH-047",
+                         "title":  "Misiones secundarias y desconocidos",
+                         "part":  "Parte VIII · Campaña y misiones",
+                         "spoilers":  "leves",
+                         "page":  185
+                     },
+                     {
+                         "id":  "CH-048",
+                         "title":  "Eventos aleatorios",
+                         "part":  "Parte VIII · Campaña y misiones",
+                         "spoilers":  "leves",
+                         "page":  187
+                     },
+                     {
+                         "id":  "CH-049",
+                         "title":  "Desafíos y pruebas",
+                         "part":  "Parte VIII · Campaña y misiones",
+                         "spoilers":  "sin",
+                         "page":  188
+                     },
+                     {
+                         "id":  "CH-050",
+                         "title":  "Los grandes golpes",
+                         "part":  "Parte VIII · Campaña y misiones",
+                         "spoilers":  "sin",
+                         "page":  190
+                     },
+                     {
+                         "id":  "CH-051",
+                         "title":  "Decisiones y consecuencias",
+                         "part":  "Parte VIII · Campaña y misiones",
+                         "spoilers":  "leves",
+                         "page":  193
+                     },
+                     {
+                         "id":  "CH-052",
+                         "title":  "Los finales (spoilers importantes)",
+                         "part":  "Parte VIII · Campaña y misiones",
+                         "spoilers":  "importantes",
+                         "page":  194
+                     },
+                     {
+                         "id":  "CH-053",
+                         "title":  "Árbol de decisiones y finales",
+                         "part":  "Parte VIII · Campaña y misiones",
+                         "spoilers":  "importantes",
+                         "page":  195
+                     },
+                     {
+                         "id":  "CH-054",
+                         "title":  "Guía de contenido perdible",
+                         "part":  "Parte VIII · Campaña y misiones",
+                         "spoilers":  "leves",
+                         "page":  197
+                     },
+                     {
+                         "id":  "CH-055",
+                         "title":  "Guía del 100 %",
+                         "part":  "Parte IX · Coleccionables, trofeos y 100 %",
+                         "spoilers":  "sin",
+                         "page":  200
+                     },
+                     {
+                         "id":  "CH-056",
+                         "title":  "Guía del 100 % por fases",
+                         "part":  "Parte IX · Coleccionables, trofeos y 100 %",
+                         "spoilers":  "leves",
+                         "page":  203
+                     },
+                     {
+                         "id":  "CH-057",
+                         "title":  "Lista exacta del 100 %",
+                         "part":  "Parte IX · Coleccionables, trofeos y 100 %",
+                         "spoilers":  "leves",
+                         "page":  206
+                     },
+                     {
+                         "id":  "CH-058",
+                         "title":  "Trofeos y logros",
+                         "part":  "Parte IX · Coleccionables, trofeos y 100 %",
+                         "spoilers":  "leves",
+                         "page":  208
+                     },
+                     {
+                         "id":  "CH-059",
+                         "title":  "Trophy Hunter: hoja de ruta del platino",
+                         "part":  "Parte IX · Coleccionables, trofeos y 100 %",
+                         "spoilers":  "sin",
+                         "page":  212
+                     },
+                     {
+                         "id":  "CH-060",
+                         "title":  "Coleccionables y secretos",
+                         "part":  "Parte IX · Coleccionables, trofeos y 100 %",
+                         "spoilers":  "sin",
+                         "page":  216
+                     },
+                     {
+                         "id":  "CH-061",
+                         "title":  "Catálogo de coleccionables",
+                         "part":  "Parte IX · Coleccionables, trofeos y 100 %",
+                         "spoilers":  "sin",
+                         "page":  218
+                     },
+                     {
+                         "id":  "CH-062",
+                         "title":  "Coleccionables 10.0: murales, relojes y cartas",
+                         "part":  "Parte IX · Coleccionables, trofeos y 100 %",
+                         "spoilers":  "sin",
+                         "page":  221
+                     },
+                     {
+                         "id":  "CH-063",
+                         "title":  "Actividades secundarias",
+                         "part":  "Parte IX · Coleccionables, trofeos y 100 %",
+                         "spoilers":  "sin",
+                         "page":  227
+                     },
+                     {
+                         "id":  "CH-064",
+                         "title":  "Trucos y contenido post-historia",
+                         "part":  "Parte IX · Coleccionables, trofeos y 100 %",
+                         "spoilers":  "sin",
+                         "page":  228
+                     },
+                     {
+                         "id":  "CH-065",
+                         "title":  "Expedientes secretos de Leonida",
+                         "part":  "Parte X · Secretos, misterios y cultura",
+                         "spoilers":  "sin",
+                         "page":  231
+                     },
+                     {
+                         "id":  "CH-066",
+                         "title":  "Expedientes 3.0: clasificación",
+                         "part":  "Parte X · Secretos, misterios y cultura",
+                         "spoilers":  "sin",
+                         "page":  255
+                     },
+                     {
+                         "id":  "CH-067",
+                         "title":  "Easter eggs y secretos destacados",
+                         "part":  "Parte X · Secretos, misterios y cultura",
+                         "spoilers":  "sin",
+                         "page":  256
+                     },
+                     {
+                         "id":  "CH-068",
+                         "title":  "Errores comunes y mitos",
+                         "part":  "Parte X · Secretos, misterios y cultura",
+                         "spoilers":  "sin",
+                         "page":  257
+                     },
+                     {
+                         "id":  "CH-069",
+                         "title":  "Visit Leonida",
+                         "part":  "Parte X · Secretos, misterios y cultura",
+                         "spoilers":  "sin",
+                         "page":  259
+                     },
+                     {
+                         "id":  "CH-070",
+                         "title":  "Visit Leonida 2.0: guías regionales y postales",
+                         "part":  "Parte X · Secretos, misterios y cultura",
+                         "spoilers":  "sin",
+                         "page":  263
+                     },
+                     {
+                         "id":  "CH-071",
+                         "title":  "Pasaporte de Leonida",
+                         "part":  "Parte X · Secretos, misterios y cultura",
+                         "spoilers":  "sin",
+                         "page":  268
+                     },
+                     {
+                         "id":  "CH-072",
+                         "title":  "LEONIDA TIMES",
+                         "part":  "Parte X · Secretos, misterios y cultura",
+                         "spoilers":  "sin",
+                         "page":  269
+                     },
+                     {
+                         "id":  "CH-073",
+                         "title":  "Leonida Times 2.0: número especial",
+                         "part":  "Parte X · Secretos, misterios y cultura",
+                         "spoilers":  "sin",
+                         "page":  271
+                     },
+                     {
+                         "id":  "CH-074",
+                         "title":  "Cartas coleccionables de Leonida Hub",
+                         "part":  "Parte X · Secretos, misterios y cultura",
+                         "spoilers":  "sin",
+                         "page":  272
+                     },
+                     {
+                         "id":  "CH-075",
+                         "title":  "Museo del desarrollo",
+                         "part":  "Parte X · Secretos, misterios y cultura",
+                         "spoilers":  "sin",
+                         "page":  295
+                     },
+                     {
+                         "id":  "CH-076",
+                         "title":  "Historia de Grand Theft Auto",
+                         "part":  "Parte X · Secretos, misterios y cultura",
+                         "spoilers":  "sin",
+                         "page":  297
+                     },
+                     {
+                         "id":  "CH-077",
+                         "title":  "Museo: la evolución de Vice City",
+                         "part":  "Parte X · Secretos, misterios y cultura",
+                         "spoilers":  "sin",
+                         "page":  299
+                     },
+                     {
+                         "id":  "CH-078",
+                         "title":  "Vice City y el universo GTA",
+                         "part":  "Parte X · Secretos, misterios y cultura",
+                         "spoilers":  "sin",
+                         "page":  300
+                     },
+                     {
+                         "id":  "CH-079",
+                         "title":  "Comparativa con GTA V",
+                         "part":  "Parte X · Secretos, misterios y cultura",
+                         "spoilers":  "sin",
+                         "page":  301
+                     },
+                     {
+                         "id":  "CH-080",
+                         "title":  "Banda sonora y radios",
+                         "part":  "Parte X · Secretos, misterios y cultura",
+                         "spoilers":  "sin",
+                         "page":  303
+                     },
+                     {
+                         "id":  "CH-081",
+                         "title":  "Música: canciones de muestra",
+                         "part":  "Parte X · Secretos, misterios y cultura",
+                         "spoilers":  "sin",
+                         "page":  305
+                     },
+                     {
+                         "id":  "CH-082",
+                         "title":  "Quiz de Leonida",
+                         "part":  "Parte X · Secretos, misterios y cultura",
+                         "spoilers":  "sin",
+                         "page":  307
+                     },
+                     {
+                         "id":  "CH-083",
+                         "title":  "Mi partida",
+                         "part":  "Parte XI · Mi partida y herramientas",
+                         "spoilers":  "leves",
+                         "page":  314
+                     },
+                     {
+                         "id":  "CH-084",
+                         "title":  "Mi Partida 3.0",
+                         "part":  "Parte XI · Mi partida y herramientas",
+                         "spoilers":  "leves",
+                         "page":  316
+                     },
+                     {
+                         "id":  "CH-085",
+                         "title":  "Registros interactivos",
+                         "part":  "Parte XI · Mi partida y herramientas",
+                         "spoilers":  "leves",
+                         "page":  317
+                     },
+                     {
+                         "id":  "CH-086",
+                         "title":  "Diario de partida",
+                         "part":  "Parte XI · Mi partida y herramientas",
+                         "spoilers":  "sin",
+                         "page":  342
+                     },
+                     {
+                         "id":  "CH-087",
+                         "title":  "Diario del jugador: resúmenes",
+                         "part":  "Parte XI · Mi partida y herramientas",
+                         "spoilers":  "sin",
+                         "page":  343
+                     },
+                     {
+                         "id":  "CH-088",
+                         "title":  "Planificador de sesiones",
+                         "part":  "Parte XI · Mi partida y herramientas",
+                         "spoilers":  "leves",
+                         "page":  344
+                     },
+                     {
+                         "id":  "CH-089",
+                         "title":  "Planificador 5.0: plantillas de sesión",
+                         "part":  "Parte XI · Mi partida y herramientas",
+                         "spoilers":  "leves",
+                         "page":  345
+                     },
+                     {
+                         "id":  "CH-090",
+                         "title":  "Checklists imprimibles",
+                         "part":  "Parte XI · Mi partida y herramientas",
+                         "spoilers":  "leves",
+                         "page":  347
+                     },
+                     {
+                         "id":  "CH-091",
+                         "title":  "Ajustes recomendados y rendimiento",
+                         "part":  "Parte XII · Historia, tecnología, fuentes y actualizaciones",
+                         "spoilers":  "sin",
+                         "page":  353
+                     },
+                     {
+                         "id":  "CH-092",
+                         "title":  "Guía técnica y accesibilidad",
+                         "part":  "Parte XII · Historia, tecnología, fuentes y actualizaciones",
+                         "spoilers":  "sin",
+                         "page":  354
+                     },
+                     {
+                         "id":  "CH-093",
+                         "title":  "Guía técnica avanzada",
+                         "part":  "Parte XII · Historia, tecnología, fuentes y actualizaciones",
+                         "spoilers":  "sin",
+                         "page":  356
+                     },
+                     {
+                         "id":  "CH-094",
+                         "title":  "Solución de problemas",
+                         "part":  "Parte XII · Historia, tecnología, fuentes y actualizaciones",
+                         "spoilers":  "sin",
+                         "page":  357
+                     },
+                     {
+                         "id":  "CH-095",
+                         "title":  "Preguntas frecuentes",
+                         "part":  "Parte XII · Historia, tecnología, fuentes y actualizaciones",
+                         "spoilers":  "sin",
+                         "page":  359
+                     },
+                     {
+                         "id":  "CH-096",
+                         "title":  "GTA Online y el futuro",
+                         "part":  "Parte XII · Historia, tecnología, fuentes y actualizaciones",
+                         "spoilers":  "sin",
+                         "page":  361
+                     },
+                     {
+                         "id":  "CH-097",
+                         "title":  "Lo que aún no sabemos",
+                         "part":  "Parte XII · Historia, tecnología, fuentes y actualizaciones",
+                         "spoilers":  "sin",
+                         "page":  362
+                     },
+                     {
+                         "id":  "CH-098",
+                         "title":  "Historial y actualizaciones",
+                         "part":  "Parte XII · Historia, tecnología, fuentes y actualizaciones",
+                         "spoilers":  "sin",
+                         "page":  363
+                     },
+                     {
+                         "id":  "CH-099",
+                         "title":  "Centro de parches 5.0",
+                         "part":  "Parte XII · Historia, tecnología, fuentes y actualizaciones",
+                         "spoilers":  "sin",
+                         "page":  371
+                     },
+                     {
+                         "id":  "CH-100",
+                         "title":  "Matriz de evidencias 4.0",
+                         "part":  "Parte XII · Historia, tecnología, fuentes y actualizaciones",
+                         "spoilers":  "sin",
+                         "page":  374
+                     },
+                     {
+                         "id":  "CH-101",
+                         "title":  "Matriz de evidencias 5.0: resumen",
+                         "part":  "Parte XII · Historia, tecnología, fuentes y actualizaciones",
+                         "spoilers":  "sin",
+                         "page":  397
+                     },
+                     {
+                         "id":  "CH-102",
+                         "title":  "Leonida Hub en la web",
+                         "part":  "Parte XII · Historia, tecnología, fuentes y actualizaciones",
+                         "spoilers":  "sin",
+                         "page":  401
+                     },
+                     {
+                         "id":  "CH-103",
+                         "title":  "La web 4.0.0 y este libro",
+                         "part":  "Parte XII · Historia, tecnología, fuentes y actualizaciones",
+                         "spoilers":  "sin",
+                         "page":  402
+                     },
+                     {
+                         "id":  "CH-104",
+                         "title":  "Doce ediciones de Leonida Hub",
+                         "part":  "Parte XII · Historia, tecnología, fuentes y actualizaciones",
+                         "spoilers":  "sin",
+                         "page":  403
+                     },
+                     {
+                         "id":  "cambios-12",
+                         "title":  "Cambios de la 12.0 respecto al v11",
+                         "part":  "Parte XII · Historia, tecnología, fuentes y actualizaciones",
+                         "spoilers":  "sin",
+                         "page":  405
+                     },
+                     {
+                         "id":  "CH-105",
+                         "title":  "Glosario",
+                         "part":  "Parte XII · Historia, tecnología, fuentes y actualizaciones",
+                         "spoilers":  "sin",
+                         "page":  412
+                     },
+                     {
+                         "id":  "CH-106",
+                         "title":  "Bibliografía",
+                         "part":  "Parte XII · Historia, tecnología, fuentes y actualizaciones",
+                         "spoilers":  "sin",
+                         "page":  413
+                     },
+                     {
+                         "id":  "CH-107",
+                         "title":  "Índice de personajes",
+                         "part":  "Parte XII · Historia, tecnología, fuentes y actualizaciones",
+                         "spoilers":  "sin",
+                         "page":  419
+                     },
+                     {
+                         "id":  "CH-108",
+                         "title":  "Índice de vehículos",
+                         "part":  "Parte XII · Historia, tecnología, fuentes y actualizaciones",
+                         "spoilers":  "sin",
+                         "page":  421
+                     },
+                     {
+                         "id":  "CH-109",
+                         "title":  "Índice de lugares",
+                         "part":  "Parte XII · Historia, tecnología, fuentes y actualizaciones",
+                         "spoilers":  "sin",
+                         "page":  429
+                     },
+                     {
+                         "id":  "CH-110",
+                         "title":  "Índice de coleccionables y expedientes",
+                         "part":  "Parte XII · Historia, tecnología, fuentes y actualizaciones",
+                         "spoilers":  "sin",
+                         "page":  431
+                     },
+                     {
+                         "id":  "CH-111",
+                         "title":  "Índice de misiones",
+                         "part":  "Parte XII · Historia, tecnología, fuentes y actualizaciones",
+                         "spoilers":  "leves",
+                         "page":  434
+                     },
+                     {
+                         "id":  "CH-112",
+                         "title":  "Índice alfabético",
+                         "part":  "Parte XII · Historia, tecnología, fuentes y actualizaciones",
+                         "spoilers":  "sin",
+                         "page":  437
+                     }
+                 ]
+}

@@ -173,7 +173,7 @@ export function openVehicle(v) {
   const rows = [
     ['Fabricante', val(v.manufacturer)], ['Categoría', val(v.category)], [v.priceLabel || 'Precio', val(v.price, fmtMoney)],
     ['Velocidad máxima', v.speed != null ? `${fmtNum(v.speed)}/10 <span class="tiny muted">(nota del registro del juego, no km/h)</span>` : val(null)],
-    ['Aceleración', val(v.acceleration)], ['Frenada', val(v.braking)],
+    ['Aceleración', val(v.acceleration, fmtNum)], ['Frenada', val(v.braking, fmtNum)],
     ['Manejo', val(v.handling, x => `${fmtNum(x)} en ${esc(v.handlingSurface)}`)],
     ['Capacidad (plazas)', val(v.seats)], ['Maletero', val(v.trunk, x => `${x} huecos`)], ['Localizador', val(v.tracker)],
     ['Ubicación', val(v.location)], ['Desbloqueo', val(v.unlock)], ['Personalización', val(v.customization)]
@@ -207,7 +207,7 @@ export function openCompare(ids = [...compareSet]) {
   if (items.length < 2) return toast('Elige al menos dos vehículos para comparar.', { type: 'error' });
   P().stats.compares = (P().stats.compares || 0) + 1; commit('compare');
   const fields = [['Fabricante', v => val(v.manufacturer)], ['Categoría', v => val(v.category)], ['Precio / registro', v => val(v.price, fmtMoney), 'price', -1], ['Velocidad (/10)', v => val(v.speed, fmtNum), 'speed', 1],
-    ['Aceleración', v => val(v.acceleration), 'acceleration', 1], ['Frenada', v => val(v.braking), 'braking', 1], ['Manejo', v => val(v.handling, x => `${fmtNum(x)} (${esc(v.handlingSurface)})`), 'handling', 1],
+    ['Aceleración', v => val(v.acceleration, fmtNum), 'acceleration', 1], ['Frenada', v => val(v.braking, fmtNum), 'braking', 1], ['Manejo', v => val(v.handling, x => `${fmtNum(x)} (${esc(v.handlingSurface)})`), 'handling', 1],
     ['Capacidad (plazas)', v => val(v.seats), 'seats', 1], ['Maletero', v => val(v.trunk)], ['Rareza', () => val(null)], ['Personalización', v => val(v.customization)],
     ['Disponibilidad', v => val(v.unlock || v.location)], ['Localizador', v => val(v.tracker)]];
   const body = openModal('Comparador de vehículos Pro', `

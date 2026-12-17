@@ -424,11 +424,9 @@
   "chapter": 1,
   "chapterTitle": "Just Like Paradise",
   "order": 18,
-  "name": "(nombre oculto)",
-  "note": "La fuente oculta el nombre por spoilers.",
-  "flags": [
-   "oculto"
-  ],
+  "name": "Don Gone",
+  "note": null,
+  "flags": [],
   "character": null,
   "objectives": null,
   "location": null,
@@ -822,31 +820,7 @@
   "chapter": 2,
   "chapterTitle": "Paradise Lost",
   "order": 12,
-  "name": "Twist Wrist",
-  "note": null,
-  "flags": [],
-  "character": null,
-  "objectives": null,
-  "location": null,
-  "steps": null,
-  "rewards": null,
-  "tags": [
-   "RESEÑAS",
-   "COMUNIDAD"
-  ],
-  "sources": [
-   "21",
-   "9",
-   "40"
-  ],
-  "spoiler": 1
- },
- {
-  "id": "c2-13-smash-grab",
-  "chapter": 2,
-  "chapterTitle": "Paradise Lost",
-  "order": 13,
-  "name": "Smash, Grab",
+  "name": "Twist Wrist, Smash, Grab",
   "note": "Opcional.",
   "flags": [
    "opcional"
@@ -871,7 +845,7 @@
   "id": "c2-14-checking-out",
   "chapter": 2,
   "chapterTitle": "Paradise Lost",
-  "order": 14,
+  "order": 13,
   "name": "Checking Out",
   "note": "PUNTO SIN RETORNO: exige terminar las demás principales y tener 15.000 $. En el mapa aparece como «Mudarse a Vice City».",
   "flags": [
@@ -2121,12 +2095,35 @@
   "chapter": 4,
   "chapterTitle": "Vice City, Baby",
   "order": 24,
-  "name": "Sunset (y otra oculta)",
+  "name": "Sunset",
   "note": "PUNTO SIN RETORNO: empieza al recoger una nota en la recepción del hotel.",
   "flags": [
-   "pnr",
-   "oculto"
+   "pnr"
   ],
+  "character": null,
+  "objectives": null,
+  "location": null,
+  "steps": null,
+  "rewards": null,
+  "tags": [
+   "RESEÑAS",
+   "COMUNIDAD"
+  ],
+  "sources": [
+   "21",
+   "9",
+   "40"
+  ],
+  "spoiler": 1
+ },
+ {
+  "id": "c4-25-starting-from-zero",
+  "chapter": 4,
+  "chapterTitle": "Vice City, Baby",
+  "order": 25,
+  "name": "Starting From Zero",
+  "note": null,
+  "flags": [],
   "character": null,
   "objectives": null,
   "location": null,
@@ -2295,11 +2292,10 @@
   "chapter": 5,
   "chapterTitle": "Top of the World, Ma!",
   "order": 7,
-  "name": "(nombre oculto)",
+  "name": "The End of the Road",
   "note": "Misión final: guarda en una ranura aparte antes de empezarla.",
   "flags": [
-   "pnr",
-   "oculto"
+   "pnr"
   ],
   "character": null,
   "objectives": null,

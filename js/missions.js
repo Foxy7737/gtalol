@@ -105,7 +105,7 @@ export function renderMissions(view, param) {
   function missionRow(m) {
     const st = missionState(m);
     return `<div class="mission-row ${st === 'done' ? 'done' : ''}" id="row-${m.id}">
-      <input type="checkbox" class="m-check" data-mid="${m.id}" id="mc-${m.id}" ${st === 'done' ? 'checked' : ''} aria-label="Marcar ${esc(m.name)} como completada" style="width:20px;height:20px;accent-color:var(--pink);margin-top:3px">
+      <input type="checkbox" class="m-check" data-mid="${m.id}" id="mc-${m.id}" ${st === 'done' ? 'checked' : ''} aria-label="Marcar ${esc(m.name)} como completada" style="width:24px;height:24px;flex:0 0 24px;accent-color:var(--pink);margin-top:3px">
       <span class="m-num">${m.order}</span>
       <div class="m-main"><label for="mc-${m.id}" class="m-name"><strong>${esc(m.name)}</strong></label>${m.flags.map(flagHTML).join('')}
         ${st === 'next' ? '<span class="badge badge-pending" style="margin-left:6px">Siguiente</span>' : ''}

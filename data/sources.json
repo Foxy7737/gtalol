@@ -41,5 +41,9 @@
   { "id": "40", "name": "Gamertag Mythras: perdibles", "url": "https://gamertagmythras.com/blog/gta-6/gta-6-points-of-no-return-missables", "type": "CO", "date": null },
   { "id": "gta6motors", "name": "gta6motors.com (registro de vehículos)", "url": "https://gta6motors.com", "type": "CO", "date": null },
   { "id": "rs-games", "name": "Rockstar Games: catálogo oficial de juegos", "url": "https://www.rockstargames.com/games", "type": "OF", "date": null },
-  { "id": "wiki-gta", "name": "Wikipedia: Grand Theft Auto (saga)", "url": "https://es.wikipedia.org/wiki/Grand_Theft_Auto", "type": "CO", "date": null }
+  { "id": "wiki-gta", "name": "Wikipedia: Grand Theft Auto (saga)", "url": "https://es.wikipedia.org/wiki/Grand_Theft_Auto", "type": "CO", "date": null },
+  { "id": "SRC-028", "name": "GTA Boss: base de datos de vehículos (registro del juego: velocidad, aceleración, manejo; coste de registro)", "url": "https://www.gtaboss.gg/gta-6/vehicles", "type": "CO", "date": "2026-12-08" },
+  { "id": "SRC-025", "name": "Shacknews: reparto de voces de GTA 6 (créditos de Rockstar)", "url": "https://www.shacknews.com/article/151450/gta6-voice-cast", "type": "ME", "date": "2026-11-20" },
+  { "id": "SRC-098", "name": "NPR: The Game Awards 2026, ganadores y nominados", "url": "https://www.npr.org/2026/12/10/g-s1-158848/game-awards-2026-winners-nominees", "type": "ME", "date": "2026-12-10" },
+  { "id": "SRC-099", "name": "Push Square: notas de todas las actualizaciones de GTA 6", "url": "https://www.pushsquare.com/guides/gta-6-patch-notes", "type": "ME", "date": "2026-12-01" }
 ]

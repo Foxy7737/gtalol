@@ -11,7 +11,7 @@
  * - Al publicar una versión nueva, cambia VERSION: la web mostrará un aviso
  *   «Actualizar ahora» y borrará las cachés antiguas.
  */
-const VERSION = '4.0.0';
+const VERSION = '12.0.2';
 const CACHE = `leonida-hub-v${VERSION}`;
 const RUNTIME = `leonida-hub-runtime-v${VERSION}`;
 
@@ -24,9 +24,9 @@ const PRECACHE = [
   'js/games.js', 'js/garage.js', 'js/customs.js', 'js/phone.js', 'js/immersive.js', 'js/planner.js', 'js/diary.js',
   'js/encyclopedia.js', 'js/assistant.js', 'js/museum.js', 'js/quiz.js',
   'js/notify.js', 'js/cards.js', 'js/challenges.js', 'js/companion.js', 'js/stats.js', 'js/board.js', 'js/times.js', 'js/compare.js', 'js/minigames.js', 'js/print.js', 'js/cloud.js', '404.html', 'offline.html',
-  'js/intro.js', 'js/fauna.js', 'js/visit.js', 'js/radio.js', 'js/decisions.js', 'js/snapmatic.js', 'js/updates.js',
+  'js/intro.js', 'js/fauna.js', 'js/visit.js', 'js/radio.js', 'js/decisions.js', 'js/snapmatic.js', 'js/updates.js', 'js/library.js',
   'data/meta.json', 'data/sources.json', 'data/vehicles.json', 'data/weapons.json', 'data/missions.json', 'data/characters.json',
-  'data/collectibles.json', 'data/completion.json', 'data/trophies.json', 'data/locations.json', 'data/news.json', 'data/secrets.json', 'data/guide.json', 'data/museum.json',
+  'data/collectibles.json', 'data/completion.json', 'data/trophies.json', 'data/locations.json', 'data/news.json', 'data/secrets.json', 'data/guide.json', 'data/museum.json', 'data/library.json',
   'assets/icons/icon.svg', 'assets/icons/icon-192.png', 'assets/icons/icon-512.png', 'assets/icons/icon-maskable-512.png', 'assets/icons/apple-touch-icon.png',
   'assets/images/skyline.svg', 'assets/images/hero.svg', 'assets/images/leonida-schematic.svg', 'assets/images/leonida-map.webp'
 ];

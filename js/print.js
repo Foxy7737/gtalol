@@ -27,7 +27,7 @@ export function renderPrint(view, param) {
     view.innerHTML = `<div class="page-head"><div><div class="eyebrow">Tu partida</div><h1>Imprimibles y PDF</h1>
       <p>Hojas generadas al momento con tus datos. Ábrelas y pulsa «Imprimir / Guardar como PDF»: en el diálogo del navegador elige «Guardar como PDF» como destino. Se respeta tu nivel de spoilers.</p></div></div>
       <div class="grid grid-auto">${Object.entries(SHEETS).map(([k, x]) => `<a class="card card-hover quick-link" href="#/imprimir/${k}"><span class="q-ico" aria-hidden="true">${x.icon}</span><strong>${x.name}</strong><small>${x.desc}</small></a>`).join('')}</div>
-      <div class="callout info mt-2"><span class="callout-ico">ℹ</span><p>No ofrecemos PDF descargables de la guía ni de la enciclopedia: solo estas hojas, que se crean en tu navegador.</p></div>`;
+      <div class="callout info mt-2"><span class="callout-ico">ℹ</span><p>La enciclopedia completa en PDF está en la <a href="#/biblioteca">Biblioteca</a>. Estas hojas, en cambio, se crean en tu navegador con tus datos.</p></div>`;
     return;
   }
   const d = P(); const prof = activeProfile();

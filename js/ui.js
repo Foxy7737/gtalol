@@ -370,6 +370,7 @@ export function destroyCharts() { charts.forEach(c => c.destroy()); charts.clear
 export const PALETTE = ['#ff2e88', '#19e6d4', '#ff8a3d', '#8b3dff', '#ffd23f', '#3ddc84', '#ff6b8a', '#6bb8ff'];
 
 /* ---------------- Ilustraciones originales ---------------- */
+let artSeq = 0;
 /** Silueta esquemática de vehículo por tipo (ilustración genérica, no el modelo del juego). */
 export function vehicleArt(category) {
   const c = (category || '').toLowerCase();
@@ -381,7 +382,8 @@ export function vehicleArt(category) {
   else if (c.includes('todoterreno') || c.includes('suv') || c.includes('pick')) body = `<path d="M40 140 L50 90 L110 85 L150 50 L270 50 L300 90 L350 98 L355 140 Z" fill="url(#vg)"/><path d="M160 60 L265 60 L285 88 L150 88 Z" fill="#ffffff33"/>${wheel(105, 28)}${wheel(290, 28)}`;
   else if (c.includes('buggy')) body = `<path d="M60 135 L110 80 L250 80 L320 135 Z" fill="none" stroke="url(#vg)" stroke-width="12"/><rect x="120" y="105" width="130" height="30" fill="url(#vg)"/>${wheel(95, 30)}${wheel(295, 30)}`;
   else body = `<path d="M30 140 L45 105 L120 92 L170 62 L250 62 L310 95 L365 108 L370 140 Z" fill="url(#vg)"/><path d="M178 70 L245 70 L290 96 L150 96 Z" fill="#ffffff33"/>${wheel(100)}${wheel(300)}`;
-  return `<svg viewBox="0 0 400 200" aria-hidden="true"><defs><linearGradient id="vg" x1="0" x2="1"><stop offset="0" stop-color="#ff2e88"/><stop offset="1" stop-color="#ff8a3d"/></linearGradient></defs>${body}<rect x="0" y="178" width="400" height="4" fill="#ffffff22"/></svg>`;
+  const gid = "vg" + (++artSeq); // id único por ilustración (P0-09: ids duplicados)
+  return `<svg viewBox="0 0 400 200" aria-hidden="true"><defs><linearGradient id="${gid}" x1="0" x2="1"><stop offset="0" stop-color="#ff2e88"/><stop offset="1" stop-color="#ff8a3d"/></linearGradient></defs>${body.replaceAll("url(#vg)", `url(#${gid})`)}<rect x="0" y="178" width="400" height="4" fill="#ffffff22"/></svg>`;
 }
 /** Silueta esquemática de arma por categoría. */
 export function weaponArt(category) {
@@ -392,7 +394,8 @@ export function weaponArt(category) {
   else if (c.includes('pistola') || c.includes('revólver')) d = `<path d="M110 80 L290 80 L290 108 L190 108 L175 160 L135 160 L150 108 L110 108 Z" fill="url(#wg)"/>`;
   else if (c.includes('lanzador') || c.includes('pesada')) d = `<rect x="40" y="80" width="320" height="40" rx="18" fill="url(#wg)"/><rect x="150" y="120" width="30" height="40" fill="#19e6d4"/>`;
   else d = `<path d="M30 95 L330 90 L360 98 L330 108 L200 112 L185 160 L155 160 L165 112 L90 115 L60 140 L30 140 Z" fill="url(#wg)"/>`;
-  return `<svg viewBox="0 0 400 200" aria-hidden="true"><defs><linearGradient id="wg" x1="0" x2="1"><stop offset="0" stop-color="#8b3dff"/><stop offset="1" stop-color="#ff2e88"/></linearGradient></defs>${d}</svg>`;
+  const gid = "wg" + (++artSeq);
+  return `<svg viewBox="0 0 400 200" aria-hidden="true"><defs><linearGradient id="${gid}" x1="0" x2="1"><stop offset="0" stop-color="#8b3dff"/><stop offset="1" stop-color="#ff2e88"/></linearGradient></defs>${d.replaceAll("url(#wg)", `url(#${gid})`)}</svg>`;
 }
 /** Avatar con iniciales (no usamos imágenes oficiales de los personajes). */
 export function avatar(name, i = 0) {

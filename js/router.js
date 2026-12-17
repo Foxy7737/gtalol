@@ -7,6 +7,7 @@ import { destroyCharts, closeModal } from './ui.js';
 
 const routes = new Map();
 let current = { name: null, cleanup: null };
+let renderSeq = 0; // cada render() tiene su número: si al terminar de cargar ya hay otro más reciente, el antiguo no sigue
 let notFound = null;
 
 /**
@@ -31,6 +32,7 @@ export function navigate(path) {
 
 export async function render() {
   const { name, param } = parseHash();
+  const seq = ++renderSeq;
   const def = routes.get(name) || notFound;
   const view = document.getElementById('main');
 
@@ -47,9 +49,12 @@ export async function render() {
   view.classList.remove('page-enter');
   view.innerHTML = '';
   try {
-    current.cleanup = await def.render(view, param);
+    const cleanup = await def.render(view, param);
+    if (seq !== renderSeq) { if (typeof cleanup === 'function') { try { cleanup(); } catch (e) { console.warn(e); } } return; } // el usuario ya navegó a otra página
+    current.cleanup = cleanup;
   } catch (e) {
     console.error(e);
+    if (seq !== renderSeq) return;
     view.innerHTML = `<div class="empty"><h2>Algo ha fallado al cargar esta sección</h2><p>${String(e.message || e)}</p><a class="btn" href="#/inicio">Volver al inicio</a></div>`;
   }
   void view.offsetWidth; // reinicia la animación

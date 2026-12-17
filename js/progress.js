@@ -111,7 +111,7 @@ export function renderDashboard(view) {
     <p>Tu progreso se guarda automáticamente en este navegador. Se registra <strong>a mano</strong>: Leonida Hub no se conecta a Rockstar Games ni a tu consola.</p></div>
     <div class="row">
       <label class="sr-only" for="profileSelect">Perfil activo</label>
-      <select id="profileSelect">${profiles.map(p => `<option value="${p.id}" ${p.id === prof.id ? 'selected' : ''}>${esc(p.name)}</option>`).join('')}</select>
+      <select id="profileSelect">${profiles.map(p => `<option value="${esc(p.id)}" ${p.id === prof.id ? 'selected' : ''}>${esc(p.name)}</option>`).join('')}</select>
       <button class="btn btn-sm" data-dash="new">＋ Nuevo perfil</button>
       <button class="btn btn-sm" data-dash="rename">✎ Renombrar</button>
       <button class="btn btn-sm btn-danger" data-dash="delete" ${profiles.length < 2 ? 'disabled title="Necesitas al menos un perfil"' : ''}>Eliminar</button>

@@ -69,3 +69,31 @@
 .snap-meta { padding: 8px 10px; }
 .snap-fav { position: absolute; top: 6px; right: 6px; background: rgba(8, 8, 16, .6); color: #F5F5F7; }
 .snap-fav[aria-pressed="true"] { color: #FFD166; }
+
+/* ---------- 12.0 · P0-09 accesibilidad: contraste de texto (WCAG AA 4,5:1) ----------
+   Medido con tools/webqa_browser.ps1. El blanco sobre el rosa de cualquier tema daba 1,5-3,6:1;
+   el texto oscuro da 5,0-12,2:1. En el tema claro, el rosa y los metales sobre fondo claro se oscurecen. */
+.skip-link, .map-toolbar button[aria-pressed="true"], .seg button[aria-pressed="true"], .bell-count { color: #1e0f33; }
+[data-theme="light"] .eyebrow { color: #c4126a; }
+[data-theme="light"] .t-platino { color: #1f6690; }
+[data-theme="light"] .t-oro { color: #7d5f00; }
+[data-theme="light"] .t-plata { color: #5b616c; }
+[data-theme="light"] .spoiler-label, [data-theme="light"] .concept-note { color: #7d5f00; }
+[data-theme="light"] .bl-documentado { --bk: #18693b; } [data-theme="light"] .bl-comunidad { --bk: #7d5f00; } [data-theme="light"] .bl-personal { --bk: #1f6690; }
+.times .eyebrow { color: #7a1f3d; }
+/* P0-09 · tamaño de los objetivos táctiles (WCAG 2.2, 2.5.8: 24 × 24 px) solo en pantallas táctiles. */
+@media (pointer: coarse) {
+  input[type="checkbox"], input[type="radio"] { width: 24px; height: 24px; }
+  .mini-list a.grow, a.tiny { display: inline-flex; align-items: center; min-height: 24px; }
+}
+/* P0-09 · los campos sin atributo type (p. ej. #pName, #pBio y el diario) se quedaban sin el estilo de
+   input[type="text"] (21 px de alto, sin borde de la web). Mismo estilo que los de texto. */
+input:not([type]) {
+  font: inherit; color: var(--text); background: var(--surface-2); border: 1px solid var(--border-strong);
+  border-radius: 12px; padding: 9px 12px; min-height: 42px; width: 100%;
+}
+input:not([type]):focus { outline: none; border-color: var(--pink); box-shadow: var(--glow-pink); }
+@media (pointer: coarse) { label.check > input[type="checkbox"] { flex: 0 0 24px; } .checklist input { width: 24px; height: 24px; margin-top: 0; } }
+
+/* Modo de alto contraste (forced-colors): el box-shadow de foco desaparece, así que se añade un contorno (auditoría 16/12, B3). */
+@media (forced-colors: active) { input:focus, select:focus, textarea:focus { outline: 2px solid CanvasText; outline-offset: 2px; } }

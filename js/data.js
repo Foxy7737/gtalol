@@ -3,7 +3,7 @@
  * Si el panel de administración local ha guardado una versión editada en
  * IndexedDB, se usa esa en lugar del archivo original.
  */
-import { getAllOverrides } from './storage.js';
+import { getAllOverrides, MERGED_IDS } from './storage.js';
 
 /** Conjuntos de datos disponibles: nombre -> archivo. */
 export const DATASETS = {
@@ -51,7 +51,9 @@ export async function applyOverrides() {
 /** Busca un elemento por id en un conjunto de datos tipo lista. */
 export function byId(name, id) {
   const list = DB[name];
-  return Array.isArray(list) ? list.find(x => x.id === id) : undefined;
+  if (!Array.isArray(list)) return undefined;
+  const target = MERGED_IDS[name]?.[id]; // enlaces antiguos a registros unidos (T-015)
+  return list.find(x => x.id === id) || (target ? list.find(x => x.id === target) : undefined);
 }
 
 /** Atajos de uso frecuente. */

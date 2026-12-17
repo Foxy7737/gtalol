@@ -100,15 +100,23 @@ export function emptyProfileData() {
   };
 }
 
+/** Formato aceptado para IDs de partida importados (los de newId(): «p-…-…»). */
+const VALID_PROFILE_ID = /^[a-z0-9][a-z0-9-]{0,39}$/;
 function newId(prefix = 'p') {
   return prefix + '-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 7);
 }
+
+/**
+ * Registros que se unieron en otro y dejaron de existir: id antiguo -> id que lo sustituye.
+ * 12.0.0 (T-015): «Twist Wrist» y «Smash, Grab» son una sola misión, «Twist Wrist, Smash, Grab».
+ */
+export const MERGED_IDS = { missions: { 'c2-13-smash-grab': 'c2-12-twist-wrist' } };
 
 function loadProfiles() {
   const stored = readJSON(PROFILES_KEY, null);
   if (stored && stored.list && Object.keys(stored.list).length) {
     // Rellena campos nuevos en perfiles antiguos (migración suave)
-    for (const p of Object.values(stored.list)) p.data = deepMerge(emptyProfileData(), p.data || {});
+    for (const p of Object.values(stored.list)) p.data = migrateMergedIds(deepMerge(emptyProfileData(), p.data || {}));
     if (!stored.list[stored.active]) stored.active = Object.keys(stored.list)[0];
     return stored;
   }
@@ -181,7 +189,7 @@ export function importProfile(obj) {
   const p = obj.profile;
   if (typeof p.name !== 'string' || !p.data || typeof p.data !== 'object') throw new Error('La partida está incompleta.');
   const id = newId();
-  store.list[id] = { id, name: sanitizeText(p.name, 40) || 'Partida importada', created: new Date().toISOString(), data: deepMerge(emptyProfileData(), sanitizeData(p.data)) };
+  store.list[id] = { id, name: sanitizeText(p.name, 40) || 'Partida importada', created: new Date().toISOString(), data: migrateMergedIds(deepMerge(emptyProfileData(), sanitizeData(p.data))) };
   flush(); emit('profile', store.active);
   return id;
 }
@@ -220,10 +228,13 @@ export function importAll(obj, mode = 'replace') {
     for (const k of Object.keys(store.list)) delete store.list[k];
   }
   for (const p of incoming) {
-    const id = store.list[p.id] ? newId() : p.id;
-    store.list[id] = { id, name: sanitizeText(p.name, 40), created: typeof p.created === 'string' ? p.created : new Date().toISOString(), updated: p.updated, data: deepMerge(emptyProfileData(), sanitizeData(p.data || {})) };
+    // El ID se usa como clave y se pinta en la página: solo se acepta el formato que genera newId() (auditoría 16/12, A2).
+    const safeId = typeof p.id === 'string' && VALID_PROFILE_ID.test(p.id) ? p.id : null;
+    const id = !safeId || Object.prototype.hasOwnProperty.call(store.list, safeId) ? newId() : safeId;
+    store.list[id] = { id, name: sanitizeText(p.name, 40), created: typeof p.created === 'string' ? p.created.slice(0, 40) : new Date().toISOString(), updated: typeof p.updated === 'string' ? p.updated.slice(0, 40) : undefined, data: migrateMergedIds(deepMerge(emptyProfileData(), sanitizeData(p.data || {}))) };
   }
-  store.active = (mode === 'replace' && obj.profiles.active && store.list[obj.profiles.active]) ? obj.profiles.active : Object.keys(store.list)[0];
+  const act = obj.profiles.active;
+  store.active = (mode === 'replace' && typeof act === 'string' && Object.prototype.hasOwnProperty.call(store.list, act)) ? act : Object.keys(store.list)[0];
   if (obj.settings && typeof obj.settings === 'object' && mode === 'replace') {
     const safe = {};
     for (const k of Object.keys(DEFAULT_SETTINGS)) if (k in obj.settings) safe[k] = sanitizeData(obj.settings[k]);
@@ -304,8 +315,26 @@ function writeJSON(key, value) {
   try { localStorage.setItem(key, JSON.stringify(value)); }
   catch (e) { console.warn('No se pudo guardar en LocalStorage', e); emit('storage-error', e); }
 }
+/** Pasa el progreso de los ids unidos a su sustituto (misiones completadas y favoritos). Si ya había dato en el sustituto, se conserva. */
+function migrateMergedIds(d) {
+  if (!d || typeof d !== 'object') return d;
+  for (const [oldId, target] of Object.entries(MERGED_IDS.missions)) {
+    if (d.missions && typeof d.missions === 'object' && Object.prototype.hasOwnProperty.call(d.missions, oldId)) {
+      if (!d.missions[target]) d.missions[target] = d.missions[oldId];
+      delete d.missions[oldId];
+    }
+    const oldKey = `misiones:${oldId}`, newKey = `misiones:${target}`;
+    if (d.favs && typeof d.favs === 'object' && Object.prototype.hasOwnProperty.call(d.favs, oldKey)) {
+      if (!d.favs[newKey]) d.favs[newKey] = d.favs[oldKey];
+      delete d.favs[oldKey];
+    }
+  }
+  return d;
+}
+
 function deepMerge(base, extra) {
   for (const [k, v] of Object.entries(extra)) {
+    if (k === '__proto__' || k === 'constructor' || k === 'prototype') continue; // defensa en profundidad (B2)
     if (v && typeof v === 'object' && !Array.isArray(v) && base[k] && typeof base[k] === 'object' && !Array.isArray(base[k])) base[k] = deepMerge(base[k], v);
     else base[k] = v;
   }

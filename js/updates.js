@@ -8,6 +8,13 @@ import { esc, fmtDate, tags, richText } from './ui.js';
 import { saveSettings } from './storage.js';
 
 export const WEB_VERSIONS = [
+  { v: '12.0.2', name: 'December 27 Edition', date: '2026-12-17',
+    fixed: ['Seguridad: al importar una copia de seguridad se validan los identificadores de las partidas; un archivo manipulado ya no puede insertar contenido en la página', 'Accesibilidad: con el contraste alto de Windows, los campos de formulario muestran el contorno de foco', 'Enciclopedia (PDF): la etiqueta «[DOCUMENTADO POR LA COMUNIDAD]» de la tabla del capítulo 17 ya no sale partida'] },
+  { v: '12.0.1', name: 'December 27 Edition', date: '2026-12-16',
+    fixed: ['Accesibilidad: en el móvil, los enlaces de la actividad reciente (Inicio y Perfil y logros) tienen un tamaño táctil de al menos 24 px'] },
+  { v: '12.0.0', name: 'December 27 Edition', date: '2026-12-15',
+    added: ['Biblioteca (PDF): descarga de GTA VI — The Living Encyclopedia 12.0, índice de sus 115 capítulos con buscador, cada capítulo abre su página del PDF y versión para leer en pantalla', 'Datos de vehículos, personajes y fuentes completados desde la enciclopedia (solo campos que estaban vacíos)'],
+    fixed: ['Accesibilidad: contraste suficiente en etiquetas, botones activos, medallas, avisos de spoilers y números del mapa', 'Casillas y campos con un tamaño táctil de al menos 24 px', 'Ilustraciones de vehículos y armas sin identificadores repetidos', 'Dirección de la web actualizada (leonida-web-gta6.vercel.app) en todas las páginas, el sitemap y robots.txt', 'Misiones con los datos de la enciclopedia: «Don Gone» y «The End of the Road» ya tienen nombre, y «Sunset» y «Starting From Zero» son dos misiones, y «Twist Wrist, Smash, Grab» es una sola (94 en total). Tu progreso se conserva'] },
   { v: '4.0.0', name: 'Ultimate Experience', date: '2026-12-08',
     added: ['Intro de bienvenida opcional (solo la primera vez, se puede saltar y respeta «reducir movimiento»)', 'Menú reorganizado: Explorar, Enciclopedia, Historia, Progreso, Entretenimiento y Proyecto, con accesos favoritos', 'Atlas de fauna con diario de avistamientos', 'Visit Leonida: pasaporte de sellos e itinerarios', 'Radio Leonida: emisoras, favoritas y listas', 'Decisiones y finales: registro personal de factores', 'Snapmatic: galería con álbumes, etiquetas y postales', 'Centro de actualizaciones', 'Página sin conexión propia'],
     fixed: ['Las cartas de fauna ya no dependen solo del minijuego: también se consiguen al registrar un avistamiento'],

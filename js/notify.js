@@ -66,7 +66,7 @@ export function initNotify() {
   clearInterval(timer); timer = setInterval(checkReminders, 60000);
   window.addEventListener('storage', e => { if (e.key === KEY) updateBell(); });
   // Aviso único de la versión nueva (solo una vez por navegador)
-  notify('updates', 'Leonida Hub Ultimate Experience (4.0)', 'Atlas de fauna, Visit Leonida, Radio, Snapmatic, decisiones y finales, menú con favoritos y centro de actualizaciones.', '#/actualizaciones', { dedupe: 'release-4.0.0' });
+  notify('updates', 'Leonida Hub 12.0', 'Biblioteca con The Living Encyclopedia 12.0 en PDF y en versión de lectura, datos completados desde la enciclopedia y mejoras de accesibilidad.', '#/actualizaciones', { dedupe: 'release-12.0.0' });
 }
 
 /* ---------------- Página del centro de avisos ---------------- */

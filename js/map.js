@@ -13,6 +13,13 @@ import { DB, places, regions, byId } from './data.js';
 import { P, commit } from './storage.js';
 import { esc, tags, sourceLinks, spoiler, isHidden, ensureLeaflet, libError, formDialog, confirmDialog, toast, normalize, uid, fmtMoney, downloadJSON, pickJSONFile } from './ui.js';
 import { copyLink } from './vehicles.js';
+/** Color del número sobre un color de región: blanco u oscuro, el que más contraste dé (P0-09, WCAG AA). */
+function inkFor(hex) {
+  const m = /^#?([0-9a-f]{6})$/i.exec(String(hex || '')); if (!m) return '#fff';
+  const lum = [0, 2, 4].map(i => parseInt(m[1].slice(i, i + 2), 16) / 255).map(c => c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4)).reduce((a, c, i) => a + c * [0.2126, 0.7152, 0.0722][i], 0);
+  const dark = 0.0086; // luminancia de #1e0f33
+  return (1.05 / (lum + 0.05)) >= ((lum + 0.05) / (dark + 0.05)) ? '#fff' : '#1e0f33';
+}
 
 /** Las 16 categorías pedidas (+ bandas). note: explica por qué no hay puntos. */
 export const MAP_CATS = [
@@ -223,7 +230,7 @@ export async function renderMap(view, param) {
         const n = placed.filter(p => p.region === r.id && passes(p)).length;
         if (!n) continue;
         const [x0, y0, x1, y1] = r.box;
-        L.marker(toLatLng((x0 + x1) / 2, (y0 + y1) / 2), { icon: L.divIcon({ className: '', html: `<div class="map-cluster" style="background:${r.color}">${n}</div>`, iconSize: [46, 46], iconAnchor: [23, 23] }), title: `${r.name}: ${n} lugares`, keyboard: true })
+        L.marker(toLatLng((x0 + x1) / 2, (y0 + y1) / 2), { icon: L.divIcon({ className: '', html: `<div class="map-cluster" style="background:${r.color};color:${inkFor(r.color)}">${n}</div>`, iconSize: [46, 46], iconAnchor: [23, 23] }), title: `${r.name}: ${n} lugares`, keyboard: true })
           .on('click', () => selectRegion(r.id)).addTo(clusterLayer);
       }
     }

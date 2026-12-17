@@ -40,11 +40,11 @@ export function renderGames(view) {
           <tr><td>Nivel web</td><td class="num">${lvl.level} · ${esc(lvl.rank.name)}</td></tr>
         </tbody></table>
         <div class="row mt-1">
-          ${on ? '' : `<button class="btn btn-sm btn-primary" data-g="use" data-id="${p.id}">Usar</button>`}
-          <button class="btn btn-sm" data-g="edit" data-id="${p.id}">✎ Editar</button>
-          <button class="btn btn-sm" data-g="dup" data-id="${p.id}">⧉ Duplicar</button>
-          <button class="btn btn-sm" data-g="export" data-id="${p.id}">⬇ Exportar</button>
-          <button class="btn btn-sm btn-danger" data-g="del" data-id="${p.id}" ${list.length < 2 ? 'disabled title="Necesitas al menos una partida"' : ''}>Eliminar</button>
+          ${on ? '' : `<button class="btn btn-sm btn-primary" data-g="use" data-id="${esc(p.id)}">Usar</button>`}
+          <button class="btn btn-sm" data-g="edit" data-id="${esc(p.id)}">✎ Editar</button>
+          <button class="btn btn-sm" data-g="dup" data-id="${esc(p.id)}">⧉ Duplicar</button>
+          <button class="btn btn-sm" data-g="export" data-id="${esc(p.id)}">⬇ Exportar</button>
+          <button class="btn btn-sm btn-danger" data-g="del" data-id="${esc(p.id)}" ${list.length < 2 ? 'disabled title="Necesitas al menos una partida"' : ''}>Eliminar</button>
         </div></article>`;
     }).join('')}</div>
 
@@ -124,7 +124,7 @@ export function shareCard() {
   const rows = [['Registrado en la web', overall + ' %'], ['Misiones', `${cats.missions.have}/${cats.missions.total}`], ['Trofeos', `${cats.trophies.have}/${cats.trophies.total}`], ['Vehículos', `${cats.vehicles.have}/${cats.vehicles.total}`], ['Capítulo', String(currentChapter())]];
   rows.forEach(([k, v], i) => { x.fillStyle = 'rgba(255,255,255,.8)'; x.fillText(k, 60, 300 + i * 44); x.fillStyle = '#fff'; x.fillText(v, 420, 300 + i * 44); });
   x.fillStyle = 'rgba(255,255,255,.85)'; x.font = '22px system-ui, sans-serif';
-  x.fillText('Web de fans no oficial · sin relación con Rockstar Games · leonida-hub-rust.vercel.app', 60, 585);
+  x.fillText('Web de fans no oficial · sin relación con Rockstar Games · leonida-web-gta6.vercel.app', 60, 585);
   const body = openModal('Tarjeta de progreso', `<div class="share-preview"></div><p class="tiny muted mt-1">Solo incluye lo que ves. No contiene datos personales más allá del nombre de la partida.</p>
     <div class="modal-actions"><button class="btn" data-s="dl">⬇ Descargar PNG</button><button class="btn btn-primary" data-s="share">Compartir…</button></div>`, { wide: true });
   body.querySelector('.share-preview').appendChild(c);
