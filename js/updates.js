@@ -8,6 +8,8 @@ import { esc, fmtDate, tags, richText } from './ui.js';
 import { saveSettings } from './storage.js';
 
 export const WEB_VERSIONS = [
+  { v: '12.0.3', name: 'December 27 Edition', date: '2026-12-17',
+    fixed: ['Seguridad: el mapa, los gráficos y la sincronización en la nube cargan sus bibliotecas externas (Leaflet, Chart.js y Supabase) con comprobación de integridad; si el archivo del CDN cambiara, el navegador no lo ejecutaría'] },
   { v: '12.0.2', name: 'December 27 Edition', date: '2026-12-17',
     fixed: ['Seguridad: al importar una copia de seguridad se validan los identificadores de las partidas; un archivo manipulado ya no puede insertar contenido en la página', 'Accesibilidad: con el contraste alto de Windows, los campos de formulario muestran el contorno de foco', 'Enciclopedia (PDF): la etiqueta «[DOCUMENTADO POR LA COMUNIDAD]» de la tabla del capítulo 17 ya no sale partida'] },
   { v: '12.0.1', name: 'December 27 Edition', date: '2026-12-16',

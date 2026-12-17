@@ -9,7 +9,9 @@
 import { exportAll, importAll } from './storage.js';
 import { esc, toast, fmtDate, confirmDialog, loadScript } from './ui.js';
 
-const SDK = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js';
+// Versión fijada (antes «@2», que cambiaba sola) y archivo original del paquete, con su hash SRI (A5, 17/12).
+const SDK = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.1/dist/umd/supabase.js';
+const SDK_SRI = 'sha384-FwcSWLQVADltHPNUvAcFYVAWQOxfo21+ooyn1d4/w2k41CctUzs4Fn9o3nO11RE7';
 let cfgPromise = null; let client = null;
 
 /** Lee la configuración pública del servidor. Devuelve null si no hay. */
@@ -23,7 +25,7 @@ export function cloudConfig() {
 async function getClient() {
   if (client) return client;
   const cfg = await cloudConfig(); if (!cfg) return null;
-  await loadScript(SDK);
+  await loadScript(SDK, SDK_SRI);
   client = window.supabase.createClient(cfg.url, cfg.anonKey, { auth: { persistSession: true, detectSessionInUrl: true, flowType: 'pkce' } });
   return client;
 }

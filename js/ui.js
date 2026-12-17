@@ -320,26 +320,33 @@ export function decodeState(s) {
 
 /* ---------------- Carga diferida de bibliotecas ---------------- */
 const loaded = {};
-export function loadScript(src) {
+/** Carga un script externo. `integrity` (SRI, sha384) hace que el navegador lo rechace si el archivo del CDN cambia (A5, 17/12). */
+export function loadScript(src, integrity) {
   if (loaded[src]) return loaded[src];
   loaded[src] = new Promise((resolve, reject) => {
     const s = document.createElement('script');
     s.src = src; s.async = true; s.crossOrigin = 'anonymous';
+    if (integrity) s.integrity = integrity;
     s.onload = resolve; s.onerror = () => { delete loaded[src]; reject(new Error('No se pudo cargar ' + src)); };
     document.head.appendChild(s);
   });
   return loaded[src];
 }
-export function loadCSS(href) {
+export function loadCSS(href, integrity) {
   if (document.querySelector(`link[href="${href}"]`)) return;
   const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = href; l.crossOrigin = 'anonymous';
+  if (integrity) l.integrity = integrity;
   document.head.appendChild(l);
 }
-const CHART_URL = 'https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js';
+// Archivos originales de cada paquete (no los que jsDelivr minifica al vuelo, que pueden cambiar) con su hash SRI.
+const CHART_URL = 'https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js';
+const CHART_SRI = 'sha384-dug+JxfBvklEQdJ4AYuBBAIScUz0bVN73xpy273gcAwHjb3qI0fXmuYNaNfdyYJG';
 const LEAFLET_JS = 'https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js';
 const LEAFLET_CSS = 'https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css';
+const LEAFLET_JS_SRI = 'sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH';
+const LEAFLET_CSS_SRI = 'sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H';
 export async function ensureChart() {
-  await loadScript(CHART_URL);
+  await loadScript(CHART_URL, CHART_SRI);
   const css = getComputedStyle(document.documentElement);
   window.Chart.defaults.color = css.getPropertyValue('--muted').trim() || '#b9a9d4';
   window.Chart.defaults.borderColor = css.getPropertyValue('--border').trim() || 'rgba(255,255,255,.12)';
@@ -347,7 +354,7 @@ export async function ensureChart() {
   if (document.documentElement.classList.contains('reduce-motion')) window.Chart.defaults.animation = false;
   return window.Chart;
 }
-export async function ensureLeaflet() { loadCSS(LEAFLET_CSS); await loadScript(LEAFLET_JS); return window.L; }
+export async function ensureLeaflet() { loadCSS(LEAFLET_CSS, LEAFLET_CSS_SRI); await loadScript(LEAFLET_JS, LEAFLET_JS_SRI); return window.L; }
 
 /** Muestra un aviso dentro de un contenedor si una biblioteca externa no está disponible (sin conexión). */
 export function libError(el, what) {
